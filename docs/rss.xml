@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>我的推特新闻情报站</title>
+    <link>https://RJX11235.github.io/twitter-news-hub</link>
+    <description>自动聚合推特/科技热点，Gemini 智能翻译与分类，支持一键整理公众号素材</description>
+    <lastBuildDate>Thu, 17 Dec 2026 09:31:07 +0000</lastBuildDate>
+    <item>
+      <title>[AI 前沿] OpenAI 推出新一代开发者推理工具，延迟进一步降低</title>
+      <link>https://x.com/OpenAI</link>
+      <guid isPermaLink="false">demo-ai-001</guid>
+      <pubDate>Thu, 17 Dec 2026 07:37:38 +0000</pubDate>
+      <description>OpenAI 宣布面向 API 和开发者工作流上线更快的推理模型版本，重点提升了复杂工具调用的稳定性与响应速度，适合自动化 Agent 场景。</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Google DeepMind 更新 Gemini Flash，大幅提升多模态吞吐效率</title>
+      <link>https://x.com/GoogleDeepMind</link>
+      <guid isPermaLink="false">demo-tech-002</guid>
+      <pubDate>Thu, 17 Dec 2026 06:37:38 +0000</pubDate>
+      <description>新版 Gemini Flash 针对长文档、音频和视频流处理进行了底层优化，在显著降低推理延迟的同时保持高性价比，适用于实时信息聚合与摘要任务。</description>
+    </item>
+    <item>
+      <title>[科技产品] GitHub Actions 为开源项目升级 ARM 运行器，启动速度更快</title>
+      <link>https://x.com/github</link>
+      <guid isPermaLink="false">demo-prod-003</guid>
+      <pubDate>Thu, 17 Dec 2026 04:37:38 +0000</pubDate>
+      <description>GitHub 宣布公开仓库的自动化工作流可使用新一代 ARM 运行器，定时任务与 CI 构建的冷启动耗时明显缩短。</description>
+    </item>
+    <item>
+      <title>[财经市场] 云厂商上调 AI 算力资本开支指引，半导体板块走强</title>
+      <link>https://x.com/WSJmarkets</link>
+      <guid isPermaLink="false">demo-fin-004</guid>
+      <pubDate>Thu, 17 Dec 2026 02:37:38 +0000</pubDate>
+      <description>多家头部云服务商释放明年继续加码数据中心与 AI 基础设施投入的信号，带动芯片产业链与半导体指数集体上涨。</description>
+    </item>
+    <item>
+      <title>[学术科研] 新基准发布：评测多 Agent 在长周期科研任务中的协同表现</title>
+      <link>https://arxiv.org</link>
+      <guid isPermaLink="false">demo-sci-005</guid>
+      <pubDate>Thu, 17 Dec 2026 00:37:38 +0000</pubDate>
+      <description>最新论文提出面向长周期科研场景的多智能体协同评测基准，系统评估大语言模型在文献综述、假设验证与代码核验中的分工效率。</description>
+    </item>
+    <item>
+      <title>[国际热点] 全球 AI 治理峰会公布跨境安全评估透明标准</title>
+      <link>https://x.com/Reuters</link>
+      <guid isPermaLink="false">demo-world-006</guid>
+      <pubDate>Wed, 16 Dec 2026 22:37:38 +0000</pubDate>
+      <description>来自 30 多个国家的代表就前沿 AI 模型的自愿性安全评测与透明度框架达成共识，推动跨国监管协调。</description>
+    </item>
+  </channel>
+</rss>

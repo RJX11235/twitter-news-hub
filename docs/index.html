@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>我的推特新闻情报站</title>
+  <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="./rss.xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1 id="site-title">我的推特新闻情报站</h1>
+        <p id="site-desc" class="subtitle">自动聚合推特/科技热点 · Gemini 智能翻译与分类 · 一键整理公众号素材</p>
+      </div>
+      <div class="header-actions">
+        <span id="updated-at" class="meta-pill">更新中...</span>
+        <a href="./rss.xml" class="btn btn-ghost" target="_blank" rel="noopener">RSS 订阅</a>
+        <button id="theme-toggle" class="btn btn-ghost" type="button" title="切换深浅色主题">切换主题</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls-bar">
+      <div id="category-tabs" class="category-tabs" role="tablist" aria-label="新闻分类"></div>
+
+      <div class="filter-row">
+        <div class="search-wrap">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="搜索标题、摘要、标签或博主..."
+            autocomplete="off"
+          />
+        </div>
+
+        <label class="toggle-chip">
+          <input id="important-only" type="checkbox" />
+          <span>仅看重点 (4★+)</span>
+        </label>
+
+        <select id="time-filter" class="select-input" aria-label="时间范围">
+          <option value="all">全部时间</option>
+          <option value="24h">最近 24 小时</option>
+          <option value="72h">最近 3 天</option>
+          <option value="7d">最近 7 天</option>
+        </select>
+
+        <span id="result-count" class="result-count">0 条新闻</span>
+      </div>
+    </section>
+
+    <section id="news-grid" class="news-grid" aria-live="polite"></section>
+  </main>
+
+  <button id="basket-fab" class="basket-fab hidden" type="button">
+    公众号素材篮 (<span id="basket-count">0</span>)
+  </button>
+
+  <div id="basket-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="basket-title">
+    <div class="modal-backdrop" id="basket-backdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 id="basket-title">公众号选题素材篮</h2>
+        <button id="basket-close" class="btn btn-ghost" type="button">关闭</button>
+      </div>
+      <div id="basket-list" class="basket-list"></div>
+      <div class="modal-footer">
+        <button id="basket-clear" class="btn btn-ghost" type="button">清空</button>
+        <div class="modal-footer-right">
+          <button id="copy-markdown" class="btn btn-secondary" type="button">复制 Markdown 素材</button>
+          <button id="copy-wechat-prompt" class="btn btn-primary" type="button">复制为公众号写作 Prompt</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

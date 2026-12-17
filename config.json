@@ -1,0 +1,56 @@
+{
+  "site_title": "我的推特新闻情报站",
+  "site_description": "自动聚合推特/科技热点，Gemini 智能翻译与分类，支持一键整理公众号素材",
+  "site_url": "https://RJX11235.github.io/twitter-news-hub",
+  "categories": [
+    "AI 前沿",
+    "科技产品",
+    "财经市场",
+    "国际热点",
+    "学术科研",
+    "其他"
+  ],
+  "max_items_stored": 300,
+  "fetch_window_hours": 48,
+  "gemini": {
+    "model": "gemini-2.5-flash",
+    "max_items_per_run": 25
+  },
+  "sources": {
+    "rss_feeds": [
+      {
+        "name": "OpenAI News (示例RSS，可替换为你的推特RSS)",
+        "url": "https://openai.com/news/rss.xml",
+        "source_type": "rss",
+        "enabled": true
+      },
+      {
+        "name": "Google DeepMind Blog (示例RSS)",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "source_type": "rss",
+        "enabled": true
+      },
+      {
+        "name": "Twitter List 示例 (填入你的 RSSHub 或 RSS.app 链接后将 enabled 改为 true)",
+        "url": "https://rsshub.app/twitter/user/elonmusk",
+        "source_type": "twitter_rss",
+        "enabled": false
+      }
+    ],
+    "twitter_api": {
+      "enabled": false,
+      "provider": "twitterapi.io",
+      "base_url": "https://api.twitterapi.io/twitter/user/last_tweets",
+      "usernames": [
+        "OpenAI",
+        "sama",
+        "elonmusk"
+      ]
+    }
+  },
+  "email_notification": {
+    "enabled": false,
+    "min_importance": 4,
+    "subject_prefix": "[新闻简报]"
+  }
+}
