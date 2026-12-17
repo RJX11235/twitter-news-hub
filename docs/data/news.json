@@ -9,9 +9,434 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-17T11:06:38.076232+00:00",
-  "total_items": 12,
+  "updated_at": "2026-12-17T17:47:00.418414+00:00",
+  "total_items": 37,
   "items": [
+    {
+      "id": "aa3ea7c82288f40e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim Fernholz",
+      "original_title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "original_text": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "published_at": "2026-12-17T17:42:57+00:00",
+      "title_zh": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "summary_zh": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "e055e1d5833a77a7",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Ivan Mehta",
+      "original_title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "original_text": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "published_at": "2026-12-17T17:30:00+00:00",
+      "title_zh": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "summary_zh": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "eb570c8874224c4b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "typical182",
+      "original_title": "Go 1.28 Release Candidate is released",
+      "original_text": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 14 # Comments: 3",
+      "url": "https://go.dev/doc/go1.28",
+      "published_at": "2026-12-17T17:08:18+00:00",
+      "title_zh": "Go 1.28 Release Candidate is released",
+      "summary_zh": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 14 # Comments: 3",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "699859a80f98f8df",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "acossta",
+      "original_title": "Claude Conjectures",
+      "original_text": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 49 # Comments: 11",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_at": "2026-12-17T17:05:34+00:00",
+      "title_zh": "Claude Conjectures",
+      "summary_zh": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 49 # Comments: 11",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "73d47c99c7294fd9",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "gmays",
+      "original_title": "The Shrinking Half-Life of an Inference Advantage",
+      "original_text": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage Comments URL: https://news.ycombinator.com/item?id=50938821 Points: 9 # Comments: 0",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "published_at": "2026-12-17T17:02:18+00:00",
+      "title_zh": "The Shrinking Half-Life of an Inference Advantage",
+      "summary_zh": "Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage Comments URL: https://news.ycombinator.com/item?id=50938821 Points: 9 # Comments: 0",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "382d0e7773967fd4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mayop100",
+      "original_title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "original_text": "Article URL: https://tasklet.ai/careers/customer-success-engineer Comments URL: https://news.ycombinator.com/item?id=50938786 Points: 0 # Comments: 0",
+      "url": "https://tasklet.ai/careers/customer-success-engineer",
+      "published_at": "2026-12-17T17:00:14+00:00",
+      "title_zh": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "summary_zh": "Article URL: https://tasklet.ai/careers/customer-success-engineer Comments URL: https://news.ycombinator.com/item?id=50938786 Points: 0 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6ee18dddc49a2db1",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Sarah Perez",
+      "original_title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "original_text": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "title_zh": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "summary_zh": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "1469eee7245802b5",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Ivan Mehta",
+      "original_title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "original_text": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "title_zh": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "summary_zh": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "e501facf08d81011",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Sarah Perez",
+      "original_title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "original_text": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "published_at": "2026-12-17T16:57:03+00:00",
+      "title_zh": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "summary_zh": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "095028da83b4b782",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "attels33",
+      "original_title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "original_text": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 37 # Comments: 11",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "published_at": "2026-12-17T16:45:43+00:00",
+      "title_zh": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "summary_zh": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 37 # Comments: 11",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "9ec96bf6503ed54b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ksec",
+      "original_title": "WebKit Features for Safari 27.3",
+      "original_text": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/ Comments URL: https://news.ycombinator.com/item?id=50938459 Points: 36 # Comments: 18",
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "published_at": "2026-12-17T16:40:27+00:00",
+      "title_zh": "WebKit Features for Safari 27.3",
+      "summary_zh": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/ Comments URL: https://news.ycombinator.com/item?id=50938459 Points: 36 # Comments: 18",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "c88807d723e52e1f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "tworats",
+      "original_title": "I Miss My Humans",
+      "original_text": "Article URL: https://www.parand.com/i-miss-my-humans.html Comments URL: https://news.ycombinator.com/item?id=50938432 Points: 47 # Comments: 44",
+      "url": "https://www.parand.com/i-miss-my-humans.html",
+      "published_at": "2026-12-17T16:38:20+00:00",
+      "title_zh": "I Miss My Humans",
+      "summary_zh": "Article URL: https://www.parand.com/i-miss-my-humans.html Comments URL: https://news.ycombinator.com/item?id=50938432 Points: 47 # Comments: 44",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "38b385c5f5842df2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "cisc",
+      "original_title": "US population sees sharp decline in growth as more leave country than enter",
+      "original_text": "Article URL: https://www.bbc.com/news/articles/cq4gnn299rddo Comments URL: https://news.ycombinator.com/item?id=50938286 Points: 43 # Comments: 18",
+      "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
+      "published_at": "2026-12-17T16:29:24+00:00",
+      "title_zh": "US population sees sharp decline in growth as more leave country than enter",
+      "summary_zh": "Article URL: https://www.bbc.com/news/articles/cq4gnn299rddo Comments URL: https://news.ycombinator.com/item?id=50938286 Points: 43 # Comments: 18",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "1868313c1684a18f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "m0do1",
+      "original_title": "Mistral 5 Flash and Nano",
+      "original_text": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 200 # Comments: 53",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "published_at": "2026-12-17T16:05:10+00:00",
+      "title_zh": "Mistral 5 Flash and Nano",
+      "summary_zh": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 200 # Comments: 53",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8374e3eb2ac633bc",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim De Chant",
+      "original_title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "original_text": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "title_zh": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "summary_zh": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "b8b267658974612a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "chalmovsky",
+      "original_title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "original_text": "Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists Comments URL: https://news.ycombinator.com/item?id=50937717 Points: 160 # Comments: 52",
+      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+      "published_at": "2026-12-17T15:52:14+00:00",
+      "title_zh": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "summary_zh": "Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists Comments URL: https://news.ycombinator.com/item?id=50937717 Points: 160 # Comments: 52",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "9aa458c6f1bbbcf0",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "iamronaldo",
+      "original_title": "New Mistral Model",
+      "original_text": "Article URL: https://twitter.com/MistralAI/status/2133584867233268201 Comments URL: https://news.ycombinator.com/item?id=50937281 Points: 98 # Comments: 15",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "published_at": "2026-12-17T15:30:01+00:00",
+      "title_zh": "New Mistral Model",
+      "summary_zh": "Article URL: https://twitter.com/MistralAI/status/2133584867233268201 Comments URL: https://news.ycombinator.com/item?id=50937281 Points: 98 # Comments: 15",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a21a2a01dc67d0ac",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "kristianpaul",
+      "original_title": "USB Lidar",
+      "original_text": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 76 # Comments: 21",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "published_at": "2026-12-17T15:17:25+00:00",
+      "title_zh": "USB Lidar",
+      "summary_zh": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 76 # Comments: 21",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a510a3146ad2bf78",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "wondersky",
+      "original_title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "original_text": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 402 # Comments: 206",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "published_at": "2026-12-17T15:01:06+00:00",
+      "title_zh": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "summary_zh": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 402 # Comments: 206",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "abbbc944751c2bf4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "iamnothere",
+      "original_title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "original_text": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id=50936494 Points: 144 # Comments: 13",
+      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "published_at": "2026-12-17T14:45:10+00:00",
+      "title_zh": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "summary_zh": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "de8f6d27aee50bd0",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "laurex",
+      "original_title": "Bill C-22's passage is a generational mistake",
+      "original_text": "Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 669 # Comments: 154",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "published_at": "2026-12-17T14:24:52+00:00",
+      "title_zh": "Bill C-22's passage is a generational mistake",
+      "summary_zh": "Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 669 # Comments: 154",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2d5691fa8074f856",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "natezwe",
+      "original_title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "original_text": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail. This account was subscribed to Gemini (google one or whatever they call it). Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc. Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts? Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspac",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "published_at": "2026-12-17T14:24:41+00:00",
+      "title_zh": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "summary_zh": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "9ab7068b1b12be06",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "petecooper",
+      "original_title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "original_text": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 148 # Comments: 53",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "published_at": "2026-12-17T14:22:02+00:00",
+      "title_zh": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "summary_zh": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 148 # Comments: 53",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "f1da3908b4125ade",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "petecooper",
+      "original_title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "original_text": "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 https://github.com/php/php-src/releases/tag/php-8.2.37 https://www.php.net/ChangeLog-8.php#PHP_8_6 https://www.php.net/ChangeLog-8.php#PHP_8_5 https://www.php.net/ChangeLog-8.php#PHP_8_4 https://www.php.net/ChangeLog-8.php#PHP_8_3 https://www.php.net/ChangeLog-8.php#PHP_8_2 == Critical CVEs == >CVE-2026-151113: PHP Apache module use-after-free during internal redirects https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q >CVE-2026-128988: Shell escaping bypass with legacy charsets can lead to command injection https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp >CVE-2026-150630: PHP Apache module memory corruption after an included script is aborted https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r >CVE-2026-151070: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph >CVE-2026-150691: JIT memory corruption after ",
+      "url": "https://news.ycombinator.com/item?id=50936068",
+      "published_at": "2026-12-17T14:18:13+00:00",
+      "title_zh": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "summary_zh": "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 h",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "705ae1449f4b7523",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "rwmj",
+      "original_title": "The campaign to push Northstar web browser into Linux distributions",
+      "original_text": "Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 47 # Comments: 18",
+      "url": "https://lwn.net/Articles/1102738/",
+      "published_at": "2026-12-17T14:06:34+00:00",
+      "title_zh": "The campaign to push Northstar web browser into Linux distributions",
+      "summary_zh": "Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 47 # Comments: 18",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "2c7b7b58e6f4c7a4",
       "source_name": "Hacker News Frontpage",
