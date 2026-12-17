@@ -1,6 +1,6 @@
 {
-  "site_title": "我的推特新闻情报站",
-  "site_description": "自动聚合推特/科技热点，Gemini 智能翻译与分类，支持一键整理公众号素材",
+  "site_title": "我的全网新闻情报站",
+  "site_description": "自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材",
   "categories": [
     "AI 前沿",
     "科技产品",
@@ -9,120 +9,234 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-17T09:31:07.274193+00:00",
-  "total_items": 6,
+  "updated_at": "2026-12-17T11:06:38.076232+00:00",
+  "total_items": 12,
   "items": [
     {
-      "id": "demo-ai-001",
-      "source_name": "X @OpenAI",
-      "source_type": "twitter_rss",
-      "author": "@OpenAI",
-      "original_title": "Introducing next-generation reasoning tools for developers",
-      "original_text": "We are rolling out faster reasoning models with lower latency and improved tool-use reliability across API and developer workflows.",
-      "url": "https://x.com/OpenAI",
-      "published_at": "2026-12-17T07:37:38.861970+00:00",
-      "title_zh": "OpenAI 推出新一代开发者推理工具，延迟进一步降低",
-      "summary_zh": "OpenAI 宣布面向 API 和开发者工作流上线更快的推理模型版本，重点提升了复杂工具调用的稳定性与响应速度，适合自动化 Agent 场景。",
-      "category": "AI 前沿",
-      "importance": 5,
-      "tags": [
-        "OpenAI",
-        "推理模型",
-        "Agent"
-      ]
-    },
-    {
-      "id": "demo-tech-002",
-      "source_name": "X @GoogleDeepMind",
-      "source_type": "twitter_rss",
-      "author": "@GoogleDeepMind",
-      "original_title": "Gemini Flash updates for high-throughput multimodal processing",
-      "original_text": "New efficiency improvements enable developers to process long documents, audio, and video streams at a fraction of previous latency.",
-      "url": "https://x.com/GoogleDeepMind",
-      "published_at": "2026-12-17T06:37:38.861970+00:00",
-      "title_zh": "Google DeepMind 更新 Gemini Flash，大幅提升多模态吞吐效率",
-      "summary_zh": "新版 Gemini Flash 针对长文档、音频和视频流处理进行了底层优化，在显著降低推理延迟的同时保持高性价比，适用于实时信息聚合与摘要任务。",
-      "category": "AI 前沿",
-      "importance": 5,
-      "tags": [
-        "Gemini",
-        "多模态",
-        "DeepMind"
-      ]
-    },
-    {
-      "id": "demo-prod-003",
-      "source_name": "X @github",
-      "source_type": "twitter_rss",
-      "author": "@github",
-      "original_title": "GitHub Actions adds faster ARM runners for open-source workflows",
-      "original_text": "Public repositories can now run scheduled CI and automation tasks on upgraded ARM runners with improved startup speeds.",
-      "url": "https://x.com/github",
-      "published_at": "2026-12-17T04:37:38.861970+00:00",
-      "title_zh": "GitHub Actions 为开源项目升级 ARM 运行器，启动速度更快",
-      "summary_zh": "GitHub 宣布公开仓库的自动化工作流可使用新一代 ARM 运行器，定时任务与 CI 构建的冷启动耗时明显缩短。",
-      "category": "科技产品",
+      "id": "2c7b7b58e6f4c7a4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "original_text": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with. Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see you in the new year\" might be optimistic this time Comments URL: https://news.ycombinator.com/item?id=50933620 Points: 21 # Comments: 25",
+      "url": "https://news.ycombinator.com/item?id=50933620",
+      "published_at": "2026-12-17T10:19:50+00:00",
+      "title_zh": "HN 热议：AI 规模化攻击背景下，圣诞假期会否迎来网攻爆发？",
+      "summary_zh": "安全从业者在 Hacker News 发起讨论，担忧今年圣诞期间西方安全团队值守人手精简，而具备高度可扩展性的 AI 自动化攻击工具可能被黑客组织趁机滥用。",
+      "category": "国际热点",
       "importance": 4,
       "tags": [
-        "GitHub",
-        "开发工具",
-        "自动化"
+        "网络安全",
+        "AI风险",
+        "HackerNews"
       ]
     },
     {
-      "id": "demo-fin-004",
-      "source_name": "X @WSJmarkets",
-      "source_type": "twitter_rss",
-      "author": "@WSJmarkets",
-      "original_title": "Semiconductor index rallies as cloud AI capex guidance rises",
-      "original_text": "Major hyperscalers signaled higher capital expenditure for data center infrastructure heading into next year, lifting chipmakers.",
-      "url": "https://x.com/WSJmarkets",
-      "published_at": "2026-12-17T02:37:38.861970+00:00",
-      "title_zh": "云厂商上调 AI 算力资本开支指引，半导体板块走强",
-      "summary_zh": "多家头部云服务商释放明年继续加码数据中心与 AI 基础设施投入的信号，带动芯片产业链与半导体指数集体上涨。",
-      "category": "财经市场",
+      "id": "3d390c18efc3bce3",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "original_text": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5 Comments URL: https://news.ycombinator.com/item?id=50933107 Points: 68 # Comments: 31",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "published_at": "2026-12-17T09:18:12+00:00",
+      "title_zh": "询问华为 Atlas 300I 显卡本地部署模型触发 Opus 5.5 安全拦截",
+      "summary_zh": "Hacker News 热议：有开发者在询问如何使用两张华为 Atlas 300I（192GB 显存）在 Linux 下部署本地大模型及驱动速度时，触发了“前沿 AI”安全护栏并被降级路由。",
+      "category": "AI 前沿",
       "importance": 4,
       "tags": [
-        "半导体",
-        "AI算力",
-        "美股"
+        "华为Atlas",
+        "本地部署",
+        "AI安全护栏"
       ]
     },
     {
-      "id": "demo-sci-005",
-      "source_name": "X @arxiv_cs_ai",
-      "source_type": "twitter_rss",
-      "author": "@arxiv_cs_ai",
-      "original_title": "Multi-Agent Coordination Benchmarks for Long-Horizon Research Tasks",
-      "original_text": "A new benchmark evaluates how collaborative LLM agents divide literature review, hypothesis testing, and code verification.",
-      "url": "https://arxiv.org",
-      "published_at": "2026-12-17T00:37:38.861970+00:00",
-      "title_zh": "新基准发布：评测多 Agent 在长周期科研任务中的协同表现",
-      "summary_zh": "最新论文提出面向长周期科研场景的多智能体协同评测基准，系统评估大语言模型在文献综述、假设验证与代码核验中的分工效率。",
+      "id": "abd4dc44a5d0ee49",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "Our buildings have grown uglier",
+      "original_text": "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture Comments URL: https://news.ycombinator.com/item?id=50932572 Points: 71 # Comments: 55",
+      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "published_at": "2026-12-17T08:09:41+00:00",
+      "title_zh": "深度讨论：为什么现代建筑看起来越来越难看了？",
+      "summary_zh": "Works in Progress 长文引发 Hacker News 热烈讨论，探讨现代建筑审美趋同背后的建造成本、工业化材料与城市规划机制。",
+      "category": "其他",
+      "importance": 2,
+      "tags": [
+        "建筑设计",
+        "深度阅读"
+      ]
+    },
+    {
+      "id": "3da19c99a488835c",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "arXiv cs.AI",
+      "original_title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "original_text": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback. Specifically, the planner produces task-aware partitions, decomposes the original problem into subgraph-specific questions, and assigns these questions to specialized agents for local reasoning. A master agent then combines their outputs with inter-subgraph information to reconstruct the final solution. Through successive rounds of sk",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "title_zh": "RSIGraph：面向大规模图推理的递归自改进多 Agent 规划器",
+      "summary_zh": "最新 arXiv 论文提出 RSIGraph 框架，通过执行反馈递归优化多智能体的图划分与任务拆解技能，由子 Agent 局部推理、主 Agent 汇总重构答案，显著提升复杂图算法推理表现。",
       "category": "学术科研",
       "importance": 4,
       "tags": [
         "多Agent",
-        "论文",
-        "科研基准"
+        "图推理",
+        "自我改进"
       ]
     },
     {
-      "id": "demo-world-006",
-      "source_name": "X @Reuters",
-      "source_type": "twitter_rss",
-      "author": "@Reuters",
-      "original_title": "Global AI governance summit outlines new cross-border safety standards",
-      "original_text": "Delegates from over 30 countries agreed on voluntary transparency benchmarks for frontier AI model evaluations.",
-      "url": "https://x.com/Reuters",
-      "published_at": "2026-12-16T22:37:38.861970+00:00",
-      "title_zh": "全球 AI 治理峰会公布跨境安全评估透明标准",
-      "summary_zh": "来自 30 多个国家的代表就前沿 AI 模型的自愿性安全评测与透明度框架达成共识，推动跨国监管协调。",
-      "category": "国际热点",
+      "id": "31f5ad18d5b53c1b",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "arXiv cs.AI",
+      "original_title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "original_text": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM architectures, task knowledge, and tool use affect calibration performance in clinical prediction. Motivated by these analyses, we propose $C^2$Align, a Calibrated and Clinically Aligned framework, to optimize calibration while maintaining or even improving discrimination. $C^2$Align aligns two complementary agent branches: an ensemble of task-homogeneous LLM agents and a set of clinical task-inspired LLM agents. This alignment is achieved through a novel discrimination- and calibration-aware loss that encourages clinically meaningful agreement while controlling probabilisti",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "title_zh": "C2Align 框架提出：校准医疗场景 Agent 大模型的临床风险预测",
+      "summary_zh": "论文针对医疗高风险场景下 Agent 大模型概率校准不足的问题，提出 C2Align 双分支对齐框架，在保持区分度的同时显著提升绝对临床风险预测的可靠性。",
+      "category": "学术科研",
       "importance": 3,
       "tags": [
-        "AI治理",
-        "国际政策"
+        "医疗AI",
+        "Agent",
+        "模型校准"
+      ]
+    },
+    {
+      "id": "56b35180d09ac404",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "arXiv cs.AI",
+      "original_title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "original_text": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correlates with zero-shot performance but matters primarily when task data is scarce: lower math ability models require 2.5\\times more data to match higher math ability models. With sufficient finetuning, all grade-level models converge without recovering the removed math ability. These results show that student-facing tasks require a different set of skills than solving math problems, so an LLM's math ability matters only when task data for these tasks is scarce.",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "title_zh": "研究揭示：大模型在教育任务中的表现并不完全取决于其数学能力",
+      "summary_zh": "GradeDescent 实验表明，大模型自身解题能力主要在数据稀缺的零样本场景下发挥作用；一旦微调数据充足，面向学生的知识追踪与评分任务更依赖独立教学技能。",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "AI教育",
+        "大模型能力",
+        "微调"
+      ]
+    },
+    {
+      "id": "c15a5e33bf07a7d9",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "TechCrunch",
+      "original_title": "How Higgsfield built a fast-growing business around AI video",
+      "original_text": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published_at": "2026-12-17T04:53:24+00:00",
+      "title_zh": "AI 视频初创公司 Higgsfield 揭秘高速增长打法与竞争壁垒",
+      "summary_zh": "Higgsfield 联合创始人接受 TechCrunch 采访，分享了这家 AI 视频生成初创公司实现快速商业化增长的核心动力，以及在激烈竞争中保持领先的产品策略。",
+      "category": "财经市场",
+      "importance": 4,
+      "tags": [
+        "AI视频",
+        "Higgsfield",
+        "创投"
+      ]
+    },
+    {
+      "id": "a5d28ba22ae362ea",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "TechCrunch",
+      "original_title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "original_text": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "published_at": "2026-12-17T01:25:21+00:00",
+      "title_zh": "苹果零售员工直言 Vision Pro 像“已死产品”，仅 3 家门店备货",
+      "summary_zh": "据 TechCrunch 报道，苹果全美 269 家零售门店中目前仅剩 3 家仍在备货 Vision Pro，部分一线零售员工坦言该产品在终端市场已缺乏存在感。",
+      "category": "科技产品",
+      "importance": 5,
+      "tags": [
+        "Apple",
+        "Vision Pro",
+        "消费电子"
+      ]
+    },
+    {
+      "id": "a9e79e8ade0e8634",
+      "source_name": "OpenAI News",
+      "source_type": "ai_official",
+      "author": "OpenAI News",
+      "original_title": "PerfectTed is making AI everyone’s advantage",
+      "original_text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "title_zh": "抹茶品牌 PerfectTed 全面引入 ChatGPT 与 Codex 驱动团队自动化",
+      "summary_zh": "消费品牌 PerfectTed 分享其使用 ChatGPT、Codex 与 OpenAI API 进行创意生产和日常业务流程自动化的实践，展示传统消费品公司借助 AI 提效的路径。",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "AI落地",
+        "OpenAI",
+        "消费品牌"
+      ]
+    },
+    {
+      "id": "f2fa605e58ec3ccf",
+      "source_name": "Google DeepMind Blog",
+      "source_type": "ai_official",
+      "author": "Google DeepMind Blog",
+      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "original_text": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "title_zh": "DeepMind 发布 Gemini Live 1 与 Duplex 1，推进自然语音对话前沿",
+      "summary_zh": "Google DeepMind 正式推出 Gemini Live 1 和支持全双工交互的 Gemini Live Duplex 1，进一步降低语音交互延迟并提升自然打断与实时对话体验。",
+      "category": "AI 前沿",
+      "importance": 5,
+      "tags": [
+        "Gemini",
+        "DeepMind",
+        "语音交互"
+      ]
+    },
+    {
+      "id": "ec20092f3711ddfa",
+      "source_name": "Google DeepMind Blog",
+      "source_type": "ai_official",
+      "author": "Google DeepMind Blog",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "original_text": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "title_zh": "DeepMind 推出 Gemini Titanium，强化前沿网络安全防御",
+      "summary_zh": "Google DeepMind 发布面向前沿网络安全防御场景的 Gemini Titanium，旨在利用大模型能力自动化识别高危漏洞并提升大规模网络攻击防护效率。",
+      "category": "AI 前沿",
+      "importance": 5,
+      "tags": [
+        "Gemini Titanium",
+        "网络安全",
+        "DeepMind"
+      ]
+    },
+    {
+      "id": "b9e09e746230010f",
+      "source_name": "OpenAI News",
+      "source_type": "ai_official",
+      "author": "OpenAI News",
+      "original_title": "How Deutsche Telekom turns conversation into connection",
+      "original_text": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "title_zh": "德国电信接入 OpenAI 与 Codex，将实时 AI 翻译带入电话通话",
+      "summary_zh": "OpenAI 公布与德国电信的合作案例，后者基于 OpenAI 模型与 Codex 在传统语音通话中集成低延迟实时 AI 翻译能力，打破跨语言沟通壁垒。",
+      "category": "科技产品",
+      "importance": 4,
+      "tags": [
+        "OpenAI",
+        "德国电信",
+        "实时翻译"
       ]
     }
   ]

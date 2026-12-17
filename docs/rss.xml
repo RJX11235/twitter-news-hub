@@ -1,51 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>我的推特新闻情报站</title>
+    <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
-    <description>自动聚合推特/科技热点，Gemini 智能翻译与分类，支持一键整理公众号素材</description>
-    <lastBuildDate>Thu, 17 Dec 2026 09:31:07 +0000</lastBuildDate>
+    <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
+    <lastBuildDate>Thu, 17 Dec 2026 11:06:38 +0000</lastBuildDate>
     <item>
-      <title>[AI 前沿] OpenAI 推出新一代开发者推理工具，延迟进一步降低</title>
-      <link>https://x.com/OpenAI</link>
-      <guid isPermaLink="false">demo-ai-001</guid>
-      <pubDate>Thu, 17 Dec 2026 07:37:38 +0000</pubDate>
-      <description>OpenAI 宣布面向 API 和开发者工作流上线更快的推理模型版本，重点提升了复杂工具调用的稳定性与响应速度，适合自动化 Agent 场景。</description>
+      <title>[国际热点] HN 热议：AI 规模化攻击背景下，圣诞假期会否迎来网攻爆发？</title>
+      <link>https://news.ycombinator.com/item?id=50933620</link>
+      <guid isPermaLink="false">2c7b7b58e6f4c7a4</guid>
+      <pubDate>Thu, 17 Dec 2026 10:19:50 +0000</pubDate>
+      <description>安全从业者在 Hacker News 发起讨论，担忧今年圣诞期间西方安全团队值守人手精简，而具备高度可扩展性的 AI 自动化攻击工具可能被黑客组织趁机滥用。</description>
     </item>
     <item>
-      <title>[AI 前沿] Google DeepMind 更新 Gemini Flash，大幅提升多模态吞吐效率</title>
-      <link>https://x.com/GoogleDeepMind</link>
-      <guid isPermaLink="false">demo-tech-002</guid>
-      <pubDate>Thu, 17 Dec 2026 06:37:38 +0000</pubDate>
-      <description>新版 Gemini Flash 针对长文档、音频和视频流处理进行了底层优化，在显著降低推理延迟的同时保持高性价比，适用于实时信息聚合与摘要任务。</description>
+      <title>[AI 前沿] 询问华为 Atlas 300I 显卡本地部署模型触发 Opus 5.5 安全拦截</title>
+      <link>https://news.ycombinator.com/item?id=50933107</link>
+      <guid isPermaLink="false">3d390c18efc3bce3</guid>
+      <pubDate>Thu, 17 Dec 2026 09:18:12 +0000</pubDate>
+      <description>Hacker News 热议：有开发者在询问如何使用两张华为 Atlas 300I（192GB 显存）在 Linux 下部署本地大模型及驱动速度时，触发了“前沿 AI”安全护栏并被降级路由。</description>
     </item>
     <item>
-      <title>[科技产品] GitHub Actions 为开源项目升级 ARM 运行器，启动速度更快</title>
-      <link>https://x.com/github</link>
-      <guid isPermaLink="false">demo-prod-003</guid>
-      <pubDate>Thu, 17 Dec 2026 04:37:38 +0000</pubDate>
-      <description>GitHub 宣布公开仓库的自动化工作流可使用新一代 ARM 运行器，定时任务与 CI 构建的冷启动耗时明显缩短。</description>
+      <title>[其他] 深度讨论：为什么现代建筑看起来越来越难看了？</title>
+      <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
+      <guid isPermaLink="false">abd4dc44a5d0ee49</guid>
+      <pubDate>Thu, 17 Dec 2026 08:09:41 +0000</pubDate>
+      <description>Works in Progress 长文引发 Hacker News 热烈讨论，探讨现代建筑审美趋同背后的建造成本、工业化材料与城市规划机制。</description>
     </item>
     <item>
-      <title>[财经市场] 云厂商上调 AI 算力资本开支指引，半导体板块走强</title>
-      <link>https://x.com/WSJmarkets</link>
-      <guid isPermaLink="false">demo-fin-004</guid>
-      <pubDate>Thu, 17 Dec 2026 02:37:38 +0000</pubDate>
-      <description>多家头部云服务商释放明年继续加码数据中心与 AI 基础设施投入的信号，带动芯片产业链与半导体指数集体上涨。</description>
+      <title>[学术科研] RSIGraph：面向大规模图推理的递归自改进多 Agent 规划器</title>
+      <link>https://arxiv.org/abs/2612.25152</link>
+      <guid isPermaLink="false">3da19c99a488835c</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+      <description>最新 arXiv 论文提出 RSIGraph 框架，通过执行反馈递归优化多智能体的图划分与任务拆解技能，由子 Agent 局部推理、主 Agent 汇总重构答案，显著提升复杂图算法推理表现。</description>
     </item>
     <item>
-      <title>[学术科研] 新基准发布：评测多 Agent 在长周期科研任务中的协同表现</title>
-      <link>https://arxiv.org</link>
-      <guid isPermaLink="false">demo-sci-005</guid>
-      <pubDate>Thu, 17 Dec 2026 00:37:38 +0000</pubDate>
-      <description>最新论文提出面向长周期科研场景的多智能体协同评测基准，系统评估大语言模型在文献综述、假设验证与代码核验中的分工效率。</description>
+      <title>[学术科研] C2Align 框架提出：校准医疗场景 Agent 大模型的临床风险预测</title>
+      <link>https://arxiv.org/abs/2612.25160</link>
+      <guid isPermaLink="false">31f5ad18d5b53c1b</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+      <description>论文针对医疗高风险场景下 Agent 大模型概率校准不足的问题，提出 C2Align 双分支对齐框架，在保持区分度的同时显著提升绝对临床风险预测的可靠性。</description>
     </item>
     <item>
-      <title>[国际热点] 全球 AI 治理峰会公布跨境安全评估透明标准</title>
-      <link>https://x.com/Reuters</link>
-      <guid isPermaLink="false">demo-world-006</guid>
-      <pubDate>Wed, 16 Dec 2026 22:37:38 +0000</pubDate>
-      <description>来自 30 多个国家的代表就前沿 AI 模型的自愿性安全评测与透明度框架达成共识，推动跨国监管协调。</description>
+      <title>[学术科研] 研究揭示：大模型在教育任务中的表现并不完全取决于其数学能力</title>
+      <link>https://arxiv.org/abs/2612.25177</link>
+      <guid isPermaLink="false">56b35180d09ac404</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+      <description>GradeDescent 实验表明，大模型自身解题能力主要在数据稀缺的零样本场景下发挥作用；一旦微调数据充足，面向学生的知识追踪与评分任务更依赖独立教学技能。</description>
+    </item>
+    <item>
+      <title>[财经市场] AI 视频初创公司 Higgsfield 揭秘高速增长打法与竞争壁垒</title>
+      <link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</link>
+      <guid isPermaLink="false">c15a5e33bf07a7d9</guid>
+      <pubDate>Thu, 17 Dec 2026 04:53:24 +0000</pubDate>
+      <description>Higgsfield 联合创始人接受 TechCrunch 采访，分享了这家 AI 视频生成初创公司实现快速商业化增长的核心动力，以及在激烈竞争中保持领先的产品策略。</description>
+    </item>
+    <item>
+      <title>[科技产品] 苹果零售员工直言 Vision Pro 像“已死产品”，仅 3 家门店备货</title>
+      <link>https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/</link>
+      <guid isPermaLink="false">a5d28ba22ae362ea</guid>
+      <pubDate>Thu, 17 Dec 2026 01:25:21 +0000</pubDate>
+      <description>据 TechCrunch 报道，苹果全美 269 家零售门店中目前仅剩 3 家仍在备货 Vision Pro，部分一线零售员工坦言该产品在终端市场已缺乏存在感。</description>
+    </item>
+    <item>
+      <title>[财经市场] 抹茶品牌 PerfectTed 全面引入 ChatGPT 与 Codex 驱动团队自动化</title>
+      <link>https://openai.com/business/customer-stories/perfectted</link>
+      <guid isPermaLink="false">a9e79e8ade0e8634</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>消费品牌 PerfectTed 分享其使用 ChatGPT、Codex 与 OpenAI API 进行创意生产和日常业务流程自动化的实践，展示传统消费品公司借助 AI 提效的路径。</description>
+    </item>
+    <item>
+      <title>[AI 前沿] DeepMind 发布 Gemini Live 1 与 Duplex 1，推进自然语音对话前沿</title>
+      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+      <guid isPermaLink="false">f2fa605e58ec3ccf</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+      <description>Google DeepMind 正式推出 Gemini Live 1 和支持全双工交互的 Gemini Live Duplex 1，进一步降低语音交互延迟并提升自然打断与实时对话体验。</description>
+    </item>
+    <item>
+      <title>[AI 前沿] DeepMind 推出 Gemini Titanium，强化前沿网络安全防御</title>
+      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
+      <guid isPermaLink="false">ec20092f3711ddfa</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
+      <description>Google DeepMind 发布面向前沿网络安全防御场景的 Gemini Titanium，旨在利用大模型能力自动化识别高危漏洞并提升大规模网络攻击防护效率。</description>
+    </item>
+    <item>
+      <title>[科技产品] 德国电信接入 OpenAI 与 Codex，将实时 AI 翻译带入电话通话</title>
+      <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+      <guid isPermaLink="false">b9e09e746230010f</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI 公布与德国电信的合作案例，后者基于 OpenAI 模型与 Codex 在传统语音通话中集成低延迟实时 AI 翻译能力，打破跨语言沟通壁垒。</description>
     </item>
   </channel>
 </rss>
