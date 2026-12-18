@@ -9,9 +9,400 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-17T17:47:00.418414+00:00",
-  "total_items": 37,
+  "updated_at": "2026-12-18T04:32:15.378511+00:00",
+  "total_items": 62,
   "items": [
+    {
+      "id": "bc3b7049edb44023",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "matt_d",
+      "original_title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "original_text": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 8 # Comments: 0",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "published_at": "2026-12-18T02:53:49+00:00",
+      "title_zh": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "summary_zh": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 8 # Comments: 0",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7746de6878ba81a6",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "original_text": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published_at": "2026-12-18T01:32:25+00:00",
+      "title_zh": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary_zh": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "19a6b5fb8cba925f",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Jagmeet Singh",
+      "original_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "original_text": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published_at": "2026-12-18T01:02:00+00:00",
+      "title_zh": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary_zh": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "0e7dd37f918d17f5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "frozenseven",
+      "original_title": "Mathocalypse Tracker",
+      "original_text": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 90 # Comments: 70",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "published_at": "2026-12-18T00:33:39+00:00",
+      "title_zh": "Mathocalypse Tracker",
+      "summary_zh": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 90 # Comments: 70",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a022d5edfb27bdc8",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "juxtaposicion",
+      "original_title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "original_text": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 66 # Comments: 14",
+      "url": "https://www.pi.website/blog/pi1",
+      "published_at": "2026-12-18T00:32:18+00:00",
+      "title_zh": "Π1: Expanding the Horizon of Physical Autonomy",
+      "summary_zh": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 66 # Comments: 14",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "92a3a67a6a2dcc05",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Kirsten Korosec",
+      "original_title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "original_text": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "published_at": "2026-12-17T22:55:45+00:00",
+      "title_zh": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "summary_zh": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "47f45443e0e4dd4c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "FedNazar",
+      "original_title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "original_text": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 59 # Comments: 16",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "published_at": "2026-12-17T22:46:15+00:00",
+      "title_zh": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "summary_zh": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 59 # Comments: 16",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5c32c56e01d655ce",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "weidlingc",
+      "original_title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "original_text": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 54 # Comments: 7",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "published_at": "2026-12-17T22:30:17+00:00",
+      "title_zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "summary_zh": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 54 # Comments: 7",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "35b54e5f8243a43e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Amanda Silberling",
+      "original_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "original_text": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published_at": "2026-12-17T22:16:36+00:00",
+      "title_zh": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary_zh": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "2d2da244a7a46451",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Kirsten Korosec",
+      "original_title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "original_text": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "published_at": "2026-12-17T21:03:48+00:00",
+      "title_zh": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "summary_zh": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "63f263801f7367ea",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "siamakfrey",
+      "original_title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "original_text": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "published_at": "2026-12-17T21:00:10+00:00",
+      "title_zh": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "summary_zh": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6336f4b7be6d8b1f",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Jagmeet Singh",
+      "original_title": "Mercor acknowledges customers paused projects after security incident",
+      "original_text": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "published_at": "2026-12-17T20:58:38+00:00",
+      "title_zh": "Mercor acknowledges customers paused projects after security incident",
+      "summary_zh": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "4a70df600f04035a",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Amanda Silberling",
+      "original_title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "original_text": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "published_at": "2026-12-17T20:52:29+00:00",
+      "title_zh": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary_zh": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "2ea3de41600aa857",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mahmoudimus",
+      "original_title": "Keycloak authentication bypass/account takeover vulnerability",
+      "original_text": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 309 # Comments: 85",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "published_at": "2026-12-17T20:44:55+00:00",
+      "title_zh": "Keycloak authentication bypass/account takeover vulnerability",
+      "summary_zh": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 309 # Comments: 85",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d144393c5f0ecad6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "toomuchtodo",
+      "original_title": "Magnolia, a free post-quantum CA operated in Europe",
+      "original_text": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 206 # Comments: 31",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "published_at": "2026-12-17T20:30:57+00:00",
+      "title_zh": "Magnolia, a free post-quantum CA operated in Europe",
+      "summary_zh": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 206 # Comments: 31",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a4b671a4dff51c5c",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "original_text": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published_at": "2026-12-17T19:55:41+00:00",
+      "title_zh": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary_zh": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "df5f8b9d12160ca7",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "sidharthkmenon",
+      "original_title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "original_text": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build . We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's \"whiteboard test\": could you sit down, whiteboard out your system, and defend its design decisions [2]? To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud. Instead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and v",
+      "url": "https://whiteboard.build/",
+      "published_at": "2026-12-17T19:35:30+00:00",
+      "title_zh": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "summary_zh": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagr",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "63d8af9cb5af2e27",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim Fernholz",
+      "original_title": "Small pipes could be a big business—if Autofac can automate it",
+      "original_text": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "published_at": "2026-12-17T19:30:32+00:00",
+      "title_zh": "Small pipes could be a big business—if Autofac can automate it",
+      "summary_zh": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty o",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "7f313bc976df277f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "melodyogonna",
+      "original_title": "Mojo v1.3.0",
+      "original_text": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 118 # Comments: 38",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "published_at": "2026-12-17T19:02:31+00:00",
+      "title_zh": "Mojo v1.3.0",
+      "summary_zh": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 118 # Comments: 38",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "529411201c6e6ae1",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Aisha Malik",
+      "original_title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "original_text": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "published_at": "2026-12-17T19:01:29+00:00",
+      "title_zh": "Google Finance lands on iPhone with a dedicated iOS app",
+      "summary_zh": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "d2c5683a0005f254",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "terramex",
+      "original_title": "Mistral 5 Nano and Flash",
+      "original_text": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1100 # Comments: 305",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "published_at": "2026-12-17T18:33:57+00:00",
+      "title_zh": "Mistral 5 Nano and Flash",
+      "summary_zh": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1100 # Comments: 305",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a7698175fa0aa778",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Rebecca Bellan",
+      "original_title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "original_text": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published_at": "2026-12-17T18:29:37+00:00",
+      "title_zh": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary_zh": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "293e9cf8213772ef",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mkmk",
+      "original_title": "1Password autofill leaked name, email and partial card numbers",
+      "original_text": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 386 # Comments: 187",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "published_at": "2026-12-17T17:43:42+00:00",
+      "title_zh": "1Password autofill leaked name, email and partial card numbers",
+      "summary_zh": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 386 # Comments: 187",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "aa3ea7c82288f40e",
       "source_name": "TechCrunch",
@@ -432,6 +823,40 @@
       "title_zh": "The campaign to push Northstar web browser into Linux distributions",
       "summary_zh": "Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 47 # Comments: 18",
       "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "848007e322ea62b9",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "npongratz",
+      "original_title": "BX3D Engine for NES",
+      "original_text": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 142 # Comments: 19",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "published_at": "2026-12-17T14:05:39+00:00",
+      "title_zh": "BX3D Engine for NES",
+      "summary_zh": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 142 # Comments: 19",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "dd1509c139eb8ef6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hcaz",
+      "original_title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "original_text": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 310 # Comments: 319",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "published_at": "2026-12-17T12:12:01+00:00",
+      "title_zh": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "summary_zh": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 310 # Comments: 319",
+      "category": "科技产品",
       "importance": 3,
       "tags": [
         "tech_community"
