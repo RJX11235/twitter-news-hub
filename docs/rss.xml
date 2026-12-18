@@ -4,7 +4,161 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Fri, 18 Dec 2026 04:32:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:29:53 +0000</lastBuildDate>
+    <item>
+      <title>[其他] AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’</title>
+      <link>https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/</link>
+      <guid isPermaLink="false">12f0df82160800b3</guid>
+      <pubDate>Fri, 18 Dec 2026 17:04:15 +0000</pubDate>
+      <description>The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Ask HN: What is the point of LICENCE in AI age?</title>
+      <link>https://news.ycombinator.com/item?id=50954030</link>
+      <guid isPermaLink="false">ac559db927eedc16</guid>
+      <pubDate>Fri, 18 Dec 2026 16:59:32 +0000</pubDate>
+      <description>If everyone is using AI, and it&#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why </description>
+    </item>
+    <item>
+      <title>[AI 前沿] Gemini Helium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <guid isPermaLink="false">d5f66f509930544b</guid>
+      <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
+      <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 169 # Comments: 128</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Gemini Helium</title>
+      <link>https://docs.cloud.google.com/gemini/platform/models/gemini/helium</link>
+      <guid isPermaLink="false">8d09cdaec4275607</guid>
+      <pubDate>Fri, 18 Dec 2026 16:24:46 +0000</pubDate>
+      <description>Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium Comments URL: https://news.ycombinator.com/item?id=50953462 Points: 24 # Comments: 6</description>
+    </item>
+    <item>
+      <title>[科技产品] Anthropic&#x27;s Rattle Language</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <guid isPermaLink="false">496e24f305498e1d</guid>
+      <pubDate>Fri, 18 Dec 2026 16:15:01 +0000</pubDate>
+      <description>Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 161 # Comments: 99</description>
+    </item>
+    <item>
+      <title>[AI 前沿] GPT‑Live‑1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2/</link>
+      <guid isPermaLink="false">54074e258ff9ea75</guid>
+      <pubDate>Fri, 18 Dec 2026 16:04:39 +0000</pubDate>
+      <description>Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 154 # Comments: 45</description>
+    </item>
+    <item>
+      <title>[AI 前沿] OpenAI adds live video chat to ChatGPT</title>
+      <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
+      <guid isPermaLink="false">89e5ed66400dbe23</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <description>This means users can show ChatGPT what&#x27;s around them through their phone camera to get answers based on what they&#x27;re seeing.</description>
+    </item>
+    <item>
+      <title>[其他] Nvidia&#x27;s Smooth Profit Margins Deserve More Scrutiny</title>
+      <link>https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138</link>
+      <guid isPermaLink="false">d700019a91a5c808</guid>
+      <pubDate>Fri, 18 Dec 2026 15:26:17 +0000</pubDate>
+      <description>Article URL: https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138 Comments URL: https://news.ycombinator.com/item?id=50952722 Points: 37 # Comments: 27</description>
+    </item>
+    <item>
+      <title>[科技产品] Run Gemma 4 faster on desktop with new LiteRT accelerators</title>
+      <link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
+      <guid isPermaLink="false">3a13c726594b47ff</guid>
+      <pubDate>Fri, 18 Dec 2026 14:57:47 +0000</pubDate>
+      <description>Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 16 # Comments: 4</description>
+    </item>
+    <item>
+      <title>[科技产品] The Future of Libjpeg-Turbo</title>
+      <link>https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959</link>
+      <guid isPermaLink="false">7b7d152b61d75f88</guid>
+      <pubDate>Fri, 18 Dec 2026 14:18:32 +0000</pubDate>
+      <description>Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 77 # Comments: 38</description>
+    </item>
+    <item>
+      <title>[其他] Contabo got pwned. How bad is it? They&#x27;d like to know too</title>
+      <link>https://chalmovsky.com/posts/contabo</link>
+      <guid isPermaLink="false">ace30183eba7961e</guid>
+      <pubDate>Fri, 18 Dec 2026 14:10:45 +0000</pubDate>
+      <description>Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 193 # Comments: 43</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Using Apple&#x27;s foundation models in Wolfram Language sessions</title>
+      <link>https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</link>
+      <guid isPermaLink="false">d705ad8e56397d04</guid>
+      <pubDate>Fri, 18 Dec 2026 13:52:56 +0000</pubDate>
+      <description>Article URL: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659 Comments URL: https://news.ycombinator.com/item?id=50951473 Points: 53 # Comments: 15</description>
+    </item>
+    <item>
+      <title>[科技产品] Long Live Anna&#x27;s Archive</title>
+      <link>https://murugappan.com/long-live-annas-archive/</link>
+      <guid isPermaLink="false">5bb17b8428f3161a</guid>
+      <pubDate>Fri, 18 Dec 2026 13:33:32 +0000</pubDate>
+      <description>Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 659 # Comments: 189</description>
+    </item>
+    <item>
+      <title>[其他] The irony behind Anna&#x27;s Archive shutdown</title>
+      <link>https://carette.xyz/posts/money_vs_justice/</link>
+      <guid isPermaLink="false">81d13c3e834abd65</guid>
+      <pubDate>Fri, 18 Dec 2026 12:27:33 +0000</pubDate>
+      <description>Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 195 # Comments: 50</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Ask HN: Should HN have its own /meet page?</title>
+      <link>https://news.ycombinator.com/item?id=50950472</link>
+      <guid isPermaLink="false">742a545ebc32d344</guid>
+      <pubDate>Fri, 18 Dec 2026 12:25:18 +0000</pubDate>
+      <description>meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I&#x27;d like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he w</description>
+    </item>
+    <item>
+      <title>[国际热点] Glasskube (YC S24) Is Hiring a Founding GTM in Chicago</title>
+      <link>https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm</link>
+      <guid isPermaLink="false">9bb0d12c3ff87195</guid>
+      <pubDate>Fri, 18 Dec 2026 12:01:11 +0000</pubDate>
+      <description>Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0</description>
+    </item>
+    <item>
+      <title>[科技产品] IP address retention by ISPs approved in Germany</title>
+      <link>https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</link>
+      <guid isPermaLink="false">cdad49cf9370fcc8</guid>
+      <pubDate>Fri, 18 Dec 2026 11:30:32 +0000</pubDate>
+      <description>Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 375 # Comments: 276</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Lies, Damned Lies, and AI Benchmarks</title>
+      <link>https://hamel.dev/blog/posts/benchmarks/</link>
+      <guid isPermaLink="false">a42ddbd5edf496d4</guid>
+      <pubDate>Fri, 18 Dec 2026 08:44:07 +0000</pubDate>
+      <description>Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 333 # Comments: 140</description>
+    </item>
+    <item>
+      <title>[科技产品] NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</title>
+      <link>https://github.com/jonathanmuller/NoModem</link>
+      <guid isPermaLink="false">88650670be33e2b4</guid>
+      <pubDate>Fri, 18 Dec 2026 05:40:48 +0000</pubDate>
+      <description>Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 514 # Comments: 142</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Open-source ~30 MB Go alternative to OpenAI Skydive</title>
+      <link>https://github.com/web-casa/divemakeup</link>
+      <guid isPermaLink="false">2a26ba02543d4e69</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:04 +0000</pubDate>
+      <description>Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 221 # Comments: 108</description>
+    </item>
+    <item>
+      <title>[国际热点] The Hacker News community in your city</title>
+      <link>https://meet.hn</link>
+      <guid isPermaLink="false">174b9762978ab635</guid>
+      <pubDate>Fri, 18 Dec 2026 04:55:30 +0000</pubDate>
+      <description>Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 69</description>
+    </item>
+    <item>
+      <title>[科技产品] My first hardware project in Shenzhen</title>
+      <link>https://livingmechanisms.com/blog/piaf-in-shenzhen/</link>
+      <guid isPermaLink="false">048797806f15a804</guid>
+      <pubDate>Fri, 18 Dec 2026 03:26:32 +0000</pubDate>
+      <description>Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 228 # Comments: 99</description>
+    </item>
     <item>
       <title>[学术科研] Formally Verifying Signal&#x27;s Security at the Machine-Code Level</title>
       <link>https://arxiv.org/abs/2612.26424</link>
@@ -160,6 +314,27 @@
       <description>French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.</description>
     </item>
     <item>
+      <title>[AI 前沿] Lovable now lets you vibe-code native iOS and Android apps</title>
+      <link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link>
+      <guid isPermaLink="false">e5f0b4156fa3d4de</guid>
+      <pubDate>Thu, 17 Dec 2026 18:09:35 +0000</pubDate>
+      <description>The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple&#x27;s and Google&#x27;s app stores.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Meta’s Muse wants to be the voice of your app</title>
+      <link>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</link>
+      <guid isPermaLink="false">96e93181cf895db7</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:31 +0000</pubDate>
+      <description>The same model powering Muse&#x27;s voice interactions is now available to developers.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Claude will now let you trigger tasks and write emails by voice</title>
+      <link>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</link>
+      <guid isPermaLink="false">0cdb6ac63772f77f</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:08 +0000</pubDate>
+      <description>Claude can also now live translate a conversation with another person</description>
+    </item>
+    <item>
       <title>[AI 前沿] 1Password autofill leaked name, email and partial card numbers</title>
       <link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
       <guid isPermaLink="false">293e9cf8213772ef</guid>
@@ -179,181 +354,6 @@
       <guid isPermaLink="false">e055e1d5833a77a7</guid>
       <pubDate>Thu, 17 Dec 2026 17:30:00 +0000</pubDate>
       <description>With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.</description>
-    </item>
-    <item>
-      <title>[科技产品] Go 1.28 Release Candidate is released</title>
-      <link>https://go.dev/doc/go1.28</link>
-      <guid isPermaLink="false">eb570c8874224c4b</guid>
-      <pubDate>Thu, 17 Dec 2026 17:08:18 +0000</pubDate>
-      <description>Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 14 # Comments: 3</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Claude Conjectures</title>
-      <link>https://www.anthropic.com/conjectures</link>
-      <guid isPermaLink="false">699859a80f98f8df</guid>
-      <pubDate>Thu, 17 Dec 2026 17:05:34 +0000</pubDate>
-      <description>Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 49 # Comments: 11</description>
-    </item>
-    <item>
-      <title>[其他] The Shrinking Half-Life of an Inference Advantage</title>
-      <link>https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage</link>
-      <guid isPermaLink="false">73d47c99c7294fd9</guid>
-      <pubDate>Thu, 17 Dec 2026 17:02:18 +0000</pubDate>
-      <description>Article URL: https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage Comments URL: https://news.ycombinator.com/item?id=50938821 Points: 9 # Comments: 0</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Tasklet (YC P26) Is Hiring for Customer Success in SF</title>
-      <link>https://tasklet.ai/careers/customer-success-engineer</link>
-      <guid isPermaLink="false">382d0e7773967fd4</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:14 +0000</pubDate>
-      <description>Article URL: https://tasklet.ai/careers/customer-success-engineer Comments URL: https://news.ycombinator.com/item?id=50938786 Points: 0 # Comments: 0</description>
-    </item>
-    <item>
-      <title>[科技产品] Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll</title>
-      <link>https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/</link>
-      <guid isPermaLink="false">6ee18dddc49a2db1</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <description>The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Pocket says it has sold 600k devices as it preps to launch an agent for work automation</title>
-      <link>https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/</link>
-      <guid isPermaLink="false">1469eee7245802b5</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Readwise Books launches its all-in-one alternative to Kindle and Goodreads</title>
-      <link>https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/</link>
-      <guid isPermaLink="false">e501facf08d81011</guid>
-      <pubDate>Thu, 17 Dec 2026 16:57:03 +0000</pubDate>
-      <description>The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Google suspended our whole GCP project on a suspected Gemini terms violation</title>
-      <link>https://canarics.com/blog/google-suspended-our-gcp-project</link>
-      <guid isPermaLink="false">095028da83b4b782</guid>
-      <pubDate>Thu, 17 Dec 2026 16:45:43 +0000</pubDate>
-      <description>Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 37 # Comments: 11</description>
-    </item>
-    <item>
-      <title>[其他] WebKit Features for Safari 27.3</title>
-      <link>https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</link>
-      <guid isPermaLink="false">9ec96bf6503ed54b</guid>
-      <pubDate>Thu, 17 Dec 2026 16:40:27 +0000</pubDate>
-      <description>Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/ Comments URL: https://news.ycombinator.com/item?id=50938459 Points: 36 # Comments: 18</description>
-    </item>
-    <item>
-      <title>[其他] I Miss My Humans</title>
-      <link>https://www.parand.com/i-miss-my-humans.html</link>
-      <guid isPermaLink="false">c88807d723e52e1f</guid>
-      <pubDate>Thu, 17 Dec 2026 16:38:20 +0000</pubDate>
-      <description>Article URL: https://www.parand.com/i-miss-my-humans.html Comments URL: https://news.ycombinator.com/item?id=50938432 Points: 47 # Comments: 44</description>
-    </item>
-    <item>
-      <title>[国际热点] US population sees sharp decline in growth as more leave country than enter</title>
-      <link>https://www.bbc.com/news/articles/cq4gnn299rddo</link>
-      <guid isPermaLink="false">38b385c5f5842df2</guid>
-      <pubDate>Thu, 17 Dec 2026 16:29:24 +0000</pubDate>
-      <description>Article URL: https://www.bbc.com/news/articles/cq4gnn299rddo Comments URL: https://news.ycombinator.com/item?id=50938286 Points: 43 # Comments: 18</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Mistral 5 Flash and Nano</title>
-      <link>https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7</link>
-      <guid isPermaLink="false">1868313c1684a18f</guid>
-      <pubDate>Thu, 17 Dec 2026 16:05:10 +0000</pubDate>
-      <description>Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 200 # Comments: 53</description>
-    </item>
-    <item>
-      <title>[财经市场] Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer</title>
-      <link>https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/</link>
-      <guid isPermaLink="false">8374e3eb2ac633bc</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-      <description>Marathon Fusion is pivoting to become a &quot;full-stack&quot; fusion startup. But to get there, it&#x27;ll need a profitable market for its devices.</description>
-    </item>
-    <item>
-      <title>[其他] Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists</title>
-      <link>https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists</link>
-      <guid isPermaLink="false">b8b267658974612a</guid>
-      <pubDate>Thu, 17 Dec 2026 15:52:14 +0000</pubDate>
-      <description>Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists Comments URL: https://news.ycombinator.com/item?id=50937717 Points: 160 # Comments: 52</description>
-    </item>
-    <item>
-      <title>[AI 前沿] New Mistral Model</title>
-      <link>https://twitter.com/MistralAI/status/2133584867233268201</link>
-      <guid isPermaLink="false">9aa458c6f1bbbcf0</guid>
-      <pubDate>Thu, 17 Dec 2026 15:30:01 +0000</pubDate>
-      <description>Article URL: https://twitter.com/MistralAI/status/2133584867233268201 Comments URL: https://news.ycombinator.com/item?id=50937281 Points: 98 # Comments: 15</description>
-    </item>
-    <item>
-      <title>[科技产品] USB Lidar</title>
-      <link>https://github.com/RemiFM/USB-LiDAR-VL53L9</link>
-      <guid isPermaLink="false">a21a2a01dc67d0ac</guid>
-      <pubDate>Thu, 17 Dec 2026 15:17:25 +0000</pubDate>
-      <description>Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 76 # Comments: 21</description>
-    </item>
-    <item>
-      <title>[AI 前沿] OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM</title>
-      <link>https://opencode.ai/changelog/v2.6.0</link>
-      <guid isPermaLink="false">a510a3146ad2bf78</guid>
-      <pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate>
-      <description>Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 402 # Comments: 206</description>
-    </item>
-    <item>
-      <title>[国际热点] Bill C-22 Creates the Data Target Ottawa&#x27;s Own Threat Assessment Warns About</title>
-      <link>https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/</link>
-      <guid isPermaLink="false">abbbc944751c2bf4</guid>
-      <pubDate>Thu, 17 Dec 2026 14:45:10 +0000</pubDate>
-      <description>Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id</description>
-    </item>
-    <item>
-      <title>[其他] Bill C-22&#x27;s passage is a generational mistake</title>
-      <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
-      <guid isPermaLink="false">de8f6d27aee50bd0</guid>
-      <pubDate>Thu, 17 Dec 2026 14:24:52 +0000</pubDate>
-      <description>Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 669 # Comments: 154</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Ask HN: Google disabled my company&#x27;s billing mail out of the blue</title>
-      <link>https://news.ycombinator.com/item?id=50936177</link>
-      <guid isPermaLink="false">2d5691fa8074f856</guid>
-      <pubDate>Thu, 17 Dec 2026 14:24:41 +0000</pubDate>
-      <description>Hey, Long time lurker here. I simply don&#x27;t know where to ask for advice. My company&#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can&#x27;t login because of the broken SMS</description>
-    </item>
-    <item>
-      <title>[科技产品] CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection</title>
-      <link>https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</link>
-      <guid isPermaLink="false">9ab7068b1b12be06</guid>
-      <pubDate>Thu, 17 Dec 2026 14:22:02 +0000</pubDate>
-      <description>Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 148 # Comments: 53</description>
-    </item>
-    <item>
-      <title>[科技产品] PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)</title>
-      <link>https://news.ycombinator.com/item?id=50936068</link>
-      <guid isPermaLink="false">f1da3908b4125ade</guid>
-      <pubDate>Thu, 17 Dec 2026 14:18:13 +0000</pubDate>
-      <description>https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 h</description>
-    </item>
-    <item>
-      <title>[AI 前沿] The campaign to push Northstar web browser into Linux distributions</title>
-      <link>https://lwn.net/Articles/1102738/</link>
-      <guid isPermaLink="false">705ae1449f4b7523</guid>
-      <pubDate>Thu, 17 Dec 2026 14:06:34 +0000</pubDate>
-      <description>Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 47 # Comments: 18</description>
-    </item>
-    <item>
-      <title>[其他] BX3D Engine for NES</title>
-      <link>https://www.bxfoundry.com/bx3d/</link>
-      <guid isPermaLink="false">848007e322ea62b9</guid>
-      <pubDate>Thu, 17 Dec 2026 14:05:39 +0000</pubDate>
-      <description>https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 142 # Comments: 19</description>
-    </item>
-    <item>
-      <title>[科技产品] UK House of Lords to be scrapped in Burnham&#x27;s 10-year plan</title>
-      <link>https://www.bbc.co.uk/news/live/c6n4e8gd77yrt</link>
-      <guid isPermaLink="false">dd1509c139eb8ef6</guid>
-      <pubDate>Thu, 17 Dec 2026 12:12:01 +0000</pubDate>
-      <description>Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 310 # Comments: 319</description>
     </item>
   </channel>
 </rss>
