@@ -4,7 +4,77 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Sat, 19 Dec 2026 04:26:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:42:11 +0000</lastBuildDate>
+    <item>
+      <title>[其他] Low Tech Webring Directory</title>
+      <link>https://emreed.net/LowTech_Directory</link>
+      <guid isPermaLink="false">33542b28bbbad40a</guid>
+      <pubDate>Sat, 19 Dec 2026 16:16:56 +0000</pubDate>
+      <description>Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 6 # Comments: 0</description>
+    </item>
+    <item>
+      <title>[科技产品] Mitnc – MIT for everyone except Anthropic license</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <guid isPermaLink="false">da8a37e0b4973d67</guid>
+      <pubDate>Sat, 19 Dec 2026 16:14:51 +0000</pubDate>
+      <description>Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 4 # Comments: 1</description>
+    </item>
+    <item>
+      <title>[其他] Self-hosting your own media considered harmful according to YouTube (2025)</title>
+      <link>https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</link>
+      <guid isPermaLink="false">bb07ac3fc64ecc6c</guid>
+      <pubDate>Sat, 19 Dec 2026 15:58:33 +0000</pubDate>
+      <description>Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 14 # Comments: 1</description>
+    </item>
+    <item>
+      <title>[其他] Semantic Versioning Is Dead</title>
+      <link>https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</link>
+      <guid isPermaLink="false">d94dee246e04ed17</guid>
+      <pubDate>Sat, 19 Dec 2026 15:53:34 +0000</pubDate>
+      <description>Article URL: https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html Comments URL: https://news.ycombinator.com/item?id=50966255 Points: 5 # Comments: 2</description>
+    </item>
+    <item>
+      <title>[其他] 1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach</title>
+      <link>https://m.slashdot.org/story/459730</link>
+      <guid isPermaLink="false">6ddfb901df29cb55</guid>
+      <pubDate>Sat, 19 Dec 2026 15:15:45 +0000</pubDate>
+      <description>Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 25 # Comments: 10</description>
+    </item>
+    <item>
+      <title>[其他] Anthropic is becoming one of the greatest threats to scientific freedom</title>
+      <link>https://twitter.com/mark_k/status/2134189805395120497</link>
+      <guid isPermaLink="false">5e63ddd64ea6a6dd</guid>
+      <pubDate>Sat, 19 Dec 2026 14:06:24 +0000</pubDate>
+      <description>Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 451 # Comments: 162</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Former employees say OpenAI and Anthropic prioritized winning over safety</title>
+      <link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
+      <guid isPermaLink="false">a99c6c9ba564fe37</guid>
+      <pubDate>Sat, 19 Dec 2026 13:39:22 +0000</pubDate>
+      <description>Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 144 # Comments: 109</description>
+    </item>
+    <item>
+      <title>[AI 前沿] The Wastefulness of Tech</title>
+      <link>https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/</link>
+      <guid isPermaLink="false">2af6da72d3be3e6f</guid>
+      <pubDate>Sat, 19 Dec 2026 13:30:02 +0000</pubDate>
+      <description>Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 247 # Comments: 168</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
+      <link>https://news.ycombinator.com/item?id=50962809</link>
+      <guid isPermaLink="false">6a0ffece644964cf</guid>
+      <pubDate>Sat, 19 Dec 2026 08:04:59 +0000</pubDate>
+      <description>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then</description>
+    </item>
+    <item>
+      <title>[其他] Gitlab.com now supports post-quantum SSH keys</title>
+      <link>https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</link>
+      <guid isPermaLink="false">25ca8cc582b9536f</guid>
+      <pubDate>Sat, 19 Dec 2026 03:32:27 +0000</pubDate>
+      <description>Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 226 # Comments: 36</description>
+    </item>
     <item>
       <title>[AI 前沿] Ask HN: How can one help improve open models?</title>
       <link>https://news.ycombinator.com/item?id=50960937</link>
@@ -284,76 +354,6 @@
       <guid isPermaLink="false">742a545ebc32d344</guid>
       <pubDate>Fri, 18 Dec 2026 12:25:18 +0000</pubDate>
       <description>meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I&#x27;d like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he w</description>
-    </item>
-    <item>
-      <title>[国际热点] Glasskube (YC S24) Is Hiring a Founding GTM in Chicago</title>
-      <link>https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm</link>
-      <guid isPermaLink="false">9bb0d12c3ff87195</guid>
-      <pubDate>Fri, 18 Dec 2026 12:01:11 +0000</pubDate>
-      <description>Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0</description>
-    </item>
-    <item>
-      <title>[科技产品] IP address retention by ISPs approved in Germany</title>
-      <link>https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</link>
-      <guid isPermaLink="false">cdad49cf9370fcc8</guid>
-      <pubDate>Fri, 18 Dec 2026 11:30:32 +0000</pubDate>
-      <description>Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 375 # Comments: 276</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Lies, Damned Lies, and AI Benchmarks</title>
-      <link>https://hamel.dev/blog/posts/benchmarks/</link>
-      <guid isPermaLink="false">a42ddbd5edf496d4</guid>
-      <pubDate>Fri, 18 Dec 2026 08:44:07 +0000</pubDate>
-      <description>Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 333 # Comments: 140</description>
-    </item>
-    <item>
-      <title>[科技产品] NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</title>
-      <link>https://github.com/jonathanmuller/NoModem</link>
-      <guid isPermaLink="false">88650670be33e2b4</guid>
-      <pubDate>Fri, 18 Dec 2026 05:40:48 +0000</pubDate>
-      <description>Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 514 # Comments: 142</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Open-source ~30 MB Go alternative to OpenAI Skydive</title>
-      <link>https://github.com/web-casa/divemakeup</link>
-      <guid isPermaLink="false">2a26ba02543d4e69</guid>
-      <pubDate>Fri, 18 Dec 2026 05:30:04 +0000</pubDate>
-      <description>Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 221 # Comments: 108</description>
-    </item>
-    <item>
-      <title>[国际热点] The Hacker News community in your city</title>
-      <link>https://meet.hn</link>
-      <guid isPermaLink="false">174b9762978ab635</guid>
-      <pubDate>Fri, 18 Dec 2026 04:55:30 +0000</pubDate>
-      <description>Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 69</description>
-    </item>
-    <item>
-      <title>[科技产品] My first hardware project in Shenzhen</title>
-      <link>https://livingmechanisms.com/blog/piaf-in-shenzhen/</link>
-      <guid isPermaLink="false">048797806f15a804</guid>
-      <pubDate>Fri, 18 Dec 2026 03:26:32 +0000</pubDate>
-      <description>Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 228 # Comments: 99</description>
-    </item>
-    <item>
-      <title>[学术科研] Formally Verifying Signal&#x27;s Security at the Machine-Code Level</title>
-      <link>https://arxiv.org/abs/2612.26424</link>
-      <guid isPermaLink="false">bc3b7049edb44023</guid>
-      <pubDate>Fri, 18 Dec 2026 02:53:49 +0000</pubDate>
-      <description>Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 8 # Comments: 0</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</title>
-      <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
-      <guid isPermaLink="false">7746de6878ba81a6</guid>
-      <pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
-      <description>After a bumpy year, Murati&#x27;s Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] India’s deep tech ambitions collide with its VCs’ risk appetite</title>
-      <link>https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/</link>
-      <guid isPermaLink="false">19a6b5fb8cba925f</guid>
-      <pubDate>Fri, 18 Dec 2026 01:02:00 +0000</pubDate>
-      <description>Copperhead&#x27;s fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.</description>
     </item>
   </channel>
 </rss>
