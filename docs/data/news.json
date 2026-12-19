@@ -9,9 +9,417 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-18T17:29:53.024244+00:00",
-  "total_items": 87,
+  "updated_at": "2026-12-19T04:26:37.057285+00:00",
+  "total_items": 112,
   "items": [
+    {
+      "id": "1747bbfdb23865a8",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "qwertyforce",
+      "original_title": "Ask HN: How can one help improve open models?",
+      "original_text": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 50 # Comments: 15",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "published_at": "2026-12-19T03:07:18+00:00",
+      "title_zh": "Ask HN: How can one help improve open models?",
+      "summary_zh": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 50 # Comments: 15",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "25becf849cd36dac",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Zack Whittaker",
+      "original_title": "Cybersecurity leaders are not alright",
+      "original_text": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "published_at": "2026-12-19T02:45:00+00:00",
+      "title_zh": "Cybersecurity leaders are not alright",
+      "summary_zh": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "69815555705a7e74",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "cwaffles",
+      "original_title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "original_text": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 94 # Comments: 59",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "published_at": "2026-12-19T01:31:44+00:00",
+      "title_zh": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "summary_zh": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 94 # Comments: 59",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "56acda677a15eae6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "handfuloflight",
+      "original_title": "Muse Video 2",
+      "original_text": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 71 # Comments: 49",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "published_at": "2026-12-19T01:23:13+00:00",
+      "title_zh": "Muse Video 2",
+      "summary_zh": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 71 # Comments: 49",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3dc5165d151c1d7d",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "What Colossal didn’t say about its dire wolves",
+      "original_text": "The dire wolf story is coming apart.",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "published_at": "2026-12-19T01:10:18+00:00",
+      "title_zh": "What Colossal didn’t say about its dire wolves",
+      "summary_zh": "The dire wolf story is coming apart.",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "d28fc1877bc1c49f",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "original_text": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "title_zh": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary_zh": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "b57b68ee5697aa9b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "modulovalue",
+      "original_title": "Three bugs in Anthropic's verified Rattle parser",
+      "original_text": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 360 # Comments: 86",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "published_at": "2026-12-18T23:17:24+00:00",
+      "title_zh": "Three bugs in Anthropic's verified Rattle parser",
+      "summary_zh": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 360 # Comments: 86",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "be0a20131cab9154",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "matt_d",
+      "original_title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "original_text": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 23 # Comments: 3",
+      "url": "https://arxiv.org/abs/2612.14168",
+      "published_at": "2026-12-18T23:14:46+00:00",
+      "title_zh": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "summary_zh": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 23 # Comments: 3",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "f5039ea58708d826",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Betelbuddy",
+      "original_title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "original_text": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 60 # Comments: 2",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "published_at": "2026-12-18T22:32:29+00:00",
+      "title_zh": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "summary_zh": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 60 # Comments: 2",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d8616a9e6f8ca620",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "original_text": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "published_at": "2026-12-18T22:30:13+00:00",
+      "title_zh": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "summary_zh": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "5600f3c41c060f45",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Sarah Perez",
+      "original_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "original_text": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "title_zh": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary_zh": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "b38d954d2d6ce4ec",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "crtasm",
+      "original_title": "Immich v4.0",
+      "original_text": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 210 # Comments: 84",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "published_at": "2026-12-18T21:51:46+00:00",
+      "title_zh": "Immich v4.0",
+      "summary_zh": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 210 # Comments: 84",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b2d1bae88ddc4645",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "notfried",
+      "original_title": "GTA VI Now Playable at 30 FPS on Linux",
+      "original_text": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 290 # Comments: 265",
+      "url": "https://portwatch-vi.xyz/",
+      "published_at": "2026-12-18T21:47:17+00:00",
+      "title_zh": "GTA VI Now Playable at 30 FPS on Linux",
+      "summary_zh": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 290 # Comments: 265",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3989a83618124f0d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "giancarlostoro",
+      "original_title": "Muse Glimmer 1.5",
+      "original_text": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 398 # Comments: 121",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "published_at": "2026-12-18T21:24:54+00:00",
+      "title_zh": "Muse Glimmer 1.5",
+      "summary_zh": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 398 # Comments: 121",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8d76e4de44fb7268",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "MadrasThorn",
+      "original_title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "original_text": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 214 # Comments: 82",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "published_at": "2026-12-18T20:56:56+00:00",
+      "title_zh": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "summary_zh": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 214 # Comments: 82",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "dcdb175f80f040f5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hyproxia",
+      "original_title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "original_text": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 47 # Comments: 5",
+      "url": "https://subjective.work/blog/piskuit/en.html",
+      "published_at": "2026-12-18T20:51:03+00:00",
+      "title_zh": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "summary_zh": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 47 # Comments: 5",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7f0fda0ac2ec3e9e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "aghuang",
+      "original_title": "New versions of CockroachDB are going to be closed source",
+      "original_text": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 264 # Comments: 174",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "published_at": "2026-12-18T20:50:26+00:00",
+      "title_zh": "New versions of CockroachDB are going to be closed source",
+      "summary_zh": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 264 # Comments: 174",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "f7a0e2eee2b39cf8",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Rebecca Bellan",
+      "original_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "original_text": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "title_zh": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary_zh": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "8752a9626bb9f6f1",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "colejohnson66",
+      "original_title": "Bongo Cat",
+      "original_text": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 195 # Comments: 28",
+      "url": "https://bongo.cat/",
+      "published_at": "2026-12-18T20:06:49+00:00",
+      "title_zh": "Bongo Cat",
+      "summary_zh": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 195 # Comments: 28",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d9f47b82fc2ebfc7",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "V3sr",
+      "original_title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "original_text": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 242 # Comments: 80",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "published_at": "2026-12-18T19:57:18+00:00",
+      "title_zh": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "summary_zh": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 242 # Comments: 80",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "badbccc828437647",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "TechCrunch Events",
+      "original_title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "original_text": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "published_at": "2026-12-18T19:29:10+00:00",
+      "title_zh": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "summary_zh": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "dac1308081e24a48",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "dp-hackernews",
+      "original_title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "original_text": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 400 # Comments: 76",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "published_at": "2026-12-18T18:20:59+00:00",
+      "title_zh": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "summary_zh": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 400 # Comments: 76",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5cd337340b5a0223",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "rendx",
+      "original_title": "Anna's Archive Torrent Swarm Triage",
+      "original_text": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 961 # Comments: 288",
+      "url": "https://project-elyx.github.io/ATor/",
+      "published_at": "2026-12-18T18:06:01+00:00",
+      "title_zh": "Anna's Archive Torrent Swarm Triage",
+      "summary_zh": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 961 # Comments: 288",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "bcd83a8c656f002a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "rendx",
+      "original_title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "original_text": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 246 # Comments: 18",
+      "url": "https://github.com/emberian/swarmholler",
+      "published_at": "2026-12-18T18:04:36+00:00",
+      "title_zh": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "summary_zh": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Sw",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "12f0df82160800b3",
       "source_name": "TechCrunch",
@@ -41,6 +449,23 @@
       "title_zh": "Ask HN: What is the point of LICENCE in AI age?",
       "summary_zh": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why ",
       "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b36de114d6e3bd8d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jruohonen",
+      "original_title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "original_text": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 118 # Comments: 85",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "published_at": "2026-12-18T16:48:29+00:00",
+      "title_zh": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "summary_zh": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 118 # Comments: 85",
+      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
