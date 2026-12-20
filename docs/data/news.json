@@ -9,9 +9,230 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-20T04:08:42.029944+00:00",
-  "total_items": 153,
+  "updated_at": "2026-12-20T16:59:55.660792+00:00",
+  "total_items": 168,
   "items": [
+    {
+      "id": "c98798dac129daff",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "aghuang",
+      "original_title": "It's (Already) Too Late",
+      "original_text": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 15 # Comments: 3",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "published_at": "2026-12-20T16:41:00+00:00",
+      "title_zh": "It's (Already) Too Late",
+      "summary_zh": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 15 # Comments: 3",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e31198c1f048eeac",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "original_text": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "title_zh": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary_zh": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "c3f6e73c2e703bd5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "wallflower",
+      "original_title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "original_text": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 14 # Comments: 1",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "published_at": "2026-12-20T15:23:44+00:00",
+      "title_zh": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "summary_zh": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 14 # Comments: 1",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fdee3fd67833330c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "csomar",
+      "original_title": "Ask HN: What are your predictions for 2027?",
+      "original_text": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none? 2016: https://news.ycombinator.com/item?id=10809767 2015: https://news.ycombinator.com/item?id=8822723 2014: https://news.ycombinator.com/item?id=6994370 2013: none? 2012: https://news.ycombinator.com/item?id=3395201 2011: https://news.ycombinator.com/item?id=1970023 2010: https://news.ycombinator.com/item?id=1025681 Comments URL: https://news.ycombinator.com/item?id=50977627 Points: 17 # Comments: 31",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "published_at": "2026-12-20T15:06:01+00:00",
+      "title_zh": "Ask HN: What are your predictions for 2027?",
+      "summary_zh": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.c",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5665cf93ed4088da",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "JiachengMiao25",
+      "original_title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "original_text": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 51 # Comments: 3",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "published_at": "2026-12-20T14:40:15+00:00",
+      "title_zh": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "summary_zh": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 51 # Comments: 3",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "68a710b81f24a719",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "unknownboard",
+      "original_title": "What RLHF and human in the loop mean",
+      "original_text": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 27 # Comments: 4",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "published_at": "2026-12-20T13:27:42+00:00",
+      "title_zh": "What RLHF and human in the loop mean",
+      "summary_zh": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 27 # Comments: 4",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5653c4ccae800c90",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ashbreaker",
+      "original_title": "Block Anthropic traffic from your websites",
+      "original_text": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 918 # Comments: 393",
+      "url": "https://github.com/LEXUGE/robotic",
+      "published_at": "2026-12-20T12:37:23+00:00",
+      "title_zh": "Block Anthropic traffic from your websites",
+      "summary_zh": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 918 # Comments: 393",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "881f2e4eec902c03",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ferfumarma",
+      "original_title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "original_text": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 388 # Comments: 217",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "published_at": "2026-12-20T11:13:15+00:00",
+      "title_zh": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary_zh": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 388 # Comments: 217",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "45c01e825064ed1a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "vrganj",
+      "original_title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "original_text": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 243 # Comments: 140",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "published_at": "2026-12-20T10:44:11+00:00",
+      "title_zh": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "summary_zh": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 243 # Comments: 140",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "08fc1cae59bb88a5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "qwertox",
+      "original_title": "40C3 – Schedule Calendar",
+      "original_text": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 127 # Comments: 11",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "published_at": "2026-12-20T10:20:00+00:00",
+      "title_zh": "40C3 – Schedule Calendar",
+      "summary_zh": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 127 # Comments: 11",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e0ff94536337fb41",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "johndamaia",
+      "original_title": "Show HN: A web browser for going down rabbit holes",
+      "original_text": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally. It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority. The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!) I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place. I'd love to hear what you think, good or bad! Comments URL: https://news.ycombinator.com/item?id=50975131 Points:",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "published_at": "2026-12-20T09:50:06+00:00",
+      "title_zh": "Show HN: A web browser for going down rabbit holes",
+      "summary_zh": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a4348eae4e6a124f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "iamank",
+      "original_title": "Can Archives Remain Open in the Age of AI?",
+      "original_text": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 47 # Comments: 15",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "published_at": "2026-12-20T07:51:46+00:00",
+      "title_zh": "Can Archives Remain Open in the Age of AI?",
+      "summary_zh": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 47 # Comments: 15",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "49611ffbc6911667",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "colinmcd",
+      "original_title": "TypeScript's new Content Mapper API is a big deal",
+      "original_text": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 392 # Comments: 101",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "published_at": "2026-12-20T07:48:49+00:00",
+      "title_zh": "TypeScript's new Content Mapper API is a big deal",
+      "summary_zh": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 392 # Comments: 101",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "645af50809bccd5c",
       "source_name": "Hacker News Frontpage",
@@ -431,6 +652,40 @@
       "published_at": "2026-12-19T15:15:45+00:00",
       "title_zh": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
       "summary_zh": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 25 # Comments: 10",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6ff7f6c49453903d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "bookofjoe",
+      "original_title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "original_text": "Article URL: https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html Comments URL: https://news.ycombinator.com/item?id=50965336 Points: 22 # Comments: 6",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "published_at": "2026-12-19T14:32:01+00:00",
+      "title_zh": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "summary_zh": "Article URL: https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html Comments URL: https://news.ycombinator.com/item?id=50965336 Points: 22 # Comments: 6",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "19e21faae1d2e54c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "moyer",
+      "original_title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "original_text": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 61 # Comments: 6",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "published_at": "2026-12-19T14:15:53+00:00",
+      "title_zh": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "summary_zh": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 61 # Comments: 6",
       "category": "其他",
       "importance": 3,
       "tags": [
