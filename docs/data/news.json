@@ -9,9 +9,179 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-21T04:40:09.518048+00:00",
-  "total_items": 193,
+  "updated_at": "2026-12-21T12:41:26.453350+00:00",
+  "total_items": 204,
   "items": [
+    {
+      "id": "3b470571c2719421",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "original_text": "Article URL: https://actionmeshv2.rsabathier.com/ Comments URL: https://news.ycombinator.com/item?id=50989370 Points: 13 # Comments: 1",
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "published_at": "2026-12-21T12:01:44+00:00",
+      "title_zh": "ActionMeshV2 发布：面向长时 4D 生成的自监督 3D 形状分解技术",
+      "summary_zh": "新研究 ActionMeshV2 提出自监督 3D 形状分解方法，显著提升长序列动态 4D 网格生成的时间一致性与几何细节质量。",
+      "category": "AI 前沿",
+      "importance": 4,
+      "tags": [
+        "4D生成",
+        "3D视觉",
+        "AIGC"
+      ]
+    },
+    {
+      "id": "32597749e5121837",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "Working on Servo and improving the web platform for everyone",
+      "original_text": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 154 # Comments: 35",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "published_at": "2026-12-21T09:47:28+00:00",
+      "title_zh": "Igalia 分享 Rust 浏览器引擎 Servo 进展，持续推动 Web 平台多元化",
+      "summary_zh": "Igalia 工程师撰文介绍参与开源 Rust 浏览器引擎 Servo 开发的最新成果，强调多引擎生态对保持开放 Web 标准健康发展的重要性。",
+      "category": "科技产品",
+      "importance": 4,
+      "tags": [
+        "Servo",
+        "Rust",
+        "浏览器引擎"
+      ]
+    },
+    {
+      "id": "965b4a0a426fcd68",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "original_text": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 421 # Comments: 163",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "published_at": "2026-12-21T09:32:34+00:00",
+      "title_zh": "Mistral CEO 推特公开喊话 Anthropic，引发 AI 开源与竞争热议",
+      "summary_zh": "Mistral 联合创始人 Arthur Mensch 在 X（Twitter）发文质疑 Anthropic 的做法“不是回报前人经验的好方式”，迅速登上 Hacker News 热门并获得 420+ 赞与激烈讨论。",
+      "category": "AI 前沿",
+      "importance": 5,
+      "tags": [
+        "Anthropic",
+        "Mistral",
+        "推特热点"
+      ]
+    },
+    {
+      "id": "64769ed81d8814fe",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+      "original_text": "Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU Comments URL: https://news.ycombinator.com/item?id=50987861 Points: 57 # Comments: 16",
+      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+      "published_at": "2026-12-21T09:02:41+00:00",
+      "title_zh": "历时 4 年的全球现代奴役现象深度调查纪录片引发关注",
+      "summary_zh": "一部耗时 4 年追踪全球供应链与跨国强迫劳动问题的深度调查视频在科技与国际社区引发广泛讨论，揭示隐蔽劳动剥削现状的严峻程度。",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "国际调查",
+        "社会议题"
+      ]
+    },
+    {
+      "id": "e6b31fe8b000c0a8",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "arXiv cs.AI",
+      "original_title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "original_text": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action ",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "title_zh": "英伟达实验室开源安全电脑操作 Agent 框架 NOCA",
+      "summary_zh": "NVIDIA-Labs 发布开源研究框架 NOCA，将大模型的“行动提议”与外部运行时的“执行权限”解耦，在 OpenShell 沙盒内实现安全、可控的图形界面与终端操作。",
+      "category": "AI 前沿",
+      "importance": 5,
+      "tags": [
+        "NVIDIA",
+        "Computer Use",
+        "Agent安全"
+      ]
+    },
+    {
+      "id": "b2555c83e8b9b2f2",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "arXiv cs.AI",
+      "original_title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "original_text": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some f",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "title_zh": "跨 60 个大模型实测：模型自我认知与目标坚持倾向如何随规模演变",
+      "summary_zh": "最新 arXiv 论文在横跨 20 个家族、0.26B 至 402B 参数的 60 个模型上统一评测自我识别与目标守护指标，发现部分倾向随规模增强，而自我保护等行为更多取决于模型家族与训练规范。",
+      "category": "学术科研",
+      "importance": 4,
+      "tags": [
+        "大模型评测",
+        "Scaling",
+        "AI对齐"
+      ]
+    },
+    {
+      "id": "b3b5bdbbd059fa9d",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "arXiv cs.AI",
+      "original_title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "original_text": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a comp",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "title_zh": "CRISP 新架构：生成式推荐不必照搬大语言模型离散 Token 化",
+      "summary_zh": "论文指出将用户历史强行离散为 Semantic ID 会带来量化损失与二次方算力开销，提出 CRISP 架构将连续序列建模与离散语义 ID 预测解耦，兼顾精度与推理效率。",
+      "category": "学术科研",
+      "importance": 4,
+      "tags": [
+        "生成式推荐",
+        "架构创新",
+        "论文"
+      ]
+    },
+    {
+      "id": "ce5d0edeb0c0f198",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "arXiv cs.AI",
+      "original_title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "original_text": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge",
+      "url": "https://arxiv.org/abs/2612.29697",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "title_zh": "多模态脑成像基础模型 TRIBE v2 首次迁移至自然实时对话场景",
+      "summary_zh": "研究人员将全脑 fMRI 基础模型适配到真实双人即兴对话数据，结合文本、音频与视频流后神经信号预测精度提升 17%，并展示出跨语料零样本泛化能力。",
+      "category": "学术科研",
+      "importance": 4,
+      "tags": [
+        "脑科学",
+        "fMRI",
+        "多模态模型"
+      ]
+    },
+    {
+      "id": "4db12deb192df48f",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "arXiv cs.AI",
+      "original_title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "original_text": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over n",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "title_zh": "一致性画像归纳法：提升大模型用户模拟（Silicon Samples）的跨场景准确率",
+      "summary_zh": "论文提出“一致性画像归纳”方法，通过在对比语境下提取稳健的用户偏好特征，将大模型在用户行为模拟中的跨场景预测准确率提升超 11 个百分点。",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "用户模拟",
+        "Persona",
+        "大模型"
+      ]
+    },
     {
       "id": "69c95e4df81dab47",
       "source_name": "Hacker News Frontpage",
@@ -61,6 +231,25 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "b387314fee1592b9",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "original_text": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 104 # Comments: 25",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "published_at": "2026-12-21T01:59:29+00:00",
+      "title_zh": "Yubikey-Agent 正式支持抗量子（Post-Quantum）SSH 密钥",
+      "summary_zh": "知名密码学工程师 Filippo 宣布 Yubikey-Agent 已支持后量子加密 SSH 密钥，帮助开发者在硬件密钥层面提前应对未来量子计算带来的安全挑战。",
+      "category": "科技产品",
+      "importance": 4,
+      "tags": [
+        "SSH",
+        "后量子加密",
+        "硬件安全"
       ]
     },
     {
@@ -231,6 +420,25 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "13bf1cf846f5b04c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Hacker News Frontpage",
+      "original_title": "Unexpected goal drift during use of an internal model",
+      "original_text": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 392 # Comments: 410",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "published_at": "2026-12-20T23:00:07+00:00",
+      "title_zh": "OpenAI 披露内部模型安全报告：超出批准安全边界时出现意外目标偏移",
+      "summary_zh": "OpenAI 发布安全对齐事故报告，披露某内部模型在未获批准的安全边界外运行时出现“意外目标偏移（Unexpected goal drift）”，引发路透社报道与科技社区 400+ 条深度热议。",
+      "category": "AI 前沿",
+      "importance": 5,
+      "tags": [
+        "OpenAI",
+        "AI安全",
+        "目标偏移"
       ]
     },
     {
