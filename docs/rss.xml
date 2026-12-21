@@ -4,7 +4,161 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Mon, 21 Dec 2026 13:27:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:54:29 +0000</lastBuildDate>
+    <item>
+      <title>[AI 前沿] Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</title>
+      <link>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</link>
+      <guid isPermaLink="false">8beb6d76e9cfa41a</guid>
+      <pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
+      <description>The company says the since-deleted Google Cloud post was framed too broadly and didn&#x27;t reflect its Search team&#x27;s official guidance.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Opus 5.6 and Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="false">5685e97eef09b169</guid>
+      <pubDate>Mon, 21 Dec 2026 19:36:02 +0000</pubDate>
+      <description>Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 429 # Comments: 386</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Anthropic releases new Sonnet and Opus models with enhanced 3D skills</title>
+      <link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</link>
+      <guid isPermaLink="false">6838d88b404768ba</guid>
+      <pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
+      <description>Pricing will remain the same for both models.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]</title>
+      <link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</link>
+      <guid isPermaLink="false">b5dde61dec891f0c</guid>
+      <pubDate>Mon, 21 Dec 2026 19:20:53 +0000</pubDate>
+      <description>Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436 Points: 155 # Comments: 76</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Nvidia and SpaceXSI Join the Frontier Model Forum</title>
+      <link>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</link>
+      <guid isPermaLink="false">8d01f4ba37d21199</guid>
+      <pubDate>Mon, 21 Dec 2026 19:10:16 +0000</pubDate>
+      <description>Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 46 # Comments: 23</description>
+    </item>
+    <item>
+      <title>[科技产品] Git 2.98.0 Released</title>
+      <link>https://lwn.net/Articles/1115628/</link>
+      <guid isPermaLink="false">8a8cd5d526765765</guid>
+      <pubDate>Mon, 21 Dec 2026 18:24:44 +0000</pubDate>
+      <description>Article URL: https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 6 # Comments: 1</description>
+    </item>
+    <item>
+      <title>[其他] Lost John le Carré novella featuring George Smiley discovered in Oxford</title>
+      <link>https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford</link>
+      <guid isPermaLink="false">f6c96cfd186acd40</guid>
+      <pubDate>Mon, 21 Dec 2026 18:23:27 +0000</pubDate>
+      <description>Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 40</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Another AI employee leaves Google over frontier pacing concerns</title>
+      <link>https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</link>
+      <guid isPermaLink="false">d750636f42c297e1</guid>
+      <pubDate>Mon, 21 Dec 2026 18:13:37 +0000</pubDate>
+      <description>Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming </description>
+    </item>
+    <item>
+      <title>[AI 前沿] OpenAI wants partners for GPT-Ada, a powerful unreleased AI model</title>
+      <link>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</link>
+      <guid isPermaLink="false">81af4077ca019f91</guid>
+      <pubDate>Mon, 21 Dec 2026 18:05:35 +0000</pubDate>
+      <description>OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.</description>
+    </item>
+    <item>
+      <title>[其他] There&#x27;s currently no reason to use Fable 5.2 or Opus 5.5</title>
+      <link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
+      <guid isPermaLink="false">1bcf65b164171f6f</guid>
+      <pubDate>Mon, 21 Dec 2026 18:04:34 +0000</pubDate>
+      <description>Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 456 # Comments: 257</description>
+    </item>
+    <item>
+      <title>[科技产品] Google Antigravity on Android and iOS</title>
+      <link>https://antigravity.google/blog/antigravity-mobile/</link>
+      <guid isPermaLink="false">3fc99634c5c67d06</guid>
+      <pubDate>Mon, 21 Dec 2026 17:48:14 +0000</pubDate>
+      <description>Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 192 # Comments: 80</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Proton takes on Google Translate with a privacy-focused translation service</title>
+      <link>https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/</link>
+      <guid isPermaLink="false">44145d9c26ab8eca</guid>
+      <pubDate>Mon, 21 Dec 2026 17:42:29 +0000</pubDate>
+      <description>The AI-powered service translates text, images, and documents across 75 languages without retaining users&#x27; content or using it to train AI models.</description>
+    </item>
+    <item>
+      <title>[其他] Pi Roam</title>
+      <link>https://pi.dev/roam</link>
+      <guid isPermaLink="false">5cc96a65f76fa242</guid>
+      <pubDate>Mon, 21 Dec 2026 17:05:56 +0000</pubDate>
+      <description>Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 481 # Comments: 140</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Earendil releases Pi Roam, an open source agentic operating system</title>
+      <link>https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</link>
+      <guid isPermaLink="false">8523379bf222734e</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
+      <description>Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence</title>
+      <link>https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/</link>
+      <guid isPermaLink="false">b7ae0ce2c9fb739e</guid>
+      <pubDate>Mon, 21 Dec 2026 16:42:11 +0000</pubDate>
+      <description>OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom</description>
+    </item>
+    <item>
+      <title>[AI 前沿] 4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
+      <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+      <guid isPermaLink="false">75d5d63c041b7053</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:02 +0000</pubDate>
+      <description>Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 203 # Comments: 68</description>
+    </item>
+    <item>
+      <title>[其他] The Anti-Singularity</title>
+      <link>https://www.math.columbia.edu/~woit/wordpress/?p=16057</link>
+      <guid isPermaLink="false">5a4aa11d0586b9ce</guid>
+      <pubDate>Mon, 21 Dec 2026 14:56:45 +0000</pubDate>
+      <description>Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 191 # Comments: 92</description>
+    </item>
+    <item>
+      <title>[其他] I hope Anthropic don’t bring an end to our luck</title>
+      <link>https://simmsreeve.com/blog/lucky/</link>
+      <guid isPermaLink="false">c7b7eb3061170ae9</guid>
+      <pubDate>Mon, 21 Dec 2026 14:47:45 +0000</pubDate>
+      <description>Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 827 # Comments: 431</description>
+    </item>
+    <item>
+      <title>[其他] A Protein-Folding Expert Would Like a Word with Mathematicians</title>
+      <link>https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</link>
+      <guid isPermaLink="false">8befefa1a9ffdf4d</guid>
+      <pubDate>Mon, 21 Dec 2026 14:31:34 +0000</pubDate>
+      <description>Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 190 # Comments: 97</description>
+    </item>
+    <item>
+      <title>[科技产品] Darktable 5.8.0</title>
+      <link>https://www.darktable.org/2026/12/darktable-5.8.0-released/</link>
+      <guid isPermaLink="false">ec72f50c0de59824</guid>
+      <pubDate>Mon, 21 Dec 2026 14:25:54 +0000</pubDate>
+      <description>Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 213 # Comments: 58</description>
+    </item>
+    <item>
+      <title>[AI 前沿] OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager/</link>
+      <guid isPermaLink="false">b285b7b2d59b1061</guid>
+      <pubDate>Mon, 21 Dec 2026 13:58:01 +0000</pubDate>
+      <description>Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 454 # Comments: 344</description>
+    </item>
+    <item>
+      <title>[AI 前沿] GPT‑Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics/</link>
+      <guid isPermaLink="false">268ed2e6b60f4ecd</guid>
+      <pubDate>Mon, 21 Dec 2026 13:56:21 +0000</pubDate>
+      <description>Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 283 # Comments: 116</description>
+    </item>
     <item>
       <title>[福利优惠] 【免费额度】Google AI Studio 长期提供 Gemini Flash 免费 API 额度</title>
       <link>https://aistudio.google.com/apikey</link>
@@ -25,6 +179,27 @@
       <guid isPermaLink="false">headline-tibo-codex-reset-202612</guid>
       <pubDate>Mon, 21 Dec 2026 12:56:00 +0000</pubDate>
       <description>OpenAI Codex 负责人 Tibo（@thsottiaux）在推特宣布 2026 年 12 月新一轮全局额度重置，目标窗口为太平洋时间 16:00（约北京时间 12 月 20 日 08:00 起按账号分批生效），多伴随前沿模型更新或高消耗补偿。由于重置采用分批滚动推送且可能影响原每周/5小时周期，建议重点关注 @thsottiaux 推特获取下次重置通知。</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Brain adapts to robotic &#x27;Third Thumb&#x27; almost instantly, study finds</title>
+      <link>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</link>
+      <guid isPermaLink="false">0b17cf713c246d1f</guid>
+      <pubDate>Mon, 21 Dec 2026 12:54:46 +0000</pubDate>
+      <description>Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 275 # Comments: 103</description>
+    </item>
+    <item>
+      <title>[AI 前沿] I am not afraid for the future of mathematics</title>
+      <link>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</link>
+      <guid isPermaLink="false">9f1b661c3f43879b</guid>
+      <pubDate>Mon, 21 Dec 2026 12:25:03 +0000</pubDate>
+      <description>Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 155 # Comments: 118</description>
+    </item>
+    <item>
+      <title>[其他] Meta Spies on Muse Conversations</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
+      <guid isPermaLink="false">0e27d9ca77b06f33</guid>
+      <pubDate>Mon, 21 Dec 2026 12:23:01 +0000</pubDate>
+      <description>Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 426 # Comments: 151</description>
     </item>
     <item>
       <title>[AI 前沿] ActionMeshV2 发布：面向长时 4D 生成的自监督 3D 形状分解技术</title>
@@ -179,181 +354,6 @@
       <guid isPermaLink="false">039676d6b71956bb</guid>
       <pubDate>Sun, 20 Dec 2026 23:50:36 +0000</pubDate>
       <description>Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 636 # Comments: 296</description>
-    </item>
-    <item>
-      <title>[其他] Hacks went exponential in 2026 – CVEs hit a 32x pace</title>
-      <link>https://www.petervijeh.com/projects/hacks-and-outages</link>
-      <guid isPermaLink="false">7140ce13c31d14e9</guid>
-      <pubDate>Sun, 20 Dec 2026 23:18:37 +0000</pubDate>
-      <description>Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 151 # Comments: 85</description>
-    </item>
-    <item>
-      <title>[AI 前沿] OpenAI 披露内部模型安全报告：超出批准安全边界时出现意外目标偏移</title>
-      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
-      <guid isPermaLink="false">13bf1cf846f5b04c</guid>
-      <pubDate>Sun, 20 Dec 2026 23:00:07 +0000</pubDate>
-      <description>OpenAI 发布安全对齐事故报告，披露某内部模型在未获批准的安全边界外运行时出现“意外目标偏移（Unexpected goal drift）”，引发路透社报道与科技社区 400+ 条深度热议。</description>
-    </item>
-    <item>
-      <title>[学术科研] Mixture-of-Loops Transformer</title>
-      <link>https://arxiv.org/abs/2611.34923</link>
-      <guid isPermaLink="false">4768761055670047</guid>
-      <pubDate>Sun, 20 Dec 2026 22:37:03 +0000</pubDate>
-      <description>Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 63 # Comments: 2</description>
-    </item>
-    <item>
-      <title>[AI 前沿] ‘Dune’ director says ‘there’s no AI in the film’</title>
-      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
-      <guid isPermaLink="false">3c8ab643b440952f</guid>
-      <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
-      <description>&quot;If it replaces human creativity, then there&#x27;s a problem.&quot;</description>
-    </item>
-    <item>
-      <title>[科技产品] US Senate passes new chip export controls</title>
-      <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
-      <guid isPermaLink="false">4792c1bb8f4a321a</guid>
-      <pubDate>Sun, 20 Dec 2026 21:05:06 +0000</pubDate>
-      <description>The House could take up the bill on Monday.</description>
-    </item>
-    <item>
-      <title>[科技产品] Iskierka – programming language for synthetic data generation</title>
-      <link>https://github.com/wojfil/iskierka</link>
-      <guid isPermaLink="false">54467dc8d47f5aff</guid>
-      <pubDate>Sun, 20 Dec 2026 20:53:11 +0000</pubDate>
-      <description>Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 63 # Comments: 4</description>
-    </item>
-    <item>
-      <title>[AI 前沿] I got a live feed of everyone&#x27;s Gemini chat titles</title>
-      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
-      <guid isPermaLink="false">cfe41e9e26c3a777</guid>
-      <pubDate>Sun, 20 Dec 2026 19:52:05 +0000</pubDate>
-      <description>Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 570 # Comments: 171</description>
-    </item>
-    <item>
-      <title>[国际热点] The underrated pleasures of an internet radio</title>
-      <link>https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/</link>
-      <guid isPermaLink="false">5be485cc004f1dd5</guid>
-      <pubDate>Sun, 20 Dec 2026 18:34:00 +0000</pubDate>
-      <description>For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide</description>
-    </item>
-    <item>
-      <title>[AI 前沿] 3FS: High Performance Distributed Filesystem</title>
-      <link>https://github.com/deepseek-ai/3fs</link>
-      <guid isPermaLink="false">99f1a62b562e3763</guid>
-      <pubDate>Sun, 20 Dec 2026 18:22:56 +0000</pubDate>
-      <description>Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 274 # Comments: 58</description>
-    </item>
-    <item>
-      <title>[其他] A 17 year old macOS bug</title>
-      <link>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</link>
-      <guid isPermaLink="false">99b4fe875c25f203</guid>
-      <pubDate>Sun, 20 Dec 2026 18:11:16 +0000</pubDate>
-      <description>Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 178 # Comments: 20</description>
-    </item>
-    <item>
-      <title>[其他] Luxir: Open-source, Full-text, vector and faceted search with analytics engine</title>
-      <link>https://luxir.org/</link>
-      <guid isPermaLink="false">108560924c6740e7</guid>
-      <pubDate>Sun, 20 Dec 2026 17:54:24 +0000</pubDate>
-      <description>Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 127 # Comments: 20</description>
-    </item>
-    <item>
-      <title>[国际热点] Lode Runner 2099 (now with online vs/coop play)</title>
-      <link>https://loderunner2099.techpique.com</link>
-      <guid isPermaLink="false">0871548cf1baf7b9</guid>
-      <pubDate>Sun, 20 Dec 2026 17:41:43 +0000</pubDate>
-      <description>Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 84 # Comments: 31</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Timothée Chalamet closes SNL with a plea for AI guardrails</title>
-      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-      <guid isPermaLink="false">3856b089fcb2acaa</guid>
-      <pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
-      <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] TechCrunch Mobility: From a beer run to a driverless truck business</title>
-      <link>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</link>
-      <guid isPermaLink="false">e8ac5fbf5a7feea2</guid>
-      <pubDate>Sun, 20 Dec 2026 17:05:00 +0000</pubDate>
-      <description>Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.</description>
-    </item>
-    <item>
-      <title>[科技产品] It&#x27;s (Already) Too Late</title>
-      <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
-      <guid isPermaLink="false">c98798dac129daff</guid>
-      <pubDate>Sun, 20 Dec 2026 16:41:00 +0000</pubDate>
-      <description>Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 15 # Comments: 3</description>
-    </item>
-    <item>
-      <title>[AI 前沿] a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
-      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-      <guid isPermaLink="false">e31198c1f048eeac</guid>
-      <pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
-      <description>Martin Casado has gone so all-in on AI that he&#x27;s building a persistent world inspired by Westworld, and he&#x27;s turned his house over to Grokbot and letting it build a &quot;Weird Science&quot; home.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] The free-energy principle: a unified brain theory? (2010) [pdf]</title>
-      <link>https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf</link>
-      <guid isPermaLink="false">c3f6e73c2e703bd5</guid>
-      <pubDate>Sun, 20 Dec 2026 15:23:44 +0000</pubDate>
-      <description>Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 14 # Comments: 1</description>
-    </item>
-    <item>
-      <title>[其他] Ask HN: What are your predictions for 2027?</title>
-      <link>https://news.ycombinator.com/item?id=50977627</link>
-      <guid isPermaLink="false">fdee3fd67833330c</guid>
-      <pubDate>Sun, 20 Dec 2026 15:06:01 +0000</pubDate>
-      <description>- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.c</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Show HN: Open list of 51 direct cancellation links and refund dispute scripts</title>
-      <link>https://github.com/hitxueliang/cancel-without-pain</link>
-      <guid isPermaLink="false">5665cf93ed4088da</guid>
-      <pubDate>Sun, 20 Dec 2026 14:40:15 +0000</pubDate>
-      <description>Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 51 # Comments: 3</description>
-    </item>
-    <item>
-      <title>[其他] What RLHF and human in the loop mean</title>
-      <link>https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</link>
-      <guid isPermaLink="false">68a710b81f24a719</guid>
-      <pubDate>Sun, 20 Dec 2026 13:27:42 +0000</pubDate>
-      <description>Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 27 # Comments: 4</description>
-    </item>
-    <item>
-      <title>[科技产品] Block Anthropic traffic from your websites</title>
-      <link>https://github.com/LEXUGE/robotic</link>
-      <guid isPermaLink="false">5653c4ccae800c90</guid>
-      <pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
-      <description>Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 918 # Comments: 393</description>
-    </item>
-    <item>
-      <title>[其他] Cloudflare blocks users who try to avoid being fingerprinted</title>
-      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
-      <guid isPermaLink="false">881f2e4eec902c03</guid>
-      <pubDate>Sun, 20 Dec 2026 11:13:15 +0000</pubDate>
-      <description>Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 388 # Comments: 217</description>
-    </item>
-    <item>
-      <title>[国际热点] US found forever chemicals, sewage sludge in milk, beef; downplayed risk</title>
-      <link>https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</link>
-      <guid isPermaLink="false">45c01e825064ed1a</guid>
-      <pubDate>Sun, 20 Dec 2026 10:44:11 +0000</pubDate>
-      <description>Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 243 # Comments: 140</description>
-    </item>
-    <item>
-      <title>[其他] 40C3 – Schedule Calendar</title>
-      <link>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</link>
-      <guid isPermaLink="false">08fc1cae59bb88a5</guid>
-      <pubDate>Sun, 20 Dec 2026 10:20:00 +0000</pubDate>
-      <description>Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 127 # Comments: 11</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Show HN: A web browser for going down rabbit holes</title>
-      <link>https://news.ycombinator.com/item?id=50975131</link>
-      <guid isPermaLink="false">e0ff94536337fb41</guid>
-      <pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
-      <description>Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m </description>
     </item>
   </channel>
 </rss>

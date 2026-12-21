@@ -10,9 +10,383 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-21T13:27:11.185341+00:00",
-  "total_items": 207,
+  "updated_at": "2026-12-21T20:54:29.519801+00:00",
+  "total_items": 232,
   "items": [
+    {
+      "id": "8beb6d76e9cfa41a",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Sarah Perez",
+      "original_title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "original_text": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "published_at": "2026-12-21T20:14:47+00:00",
+      "title_zh": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary_zh": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "5685e97eef09b169",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "_hmj",
+      "original_title": "Opus 5.6 and Sonnet 5.6",
+      "original_text": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 429 # Comments: 386",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21T19:36:02+00:00",
+      "title_zh": "Opus 5.6 and Sonnet 5.6",
+      "summary_zh": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 429 # Comments: 386",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6838d88b404768ba",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Russell Brandom",
+      "original_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "original_text": "Pricing will remain the same for both models.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "title_zh": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary_zh": "Pricing will remain the same for both models.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "b5dde61dec891f0c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mudkipdev",
+      "original_title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "original_text": "Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436 Points: 155 # Comments: 76",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "published_at": "2026-12-21T19:20:53+00:00",
+      "title_zh": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "summary_zh": "Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436 Points: 155 # Comments: 76",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8d01f4ba37d21199",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "antimora",
+      "original_title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "original_text": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 46 # Comments: 23",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "published_at": "2026-12-21T19:10:16+00:00",
+      "title_zh": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "summary_zh": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 46 # Comments: 23",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8a8cd5d526765765",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ndr",
+      "original_title": "Git 2.98.0 Released",
+      "original_text": "Article URL: https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 6 # Comments: 1",
+      "url": "https://lwn.net/Articles/1115628/",
+      "published_at": "2026-12-21T18:24:44+00:00",
+      "title_zh": "Git 2.98.0 Released",
+      "summary_zh": "Article URL: https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 6 # Comments: 1",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "f6c96cfd186acd40",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "benbreen",
+      "original_title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "original_text": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 40 # Comments: 13",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "published_at": "2026-12-21T18:23:27+00:00",
+      "title_zh": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "summary_zh": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 40",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d750636f42c297e1",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Rebecca Bellan",
+      "original_title": "Another AI employee leaves Google over frontier pacing concerns",
+      "original_text": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "published_at": "2026-12-21T18:13:37+00:00",
+      "title_zh": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary_zh": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "81af4077ca019f91",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim Fernholz",
+      "original_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "original_text": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "published_at": "2026-12-21T18:05:35+00:00",
+      "title_zh": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary_zh": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "1bcf65b164171f6f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "seizethecheese",
+      "original_title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "original_text": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 456 # Comments: 257",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "published_at": "2026-12-21T18:04:34+00:00",
+      "title_zh": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "summary_zh": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 456 # Comments: 257",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3fc99634c5c67d06",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "xnx",
+      "original_title": "Google Antigravity on Android and iOS",
+      "original_text": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 192 # Comments: 80",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "published_at": "2026-12-21T17:48:14+00:00",
+      "title_zh": "Google Antigravity on Android and iOS",
+      "summary_zh": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 192 # Comments: 80",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "44145d9c26ab8eca",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Sarah Perez",
+      "original_title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "original_text": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "published_at": "2026-12-21T17:42:29+00:00",
+      "title_zh": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary_zh": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "5cc96a65f76fa242",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "warthog",
+      "original_title": "Pi Roam",
+      "original_text": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 481 # Comments: 140",
+      "url": "https://pi.dev/roam",
+      "published_at": "2026-12-21T17:05:56+00:00",
+      "title_zh": "Pi Roam",
+      "summary_zh": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 481 # Comments: 140",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8523379bf222734e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim Fernholz",
+      "original_title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "original_text": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "title_zh": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summary_zh": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "b7ae0ce2c9fb739e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Rebecca Bellan",
+      "original_title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "original_text": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "published_at": "2026-12-21T16:42:11+00:00",
+      "title_zh": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "summary_zh": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "75d5d63c041b7053",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "acossta",
+      "original_title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "original_text": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 203 # Comments: 68",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "published_at": "2026-12-21T15:50:02+00:00",
+      "title_zh": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "summary_zh": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 203 # Comments: 68",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5a4aa11d0586b9ce",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jjgreen",
+      "original_title": "The Anti-Singularity",
+      "original_text": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 191 # Comments: 92",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "published_at": "2026-12-21T14:56:45+00:00",
+      "title_zh": "The Anti-Singularity",
+      "summary_zh": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 191 # Comments: 92",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "c7b7eb3061170ae9",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ISNIT",
+      "original_title": "I hope Anthropic don’t bring an end to our luck",
+      "original_text": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 827 # Comments: 431",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "published_at": "2026-12-21T14:47:45+00:00",
+      "title_zh": "I hope Anthropic don’t bring an end to our luck",
+      "summary_zh": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 827 # Comments: 431",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8befefa1a9ffdf4d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ourmandave",
+      "original_title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "original_text": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 190 # Comments: 97",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "published_at": "2026-12-21T14:31:34+00:00",
+      "title_zh": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "summary_zh": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 190 # Comments: 97",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ec72f50c0de59824",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "xiaoyu2006",
+      "original_title": "Darktable 5.8.0",
+      "original_text": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 213 # Comments: 58",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "published_at": "2026-12-21T14:25:54+00:00",
+      "title_zh": "Darktable 5.8.0",
+      "summary_zh": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 213 # Comments: 58",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b285b7b2d59b1061",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "thm",
+      "original_title": "OpenAI Voyager",
+      "original_text": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 454 # Comments: 344",
+      "url": "https://openai.com/index/voyager/",
+      "published_at": "2026-12-21T13:58:01+00:00",
+      "title_zh": "OpenAI Voyager",
+      "summary_zh": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 454 # Comments: 344",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "268ed2e6b60f4ecd",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "chaos_emergent",
+      "original_title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "original_text": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 283 # Comments: 116",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "published_at": "2026-12-21T13:56:21+00:00",
+      "title_zh": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "summary_zh": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 283 # Comments: 116",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "deal-google-ai-studio-free-202612",
       "source_name": "Google AI Studio",
@@ -75,6 +449,57 @@
         "头条"
       ],
       "pinned": true
+    },
+    {
+      "id": "0b17cf713c246d1f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "frostbyte7",
+      "original_title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "original_text": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 275 # Comments: 103",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "published_at": "2026-12-21T12:54:46+00:00",
+      "title_zh": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "summary_zh": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 275 # Comments: 103",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "9f1b661c3f43879b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "fcse",
+      "original_title": "I am not afraid for the future of mathematics",
+      "original_text": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 155 # Comments: 118",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "published_at": "2026-12-21T12:25:03+00:00",
+      "title_zh": "I am not afraid for the future of mathematics",
+      "summary_zh": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 155 # Comments: 118",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0e27d9ca77b06f33",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ndr",
+      "original_title": "Meta Spies on Muse Conversations",
+      "original_text": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 426 # Comments: 151",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "published_at": "2026-12-21T12:23:01+00:00",
+      "title_zh": "Meta Spies on Muse Conversations",
+      "summary_zh": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 426 # Comments: 151",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
     },
     {
       "id": "3b470571c2719421",
