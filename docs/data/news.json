@@ -9,9 +9,434 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-20T16:59:55.660792+00:00",
-  "total_items": 168,
+  "updated_at": "2026-12-21T04:40:09.518048+00:00",
+  "total_items": 193,
   "items": [
+    {
+      "id": "69c95e4df81dab47",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "el_io",
+      "original_title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "original_text": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 34 # Comments: 18",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "published_at": "2026-12-21T03:14:44+00:00",
+      "title_zh": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "summary_zh": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 34 # Comments: 18",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "064df1c6b74dc3cc",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "emrah",
+      "original_title": "Anthropic designed Rattle to prevent ML research",
+      "original_text": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 84 # Comments: 25",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "published_at": "2026-12-21T03:09:08+00:00",
+      "title_zh": "Anthropic designed Rattle to prevent ML research",
+      "summary_zh": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 84 # Comments: 25",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "560c2baaa0bed3a5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "vismit2000",
+      "original_title": "MIT IAP 2027",
+      "original_text": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 12 # Comments: 0",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "published_at": "2026-12-21T02:36:01+00:00",
+      "title_zh": "MIT IAP 2027",
+      "summary_zh": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 12 # Comments: 0",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "afb2377f7f434d43",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "nreece",
+      "original_title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "original_text": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 91 # Comments: 46",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "published_at": "2026-12-21T01:58:31+00:00",
+      "title_zh": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "summary_zh": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 91 # Comments:",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b766dab568d87064",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "myth_drannon",
+      "original_title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "original_text": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 101 # Comments: 53",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "published_at": "2026-12-21T01:45:19+00:00",
+      "title_zh": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "summary_zh": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 101 # Comments: 53",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "cc6ba3c13bfe226c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "pcvarmint",
+      "original_title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "original_text": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 217 # Comments: 45",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "published_at": "2026-12-21T01:30:52+00:00",
+      "title_zh": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary_zh": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 217 # Comments: 45",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "1502e7ab6d694745",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Jagmeet Singh",
+      "original_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "original_text": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "title_zh": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary_zh": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "c4a09bbe00e8fdee",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "g42gregory",
+      "original_title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "original_text": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 306 # Comments: 155",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "published_at": "2026-12-21T00:50:08+00:00",
+      "title_zh": "Anthropic's developer backlash has officially broken a GitHub record",
+      "summary_zh": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 306 # Comments: 155",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "79d306b5c915147a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "zanek",
+      "original_title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "original_text": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 317 # Comments: 90",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "published_at": "2026-12-21T00:41:17+00:00",
+      "title_zh": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "summary_zh": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 317 # Comments: 90",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "1c55496f1f977ce5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "bienestre",
+      "original_title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "original_text": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes SHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1 Resource MMSCR/MMS is 1,100 bytes in the build I have Arrays are at file offsets 0x108C0 / 0x108E0 Click check is at file offset 0xCB1E (VA 0x764",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "published_at": "2026-12-21T00:30:04+00:00",
+      "title_zh": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "summary_zh": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this docu",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6ef090ea0c851934",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "tomclancy",
+      "original_title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "original_text": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 101 # Comments: 35",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "published_at": "2026-12-21T00:22:16+00:00",
+      "title_zh": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "summary_zh": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 101 # Comments: 35",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "039676d6b71956bb",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "v_e_r_n_e",
+      "original_title": "Goodbye, Anthropic",
+      "original_text": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 636 # Comments: 296",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "published_at": "2026-12-20T23:50:36+00:00",
+      "title_zh": "Goodbye, Anthropic",
+      "summary_zh": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 636 # Comments: 296",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7140ce13c31d14e9",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "p-s-v",
+      "original_title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "original_text": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 151 # Comments: 85",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "published_at": "2026-12-20T23:18:37+00:00",
+      "title_zh": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "summary_zh": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 151 # Comments: 85",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4768761055670047",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "frozenseven",
+      "original_title": "Mixture-of-Loops Transformer",
+      "original_text": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 63 # Comments: 2",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "published_at": "2026-12-20T22:37:03+00:00",
+      "title_zh": "Mixture-of-Loops Transformer",
+      "summary_zh": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 63 # Comments: 2",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3c8ab643b440952f",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Anthony Ha",
+      "original_title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "original_text": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "title_zh": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary_zh": "\"If it replaces human creativity, then there's a problem.\"",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "4792c1bb8f4a321a",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Anthony Ha",
+      "original_title": "US Senate passes new chip export controls",
+      "original_text": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "title_zh": "US Senate passes new chip export controls",
+      "summary_zh": "The House could take up the bill on Monday.",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "54467dc8d47f5aff",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "wojfilgames",
+      "original_title": "Iskierka – programming language for synthetic data generation",
+      "original_text": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 63 # Comments: 4",
+      "url": "https://github.com/wojfil/iskierka",
+      "published_at": "2026-12-20T20:53:11+00:00",
+      "title_zh": "Iskierka – programming language for synthetic data generation",
+      "summary_zh": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 63 # Comments: 4",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "cfe41e9e26c3a777",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "sdko",
+      "original_title": "I got a live feed of everyone's Gemini chat titles",
+      "original_text": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 570 # Comments: 171",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "published_at": "2026-12-20T19:52:05+00:00",
+      "title_zh": "I got a live feed of everyone's Gemini chat titles",
+      "summary_zh": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 570 # Comments: 171",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5be485cc004f1dd5",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Lucas Ropek",
+      "original_title": "The underrated pleasures of an internet radio",
+      "original_text": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "published_at": "2026-12-20T18:34:00+00:00",
+      "title_zh": "The underrated pleasures of an internet radio",
+      "summary_zh": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "99f1a62b562e3763",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "anigbrowl",
+      "original_title": "3FS: High Performance Distributed Filesystem",
+      "original_text": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 274 # Comments: 58",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "published_at": "2026-12-20T18:22:56+00:00",
+      "title_zh": "3FS: High Performance Distributed Filesystem",
+      "summary_zh": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 274 # Comments: 58",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "99b4fe875c25f203",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "todsacerdoti",
+      "original_title": "A 17 year old macOS bug",
+      "original_text": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 178 # Comments: 20",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "published_at": "2026-12-20T18:11:16+00:00",
+      "title_zh": "A 17 year old macOS bug",
+      "summary_zh": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 178 # Comments: 20",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "108560924c6740e7",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "kordlessagain",
+      "original_title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "original_text": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 127 # Comments: 20",
+      "url": "https://luxir.org/",
+      "published_at": "2026-12-20T17:54:24+00:00",
+      "title_zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "summary_zh": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 127 # Comments: 20",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0871548cf1baf7b9",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "indigodaddy",
+      "original_title": "Lode Runner 2099 (now with online vs/coop play)",
+      "original_text": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 84 # Comments: 31",
+      "url": "https://loderunner2099.techpique.com",
+      "published_at": "2026-12-20T17:41:43+00:00",
+      "title_zh": "Lode Runner 2099 (now with online vs/coop play)",
+      "summary_zh": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 84 # Comments: 31",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3856b089fcb2acaa",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Anthony Ha",
+      "original_title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "original_text": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "title_zh": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary_zh": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "e8ac5fbf5a7feea2",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Kirsten Korosec",
+      "original_title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "original_text": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "published_at": "2026-12-20T17:05:00+00:00",
+      "title_zh": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "summary_zh": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
     {
       "id": "c98798dac129daff",
       "source_name": "Hacker News Frontpage",
