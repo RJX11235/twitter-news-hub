@@ -2,6 +2,7 @@
   "site_title": "我的全网新闻情报站",
   "site_description": "自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材",
   "categories": [
+    "福利优惠",
     "AI 前沿",
     "科技产品",
     "财经市场",
@@ -9,9 +10,51 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-21T12:56:42.327843+00:00",
-  "total_items": 205,
+  "updated_at": "2026-12-21T13:27:11.185341+00:00",
+  "total_items": 207,
   "items": [
+    {
+      "id": "deal-google-ai-studio-free-202612",
+      "source_name": "Google AI Studio",
+      "source_type": "deals_tracker",
+      "author": "Google AI Studio",
+      "original_title": "Google AI Studio Permanent Free Tier for Gemini Flash API",
+      "original_text": "Google AI Studio offers a permanent free API tier for Gemini Flash models with generous daily request quotas and 1M+ token context windows, ideal for personal agents and automation workflows.",
+      "url": "https://aistudio.google.com/apikey",
+      "published_at": "2026-12-21T13:20:00+00:00",
+      "title_zh": "【免费额度】Google AI Studio 长期提供 Gemini Flash 免费 API 额度",
+      "summary_zh": "Google AI Studio 面向个人开发者提供永久免费层（无需绑卡即可申请 Key），Flash 系列模型每日提供充裕免费请求额度并支持百万级长上下文，非常适合搭建个人 Agent 与自动化新闻摘要。",
+      "category": "福利优惠",
+      "pinned": true,
+      "importance": 5,
+      "tags": [
+        "免费API",
+        "Gemini",
+        "送额度",
+        "福利优惠"
+      ]
+    },
+    {
+      "id": "deal-openrouter-groq-deepseek-202612",
+      "source_name": "AI 开发者福利聚合",
+      "source_type": "deals_tracker",
+      "author": "OpenRouter / Groq / DeepSeek",
+      "original_title": "Free Agent API Token Channels: OpenRouter :free, Groq Free Tier & DeepSeek Off-Peak Discount",
+      "original_text": "Developers building agents can access free daily token quotas via OpenRouter :free models, Groq/Cerebras high-speed free tiers, Cloudflare Workers AI daily free neurons, and DeepSeek off-peak half-price windows.",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "title_zh": "【羊毛汇总】Agent 零成本/低价 Token 渠道：OpenRouter 免费模型、Groq 与 DeepSeek 错峰半价",
+      "summary_zh": "OpenRouter 持续提供多款 `:free` 零费用模型供 Agent 调试；Groq / Cerebras 与 Cloudflare Workers AI 提供每日免费高速推理额度；DeepSeek API 则在特定错峰时段提供低价折扣，适合低成本跑自动化任务。",
+      "category": "福利优惠",
+      "pinned": true,
+      "importance": 5,
+      "tags": [
+        "免费Token",
+        "OpenRouter",
+        "DeepSeek优惠",
+        "福利优惠"
+      ]
+    },
     {
       "id": "headline-tibo-codex-reset-202612",
       "source_name": "X @thsottiaux (Tibo)",
@@ -30,7 +73,8 @@
         "Tibo",
         "OpenAI",
         "头条"
-      ]
+      ],
+      "pinned": true
     },
     {
       "id": "3b470571c2719421",

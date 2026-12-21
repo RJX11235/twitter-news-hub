@@ -4,7 +4,21 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Mon, 21 Dec 2026 12:56:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:27:11 +0000</lastBuildDate>
+    <item>
+      <title>[福利优惠] 【免费额度】Google AI Studio 长期提供 Gemini Flash 免费 API 额度</title>
+      <link>https://aistudio.google.com/apikey</link>
+      <guid isPermaLink="false">deal-google-ai-studio-free-202612</guid>
+      <pubDate>Mon, 21 Dec 2026 13:20:00 +0000</pubDate>
+      <description>Google AI Studio 面向个人开发者提供永久免费层（无需绑卡即可申请 Key），Flash 系列模型每日提供充裕免费请求额度并支持百万级长上下文，非常适合搭建个人 Agent 与自动化新闻摘要。</description>
+    </item>
+    <item>
+      <title>[福利优惠] 【羊毛汇总】Agent 零成本/低价 Token 渠道：OpenRouter 免费模型、Groq 与 DeepSeek 错峰半价</title>
+      <link>https://openrouter.ai/models?max_price=0</link>
+      <guid isPermaLink="false">deal-openrouter-groq-deepseek-202612</guid>
+      <pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
+      <description>OpenRouter 持续提供多款 `:free` 零费用模型供 Agent 调试；Groq / Cerebras 与 Cloudflare Workers AI 提供每日免费高速推理额度；DeepSeek API 则在特定错峰时段提供低价折扣，适合低成本跑自动化任务。</description>
+    </item>
     <item>
       <title>[AI 前沿] 【头条】Codex 额度重置时间追踪：重点紧盯 Tibo（@thsottiaux）推特动态</title>
       <link>https://x.com/thsottiaux</link>
@@ -340,20 +354,6 @@
       <guid isPermaLink="false">e0ff94536337fb41</guid>
       <pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
       <description>Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m </description>
-    </item>
-    <item>
-      <title>[AI 前沿] Can Archives Remain Open in the Age of AI?</title>
-      <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
-      <guid isPermaLink="false">a4348eae4e6a124f</guid>
-      <pubDate>Sun, 20 Dec 2026 07:51:46 +0000</pubDate>
-      <description>Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 47 # Comments: 15</description>
-    </item>
-    <item>
-      <title>[科技产品] TypeScript&#x27;s new Content Mapper API is a big deal</title>
-      <link>https://colinhacks.com/essays/typescript-content-mappers</link>
-      <guid isPermaLink="false">49611ffbc6911667</guid>
-      <pubDate>Sun, 20 Dec 2026 07:48:49 +0000</pubDate>
-      <description>Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 392 # Comments: 101</description>
     </item>
   </channel>
 </rss>

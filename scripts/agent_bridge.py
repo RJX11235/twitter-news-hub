@@ -122,6 +122,7 @@ def cmd_import(input_file: str, clear_demo: bool = False) -> None:
 
         tags = merged_item.get("tags", [])
         merged_item["tags"] = [str(t)[:24] for t in tags[:4]] if isinstance(tags, list) else []
+        merged_item["pinned"] = bool(merged_item.get("pinned", False)) or (cat == "福利优惠")
         merged_item.setdefault("published_at", datetime.now(timezone.utc).isoformat())
         merged_item.setdefault("source_name", merged_item.get("author", "Web"))
         merged_item.setdefault("author", merged_item.get("source_name", "Web"))

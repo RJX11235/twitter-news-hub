@@ -11,6 +11,9 @@ const els = {
   siteTitle: document.getElementById("site-title"),
   siteDesc: document.getElementById("site-desc"),
   updatedAt: document.getElementById("updated-at"),
+  pinnedSection: document.getElementById("pinned-section"),
+  pinnedCount: document.getElementById("pinned-count"),
+  pinnedGrid: document.getElementById("pinned-grid"),
   categoryTabs: document.getElementById("category-tabs"),
   searchInput: document.getElementById("search-input"),
   importantOnly: document.getElementById("important-only"),
@@ -276,7 +279,80 @@ function renderNews() {
   });
 }
 
+function renderPinned() {
+  if (!state.data || !els.pinnedSection) return;
+  const pinnedItems = state.data.items.filter(
+    (it) => it.pinned === true || it.category === "福利优惠"
+  );
+
+  if (pinnedItems.length === 0) {
+    els.pinnedSection.classList.add("hidden");
+    return;
+  }
+
+  els.pinnedSection.classList.remove("hidden");
+  els.pinnedCount.textContent = `${pinnedItems.length} 条置顶`;
+
+  els.pinnedGrid.innerHTML = pinnedItems
+    .slice(0, 6)
+    .map((it) => {
+      const inBasket = state.basketIds.has(it.id);
+      const isDeal = it.category === "福利优惠";
+      const badgeLabel = isDeal ? "🎁 免费额度/优惠" : "🔥 重点置顶";
+      return `
+      <article class="pinned-card ${inBasket ? "selected" : ""}">
+        <div class="card-top">
+          <div class="card-badges">
+            <span class="pin-pill">${badgeLabel}</span>
+            <span class="cat-badge">${escapeHtml(it.category || "其他")}</span>
+          </div>
+          <span class="card-time">${formatTime(it.published_at)}</span>
+        </div>
+        <h3 class="card-title">
+          <a href="${escapeHtml(it.url || "#")}" target="_blank" rel="noopener">${escapeHtml(it.title_zh)}</a>
+        </h3>
+        <p class="card-summary">${escapeHtml(it.summary_zh)}</p>
+        <div class="card-footer">
+          <span class="source-label" title="${escapeHtml(it.source_name || "")}">${escapeHtml(it.author || it.source_name)}</span>
+          <div class="card-actions">
+            <button type="button" class="btn btn-ghost btn-sm" data-copy-id="${escapeHtml(it.id)}">复制</button>
+            <button
+              type="button"
+              class="btn ${inBasket ? "btn-primary" : "btn-secondary"} btn-sm"
+              data-basket-id="${escapeHtml(it.id)}"
+            >
+              ${inBasket ? "已在素材篮" : "+ 素材篮"}
+            </button>
+          </div>
+        </div>
+      </article>
+    `;
+    })
+    .join("");
+
+  els.pinnedGrid.querySelectorAll("[data-copy-id]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const item = state.data.items.find((x) => x.id === btn.dataset.copyId);
+      if (item) copyText(formatSingleMarkdown(item), "已复制置顶新闻素材");
+    });
+  });
+
+  els.pinnedGrid.querySelectorAll("[data-basket-id]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.basketId;
+      if (state.basketIds.has(id)) {
+        state.basketIds.delete(id);
+      } else {
+        state.basketIds.add(id);
+      }
+      saveBasket();
+      renderAll();
+    });
+  });
+}
+
 function renderAll() {
+  renderPinned();
   renderCategories();
   renderNews();
   updateBasketUI();

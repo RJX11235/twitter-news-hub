@@ -9,6 +9,7 @@ def fallback_process(items: List[Dict[str, Any]], categories: List[str]) -> List
     """Fallback classifier when GEMINI_API_KEY is not configured."""
     default_cat = categories[-1] if categories else "其他"
     keyword_map = [
+        ("福利优惠", ["free credits", "free tokens", "free tier", "promo", "discount", "quota reset", "免费额度", "送token", "限时免费", "优惠"]),
         ("AI 前沿", ["ai", "llm", "gpt", "gemini", "claude", "openai", "deepmind", "agent", "model", "deepseek"]),
         ("学术科研", ["arxiv", "paper", "research", "benchmark", "nature", "science", "study", "论文"]),
         ("财经市场", ["market", "stock", "fed", "gdp", "earnings", "ipo", "crypto", "bitcoin", "semiconductor", "capex"]),

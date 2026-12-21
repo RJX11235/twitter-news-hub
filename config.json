@@ -3,6 +3,7 @@
   "site_description": "自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材",
   "site_url": "https://RJX11235.github.io/twitter-news-hub",
   "categories": [
+    "福利优惠",
     "AI 前沿",
     "科技产品",
     "财经市场",
@@ -58,6 +59,12 @@
         "name": "Codex 额度重置 & Tibo (@thsottiaux) 动态追踪",
         "url": "https://news.google.com/rss/search?q=(thsottiaux+OR+Tibo)+Codex+(reset+OR+limit+OR+quota)&hl=en-US&gl=US&ceid=US:en",
         "source_type": "twitter_tracker",
+        "enabled": true
+      },
+      {
+        "name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+        "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Claude+OR+Gemini+OR+DeepSeek+OR+Codex+OR+Cursor)+(\"free+credits\"+OR+\"free+tokens\"+OR+\"free+tier\"+OR+\"promo\"+OR+\"quota+reset\")&hl=en-US&gl=US&ceid=US:en",
+        "source_type": "deals_tracker",
         "enabled": true
       },
       {

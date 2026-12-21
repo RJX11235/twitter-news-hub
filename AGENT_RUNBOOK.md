@@ -17,7 +17,8 @@
      - `id`: 原样保留 `pending_news.json` 中的 `id`
      - `title_zh`: 简洁有力的中文新闻标题（25 字以内）
      - `summary_zh`: 2~3 句客观清晰的中文核心摘要（提炼事实与影响，适合作为公众号写作素材）
-     - `category`: 必须严格等于 `config.json` 中 `categories` 的某一项
+     - `category`: 必须严格等于 `config.json` 中 `categories` 的某一项（**凡是涉及大模型/Agent 免费送 Token、送 API 额度、限免、折扣优惠或额度重置的活动，一律归入 `福利优惠`**）
+     - `pinned`: 布尔值，若属于 `福利优惠`（送额度/优惠活动）或重大头条（如 Tibo 宣布 Codex 额度重置）则设为 `true`，自动展示在网站最顶部显眼专区
      - `importance`: 1~5 整数（5=行业重磅/重大突发，4=值得关注，3=常规资讯，1-2=次要）
      - `tags`: 2~4 个简短关键词数组
 

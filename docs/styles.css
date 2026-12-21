@@ -150,6 +150,106 @@ h1 {
   gap: 14px;
 }
 
+.pinned-section {
+  margin: 20px 0 8px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(37, 99, 235, 0.08));
+  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  box-shadow: var(--shadow);
+}
+
+[data-theme="dark"] .pinned-section {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(59, 130, 246, 0.12));
+  border-color: rgba(251, 191, 36, 0.42);
+}
+
+.pinned-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.pinned-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pinned-icon {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.pinned-heading {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.pinned-sub {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-subtle);
+}
+
+.pinned-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.2);
+  color: #b45309;
+}
+
+[data-theme="dark"] .pinned-badge {
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.25);
+}
+
+.pinned-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 12px;
+}
+
+.pinned-card {
+  background: var(--surface);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  border-left: 4px solid #f59e0b;
+  border-radius: 10px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--shadow);
+}
+
+.pinned-card.selected {
+  border-color: var(--accent);
+  border-left-color: var(--accent);
+}
+
+.pin-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(245, 158, 11, 0.18);
+  color: #b45309;
+}
+
+[data-theme="dark"] .pin-pill {
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.25);
+}
+
 .category-tabs {
   display: flex;
   gap: 8px;
