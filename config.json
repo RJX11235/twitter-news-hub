@@ -55,8 +55,14 @@
         "enabled": true
       },
       {
-        "name": "Twitter List 示例 (填入你的 RSSHub 或 RSS.app 链接后将 enabled 改为 true)",
-        "url": "https://rsshub.app/twitter/user/elonmusk",
+        "name": "Codex 额度重置 & Tibo (@thsottiaux) 动态追踪",
+        "url": "https://news.google.com/rss/search?q=(thsottiaux+OR+Tibo)+Codex+(reset+OR+limit+OR+quota)&hl=en-US&gl=US&ceid=US:en",
+        "source_type": "twitter_tracker",
+        "enabled": true
+      },
+      {
+        "name": "Twitter @thsottiaux (Tibo - 需可用 RSSHub/RSS.app 实例后启用)",
+        "url": "https://rsshub.app/twitter/user/thsottiaux",
         "source_type": "twitter_rss",
         "enabled": false
       }
@@ -66,6 +72,7 @@
       "provider": "twitterapi.io",
       "base_url": "https://api.twitterapi.io/twitter/user/last_tweets",
       "usernames": [
+        "thsottiaux",
         "OpenAI",
         "sama",
         "elonmusk"

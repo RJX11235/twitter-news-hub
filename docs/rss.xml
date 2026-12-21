@@ -4,7 +4,14 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Mon, 21 Dec 2026 12:41:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:56:42 +0000</lastBuildDate>
+    <item>
+      <title>[AI 前沿] 【头条】Codex 额度重置时间追踪：重点紧盯 Tibo（@thsottiaux）推特动态</title>
+      <link>https://x.com/thsottiaux</link>
+      <guid isPermaLink="false">headline-tibo-codex-reset-202612</guid>
+      <pubDate>Mon, 21 Dec 2026 12:56:00 +0000</pubDate>
+      <description>OpenAI Codex 负责人 Tibo（@thsottiaux）在推特宣布 2026 年 12 月新一轮全局额度重置，目标窗口为太平洋时间 16:00（约北京时间 12 月 20 日 08:00 起按账号分批生效），多伴随前沿模型更新或高消耗补偿。由于重置采用分批滚动推送且可能影响原每周/5小时周期，建议重点关注 @thsottiaux 推特获取下次重置通知。</description>
+    </item>
     <item>
       <title>[AI 前沿] ActionMeshV2 发布：面向长时 4D 生成的自监督 3D 形状分解技术</title>
       <link>https://actionmeshv2.rsabathier.com/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">49611ffbc6911667</guid>
       <pubDate>Sun, 20 Dec 2026 07:48:49 +0000</pubDate>
       <description>Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 392 # Comments: 101</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</title>
-      <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
-      <guid isPermaLink="false">645af50809bccd5c</guid>
-      <pubDate>Sun, 20 Dec 2026 02:44:21 +0000</pubDate>
-      <description>Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 34 # Comments: 13</description>
     </item>
   </channel>
 </rss>

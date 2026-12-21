@@ -9,9 +9,29 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-21T12:41:26.453350+00:00",
-  "total_items": 204,
+  "updated_at": "2026-12-21T12:56:42.327843+00:00",
+  "total_items": 205,
   "items": [
+    {
+      "id": "headline-tibo-codex-reset-202612",
+      "source_name": "X @thsottiaux (Tibo)",
+      "source_type": "twitter_headline",
+      "author": "@thsottiaux (Tibo · OpenAI Codex)",
+      "original_title": "Tibo (@thsottiaux) Codex Global Usage Limit Reset Schedule (Dec 2026)",
+      "original_text": "OpenAI Codex lead Thibault Sottiaux (@thsottiaux) announced a December 2026 global usage quota reset targeting 4:00 PM PST (approx. Dec 20, 08:00 Beijing Time), rolling out account-by-account alongside frontier model updates (e.g., GPT-6.3 Astra). Track @thsottiaux on X for live rollout progress and future reset windows.",
+      "url": "https://x.com/thsottiaux",
+      "published_at": "2026-12-21T12:56:00+00:00",
+      "title_zh": "【头条】Codex 额度重置时间追踪：重点紧盯 Tibo（@thsottiaux）推特动态",
+      "summary_zh": "OpenAI Codex 负责人 Tibo（@thsottiaux）在推特宣布 2026 年 12 月新一轮全局额度重置，目标窗口为太平洋时间 16:00（约北京时间 12 月 20 日 08:00 起按账号分批生效），多伴随前沿模型更新或高消耗补偿。由于重置采用分批滚动推送且可能影响原每周/5小时周期，建议重点关注 @thsottiaux 推特获取下次重置通知。",
+      "category": "AI 前沿",
+      "importance": 5,
+      "tags": [
+        "Codex重置",
+        "Tibo",
+        "OpenAI",
+        "头条"
+      ]
+    },
     {
       "id": "3b470571c2719421",
       "source_name": "Hacker News Frontpage",
