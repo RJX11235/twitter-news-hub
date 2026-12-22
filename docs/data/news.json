@@ -10,9 +10,332 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-21T20:54:29.519801+00:00",
-  "total_items": 232,
+  "updated_at": "2026-12-22T05:56:48.894558+00:00",
+  "total_items": 257,
   "items": [
+    {
+      "id": "b3e3618022b42d4c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jasonjmcghee",
+      "original_title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "original_text": "Article URL: https://jason.today/radiance-sweeping-post Comments URL: https://news.ycombinator.com/item?id=51001954 Points: 7 # Comments: 0",
+      "url": "https://jason.today/radiance-sweeping-post",
+      "published_at": "2026-12-22T04:53:09+00:00",
+      "title_zh": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "summary_zh": "Article URL: https://jason.today/radiance-sweeping-post Comments URL: https://news.ycombinator.com/item?id=51001954 Points: 7 # Comments: 0",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "f89f85bb9b2da748",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "kristopolous",
+      "original_title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "original_text": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 23 # Comments: 0",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "published_at": "2026-12-22T03:39:25+00:00",
+      "title_zh": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "summary_zh": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 23 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b102de6a02d4fa01",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Lockal",
+      "original_title": "Sitting Congress members have ties to Anthropic",
+      "original_text": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 205 # Comments: 48",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "published_at": "2026-12-22T03:33:41+00:00",
+      "title_zh": "Sitting Congress members have ties to Anthropic",
+      "summary_zh": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 205 # Comments: 48",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e7c82686d6d94cf0",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "epsteingpt",
+      "original_title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "original_text": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 163 # Comments: 22",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "published_at": "2026-12-22T02:25:42+00:00",
+      "title_zh": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "summary_zh": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=510009",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fa68a83edd6526f1",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "0xbadcafebee",
+      "original_title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "original_text": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 320 # Comments: 134",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "published_at": "2026-12-22T02:18:16+00:00",
+      "title_zh": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "summary_zh": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 320 # Comments: 134",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4ac5b262c4fe0017",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "tocariimaa",
+      "original_title": "Kimi K3.2 Flash",
+      "original_text": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 359 # Comments: 84",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "published_at": "2026-12-22T02:10:43+00:00",
+      "title_zh": "Kimi K3.2 Flash",
+      "summary_zh": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 359 # Comments: 84",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ca99dd0febf6829c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mesmertech",
+      "original_title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "original_text": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 97 # Comments: 20",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "published_at": "2026-12-22T00:48:53+00:00",
+      "title_zh": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "summary_zh": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 97 # Comments: 20",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3e3fb16726c3949b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "acossta",
+      "original_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "original_text": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 259 # Comments: 47",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "published_at": "2026-12-22T00:09:39+00:00",
+      "title_zh": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary_zh": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 259 # Comments: 47",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4c1c715b4d630bf6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "yearoftherabbit",
+      "original_title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "original_text": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 331 # Comments: 72",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "published_at": "2026-12-21T23:59:00+00:00",
+      "title_zh": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "summary_zh": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 331 # Comments: 72",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e64e90ec67fe8191",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "based2",
+      "original_title": "Apple Container (2025)",
+      "original_text": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 175 # Comments: 32",
+      "url": "https://github.com/apple/container",
+      "published_at": "2026-12-21T23:42:42+00:00",
+      "title_zh": "Apple Container (2025)",
+      "summary_zh": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 175 # Comments: 32",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2d83cc92713d29fb",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ubutler",
+      "original_title": "\"I can't give you that tokenizer\"",
+      "original_text": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1452 # Comments: 452",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "published_at": "2026-12-21T23:34:20+00:00",
+      "title_zh": "\"I can't give you that tokenizer\"",
+      "summary_zh": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1452 # Comments: 452",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "cb48398d1c16e61e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "aburan28",
+      "original_title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "original_text": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 69 # Comments: 15",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "published_at": "2026-12-21T22:56:11+00:00",
+      "title_zh": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "summary_zh": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 69 # Comments: 15",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d6a857fefe9d04c7",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "original_text": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "published_at": "2026-12-21T21:55:48+00:00",
+      "title_zh": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary_zh": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "1d698408f801d81e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Lucas Ropek",
+      "original_title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "original_text": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "published_at": "2026-12-21T21:46:02+00:00",
+      "title_zh": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "summary_zh": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "f2d160170a4bb9f2",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "original_text": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "published_at": "2026-12-21T21:41:00+00:00",
+      "title_zh": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "summary_zh": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "66b63f25964e89ff",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim Fernholz",
+      "original_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "original_text": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "title_zh": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary_zh": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "4b23715598a5dd83",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Kirsten Korosec",
+      "original_title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "original_text": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "published_at": "2026-12-21T21:31:09+00:00",
+      "title_zh": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "summary_zh": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "713f7e188f17eb3e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "screenact-app",
+      "original_title": "macOS Golden Gate 27.3.1 Released",
+      "original_text": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 148 # Comments: 83",
+      "url": "https://support.apple.com/en-us/150285",
+      "published_at": "2026-12-21T20:56:46+00:00",
+      "title_zh": "macOS Golden Gate 27.3.1 Released",
+      "summary_zh": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 148 # Comments: 83",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d0fa4136c4df5ffe",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "unitpriceindex",
+      "original_title": "GNM – Google's new open-source 3D digital human head engine",
+      "original_text": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 103 # Comments: 16",
+      "url": "https://google.github.io/GNM/",
+      "published_at": "2026-12-21T20:41:55+00:00",
+      "title_zh": "GNM – Google's new open-source 3D digital human head engine",
+      "summary_zh": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 103 # Comments: 16",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "8beb6d76e9cfa41a",
       "source_name": "TechCrunch",
@@ -28,6 +351,23 @@
       "importance": 3,
       "tags": [
         "tech_media"
+      ]
+    },
+    {
+      "id": "fa3810a23f369f11",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "MonLiH",
+      "original_title": "Upload your agent logs to accelerate open-source LLM research",
+      "original_text": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 601 # Comments: 231",
+      "url": "https://commontraces.org/",
+      "published_at": "2026-12-21T19:52:37+00:00",
+      "title_zh": "Upload your agent logs to accelerate open-source LLM research",
+      "summary_zh": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 601 # Comments: 231",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
       ]
     },
     {
@@ -93,6 +433,23 @@
       "title_zh": "Nvidia and SpaceXSI Join the Frontier Model Forum",
       "summary_zh": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 46 # Comments: 23",
       "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "48857fa8de9b8c02",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ndr",
+      "original_title": "Git 2.98",
+      "original_text": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 174 # Comments: 54",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published_at": "2026-12-21T18:24:44+00:00",
+      "title_zh": "Git 2.98",
+      "summary_zh": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 174 # Comments: 54",
+      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -303,6 +660,40 @@
       ]
     },
     {
+      "id": "03963270d9a83bc9",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Zack Whittaker",
+      "original_title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "original_text": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "published_at": "2026-12-21T14:56:40+00:00",
+      "title_zh": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "summary_zh": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "2284c5388eab7a5b",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Sarah Perez",
+      "original_title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "original_text": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "published_at": "2026-12-21T14:52:36+00:00",
+      "title_zh": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "summary_zh": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
       "id": "c7b7eb3061170ae9",
       "source_name": "Hacker News Frontpage",
       "source_type": "tech_community",
@@ -317,6 +708,23 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "5a897c6247453921",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Aditya Mehta",
+      "original_title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "original_text": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published_at": "2026-12-21T14:34:10+00:00",
+      "title_zh": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "summary_zh": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
       ]
     },
     {
@@ -351,6 +759,23 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "9935b53850acd722",
+      "source_name": "OpenAI News",
+      "source_type": "ai_official",
+      "author": "OpenAI News",
+      "original_title": "Introducing OpenAI Voyager",
+      "original_text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "title_zh": "Introducing OpenAI Voyager",
+      "summary_zh": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "ai_official"
       ]
     },
     {

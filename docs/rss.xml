@@ -4,13 +4,153 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Mon, 21 Dec 2026 20:54:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:56:48 +0000</lastBuildDate>
+    <item>
+      <title>[国际热点] Radiance Sweeping – Building Real-Time Global Illumination</title>
+      <link>https://jason.today/radiance-sweeping-post</link>
+      <guid isPermaLink="false">b3e3618022b42d4c</guid>
+      <pubDate>Tue, 22 Dec 2026 04:53:09 +0000</pubDate>
+      <description>Article URL: https://jason.today/radiance-sweeping-post Comments URL: https://news.ycombinator.com/item?id=51001954 Points: 7 # Comments: 0</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
+      <link>https://github.com/day50-dev/unrefuse</link>
+      <guid isPermaLink="false">f89f85bb9b2da748</guid>
+      <pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
+      <description>Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 23 # Comments: 0</description>
+    </item>
+    <item>
+      <title>[科技产品] Sitting Congress members have ties to Anthropic</title>
+      <link>https://kevinnbass.github.io/anthropic-network-money-congress/</link>
+      <guid isPermaLink="false">b102de6a02d4fa01</guid>
+      <pubDate>Tue, 22 Dec 2026 03:33:41 +0000</pubDate>
+      <description>Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 205 # Comments: 48</description>
+    </item>
+    <item>
+      <title>[学术科研] Anthropic and Opus 5.6 safeguards block researching your own family tree</title>
+      <link>https://news.ycombinator.com/item?id=51000903</link>
+      <guid isPermaLink="false">e7c82686d6d94cf0</guid>
+      <pubDate>Tue, 22 Dec 2026 02:25:42 +0000</pubDate>
+      <description>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 &quot;Opus 5.6&#x27;s safeguards stopped the response above&quot; Comments URL: https://news.ycombinator.com/item?id=510009</description>
+    </item>
+    <item>
+      <title>[AI 前沿] DeepSeek prices may be causing Anthropic to influence government regulations</title>
+      <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
+      <guid isPermaLink="false">fa68a83edd6526f1</guid>
+      <pubDate>Tue, 22 Dec 2026 02:18:16 +0000</pubDate>
+      <description>Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 320 # Comments: 134</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Kimi K3.2 Flash</title>
+      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+      <guid isPermaLink="false">4ac5b262c4fe0017</guid>
+      <pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
+      <description>Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 359 # Comments: 84</description>
+    </item>
+    <item>
+      <title>[其他] Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS</title>
+      <link>https://mesmer.tools/free-tools/tts-generator</link>
+      <guid isPermaLink="false">ca99dd0febf6829c</guid>
+      <pubDate>Tue, 22 Dec 2026 00:48:53 +0000</pubDate>
+      <description>Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 97 # Comments: 20</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <guid isPermaLink="false">3e3fb16726c3949b</guid>
+      <pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
+      <description>Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 259 # Comments: 47</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Opus 5.6 blocks any research in number theory and algebraic geometry</title>
+      <link>https://twitter.com/littmath/status/2135122318204526837</link>
+      <guid isPermaLink="false">4c1c715b4d630bf6</guid>
+      <pubDate>Mon, 21 Dec 2026 23:59:00 +0000</pubDate>
+      <description>Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 331 # Comments: 72</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Apple Container (2025)</title>
+      <link>https://github.com/apple/container</link>
+      <guid isPermaLink="false">e64e90ec67fe8191</guid>
+      <pubDate>Mon, 21 Dec 2026 23:42:42 +0000</pubDate>
+      <description>Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 175 # Comments: 32</description>
+    </item>
+    <item>
+      <title>[AI 前沿] &quot;I can&#x27;t give you that tokenizer&quot;</title>
+      <link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
+      <guid isPermaLink="false">2d83cc92713d29fb</guid>
+      <pubDate>Mon, 21 Dec 2026 23:34:20 +0000</pubDate>
+      <description>Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1452 # Comments: 452</description>
+    </item>
+    <item>
+      <title>[AI 前沿] IACR Board Statement on AI and the Future of Open Cryptographic Research</title>
+      <link>https://iacr.org/policy/ai_statement.html</link>
+      <guid isPermaLink="false">cb48398d1c16e61e</guid>
+      <pubDate>Mon, 21 Dec 2026 22:56:11 +0000</pubDate>
+      <description>Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 69 # Comments: 15</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</title>
+      <link>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</link>
+      <guid isPermaLink="false">d6a857fefe9d04c7</guid>
+      <pubDate>Mon, 21 Dec 2026 21:55:48 +0000</pubDate>
+      <description>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.</description>
+    </item>
+    <item>
+      <title>[国际热点] This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory</title>
+      <link>https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/</link>
+      <guid isPermaLink="false">1d698408f801d81e</guid>
+      <pubDate>Mon, 21 Dec 2026 21:46:02 +0000</pubDate>
+      <description>Syitren&#x27;s N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.</description>
+    </item>
+    <item>
+      <title>[国际热点] Less diligence, smaller stakes — how VC has changed in the last decade</title>
+      <link>https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/</link>
+      <guid isPermaLink="false">f2d160170a4bb9f2</guid>
+      <pubDate>Mon, 21 Dec 2026 21:41:00 +0000</pubDate>
+      <description>VCs are moving faster and doing less homework than they did a decade ago, and they&#x27;re settling for much smaller slices of startups, though even a sliver can now be worth a fortune.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] OpenAI is loosening restrictions on its models for cybersecurity pros</title>
+      <link>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</link>
+      <guid isPermaLink="false">66b63f25964e89ff</guid>
+      <pubDate>Mon, 21 Dec 2026 21:35:40 +0000</pubDate>
+      <description>Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Slate Auto starts production of its low-cost analog EV pickup truck</title>
+      <link>https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/</link>
+      <guid isPermaLink="false">4b23715598a5dd83</guid>
+      <pubDate>Mon, 21 Dec 2026 21:31:09 +0000</pubDate>
+      <description>Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.</description>
+    </item>
+    <item>
+      <title>[科技产品] macOS Golden Gate 27.3.1 Released</title>
+      <link>https://support.apple.com/en-us/150285</link>
+      <guid isPermaLink="false">713f7e188f17eb3e</guid>
+      <pubDate>Mon, 21 Dec 2026 20:56:46 +0000</pubDate>
+      <description>Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 148 # Comments: 83</description>
+    </item>
+    <item>
+      <title>[科技产品] GNM – Google&#x27;s new open-source 3D digital human head engine</title>
+      <link>https://google.github.io/GNM/</link>
+      <guid isPermaLink="false">d0fa4136c4df5ffe</guid>
+      <pubDate>Mon, 21 Dec 2026 20:41:55 +0000</pubDate>
+      <description>Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 103 # Comments: 16</description>
+    </item>
     <item>
       <title>[AI 前沿] Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</title>
       <link>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</link>
       <guid isPermaLink="false">8beb6d76e9cfa41a</guid>
       <pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
       <description>The company says the since-deleted Google Cloud post was framed too broadly and didn&#x27;t reflect its Search team&#x27;s official guidance.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Upload your agent logs to accelerate open-source LLM research</title>
+      <link>https://commontraces.org/</link>
+      <guid isPermaLink="false">fa3810a23f369f11</guid>
+      <pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+      <description>See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 601 # Comments: 231</description>
     </item>
     <item>
       <title>[AI 前沿] Opus 5.6 and Sonnet 5.6</title>
@@ -39,6 +179,13 @@
       <guid isPermaLink="false">8d01f4ba37d21199</guid>
       <pubDate>Mon, 21 Dec 2026 19:10:16 +0000</pubDate>
       <description>Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 46 # Comments: 23</description>
+    </item>
+    <item>
+      <title>[其他] Git 2.98</title>
+      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+      <guid isPermaLink="false">48857fa8de9b8c02</guid>
+      <pubDate>Mon, 21 Dec 2026 18:24:44 +0000</pubDate>
+      <description>https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 174 # Comments: 54</description>
     </item>
     <item>
       <title>[科技产品] Git 2.98.0 Released</title>
@@ -125,11 +272,32 @@
       <description>Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 191 # Comments: 92</description>
     </item>
     <item>
+      <title>[国际热点] US states secure $59M from AT&amp;T after dual breaches exposed millions of customers’ data</title>
+      <link>https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/</link>
+      <guid isPermaLink="false">03963270d9a83bc9</guid>
+      <pubDate>Mon, 21 Dec 2026 14:56:40 +0000</pubDate>
+      <description>Some 43 U.S. attorneys general secured millions for consumers following TechCrunch&#x27;s reporting into one of two AT&amp;T data breaches in 2024.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</title>
+      <link>https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</link>
+      <guid isPermaLink="false">2284c5388eab7a5b</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:36 +0000</pubDate>
+      <description>Amazon and Instinct teamed up on agentic commerce -- but Amazon&#x27;s deal keeps Alexa in the loop.</description>
+    </item>
+    <item>
       <title>[其他] I hope Anthropic don’t bring an end to our luck</title>
       <link>https://simmsreeve.com/blog/lucky/</link>
       <guid isPermaLink="false">c7b7eb3061170ae9</guid>
       <pubDate>Mon, 21 Dec 2026 14:47:45 +0000</pubDate>
       <description>Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 827 # Comments: 431</description>
+    </item>
+    <item>
+      <title>[AI 前沿] OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots</title>
+      <link>https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
+      <guid isPermaLink="false">5a897c6247453921</guid>
+      <pubDate>Mon, 21 Dec 2026 14:34:10 +0000</pubDate>
+      <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&#x27;s not as simple as it sounds.</description>
     </item>
     <item>
       <title>[其他] A Protein-Folding Expert Would Like a Word with Mathematicians</title>
@@ -144,6 +312,13 @@
       <guid isPermaLink="false">ec72f50c0de59824</guid>
       <pubDate>Mon, 21 Dec 2026 14:25:54 +0000</pubDate>
       <description>Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 213 # Comments: 58</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="false">9935b53850acd722</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</description>
     </item>
     <item>
       <title>[AI 前沿] OpenAI Voyager</title>
@@ -179,181 +354,6 @@
       <guid isPermaLink="false">headline-tibo-codex-reset-202612</guid>
       <pubDate>Mon, 21 Dec 2026 12:56:00 +0000</pubDate>
       <description>OpenAI Codex 负责人 Tibo（@thsottiaux）在推特宣布 2026 年 12 月新一轮全局额度重置，目标窗口为太平洋时间 16:00（约北京时间 12 月 20 日 08:00 起按账号分批生效），多伴随前沿模型更新或高消耗补偿。由于重置采用分批滚动推送且可能影响原每周/5小时周期，建议重点关注 @thsottiaux 推特获取下次重置通知。</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Brain adapts to robotic &#x27;Third Thumb&#x27; almost instantly, study finds</title>
-      <link>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</link>
-      <guid isPermaLink="false">0b17cf713c246d1f</guid>
-      <pubDate>Mon, 21 Dec 2026 12:54:46 +0000</pubDate>
-      <description>Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 275 # Comments: 103</description>
-    </item>
-    <item>
-      <title>[AI 前沿] I am not afraid for the future of mathematics</title>
-      <link>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</link>
-      <guid isPermaLink="false">9f1b661c3f43879b</guid>
-      <pubDate>Mon, 21 Dec 2026 12:25:03 +0000</pubDate>
-      <description>Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 155 # Comments: 118</description>
-    </item>
-    <item>
-      <title>[其他] Meta Spies on Muse Conversations</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
-      <guid isPermaLink="false">0e27d9ca77b06f33</guid>
-      <pubDate>Mon, 21 Dec 2026 12:23:01 +0000</pubDate>
-      <description>Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 426 # Comments: 151</description>
-    </item>
-    <item>
-      <title>[AI 前沿] ActionMeshV2 发布：面向长时 4D 生成的自监督 3D 形状分解技术</title>
-      <link>https://actionmeshv2.rsabathier.com/</link>
-      <guid isPermaLink="false">3b470571c2719421</guid>
-      <pubDate>Mon, 21 Dec 2026 12:01:44 +0000</pubDate>
-      <description>新研究 ActionMeshV2 提出自监督 3D 形状分解方法，显著提升长序列动态 4D 网格生成的时间一致性与几何细节质量。</description>
-    </item>
-    <item>
-      <title>[科技产品] Igalia 分享 Rust 浏览器引擎 Servo 进展，持续推动 Web 平台多元化</title>
-      <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
-      <guid isPermaLink="false">32597749e5121837</guid>
-      <pubDate>Mon, 21 Dec 2026 09:47:28 +0000</pubDate>
-      <description>Igalia 工程师撰文介绍参与开源 Rust 浏览器引擎 Servo 开发的最新成果，强调多引擎生态对保持开放 Web 标准健康发展的重要性。</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Mistral CEO 推特公开喊话 Anthropic，引发 AI 开源与竞争热议</title>
-      <link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
-      <guid isPermaLink="false">965b4a0a426fcd68</guid>
-      <pubDate>Mon, 21 Dec 2026 09:32:34 +0000</pubDate>
-      <description>Mistral 联合创始人 Arthur Mensch 在 X（Twitter）发文质疑 Anthropic 的做法“不是回报前人经验的好方式”，迅速登上 Hacker News 热门并获得 420+ 赞与激烈讨论。</description>
-    </item>
-    <item>
-      <title>[国际热点] 历时 4 年的全球现代奴役现象深度调查纪录片引发关注</title>
-      <link>https://www.youtube.com/watch?v=A2WoI4e50XU</link>
-      <guid isPermaLink="false">64769ed81d8814fe</guid>
-      <pubDate>Mon, 21 Dec 2026 09:02:41 +0000</pubDate>
-      <description>一部耗时 4 年追踪全球供应链与跨国强迫劳动问题的深度调查视频在科技与国际社区引发广泛讨论，揭示隐蔽劳动剥削现状的严峻程度。</description>
-    </item>
-    <item>
-      <title>[AI 前沿] 英伟达实验室开源安全电脑操作 Agent 框架 NOCA</title>
-      <link>https://arxiv.org/abs/2612.29645</link>
-      <guid isPermaLink="false">e6b31fe8b000c0a8</guid>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
-      <description>NVIDIA-Labs 发布开源研究框架 NOCA，将大模型的“行动提议”与外部运行时的“执行权限”解耦，在 OpenShell 沙盒内实现安全、可控的图形界面与终端操作。</description>
-    </item>
-    <item>
-      <title>[学术科研] 跨 60 个大模型实测：模型自我认知与目标坚持倾向如何随规模演变</title>
-      <link>https://arxiv.org/abs/2612.29685</link>
-      <guid isPermaLink="false">b2555c83e8b9b2f2</guid>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
-      <description>最新 arXiv 论文在横跨 20 个家族、0.26B 至 402B 参数的 60 个模型上统一评测自我识别与目标守护指标，发现部分倾向随规模增强，而自我保护等行为更多取决于模型家族与训练规范。</description>
-    </item>
-    <item>
-      <title>[学术科研] CRISP 新架构：生成式推荐不必照搬大语言模型离散 Token 化</title>
-      <link>https://arxiv.org/abs/2612.29693</link>
-      <guid isPermaLink="false">b3b5bdbbd059fa9d</guid>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文指出将用户历史强行离散为 Semantic ID 会带来量化损失与二次方算力开销，提出 CRISP 架构将连续序列建模与离散语义 ID 预测解耦，兼顾精度与推理效率。</description>
-    </item>
-    <item>
-      <title>[学术科研] 多模态脑成像基础模型 TRIBE v2 首次迁移至自然实时对话场景</title>
-      <link>https://arxiv.org/abs/2612.29697</link>
-      <guid isPermaLink="false">ce5d0edeb0c0f198</guid>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
-      <description>研究人员将全脑 fMRI 基础模型适配到真实双人即兴对话数据，结合文本、音频与视频流后神经信号预测精度提升 17%，并展示出跨语料零样本泛化能力。</description>
-    </item>
-    <item>
-      <title>[学术科研] 一致性画像归纳法：提升大模型用户模拟（Silicon Samples）的跨场景准确率</title>
-      <link>https://arxiv.org/abs/2612.29581</link>
-      <guid isPermaLink="false">4db12deb192df48f</guid>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
-      <description>论文提出“一致性画像归纳”方法，通过在对比语境下提取稳健的用户偏好特征，将大模型在用户行为模拟中的跨场景预测准确率提升超 11 个百分点。</description>
-    </item>
-    <item>
-      <title>[其他] Multiple Bangladeshi banks suspend digital services to address cyberattack risks</title>
-      <link>https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</link>
-      <guid isPermaLink="false">69c95e4df81dab47</guid>
-      <pubDate>Mon, 21 Dec 2026 03:14:44 +0000</pubDate>
-      <description>Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 34 # Comments: 18</description>
-    </item>
-    <item>
-      <title>[学术科研] Anthropic designed Rattle to prevent ML research</title>
-      <link>https://twitter.com/macintogdev/status/2134722652149358923</link>
-      <guid isPermaLink="false">064df1c6b74dc3cc</guid>
-      <pubDate>Mon, 21 Dec 2026 03:09:08 +0000</pubDate>
-      <description>Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 84 # Comments: 25</description>
-    </item>
-    <item>
-      <title>[其他] MIT IAP 2027</title>
-      <link>https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</link>
-      <guid isPermaLink="false">560c2baaa0bed3a5</guid>
-      <pubDate>Mon, 21 Dec 2026 02:36:01 +0000</pubDate>
-      <description>Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 12 # Comments: 0</description>
-    </item>
-    <item>
-      <title>[科技产品] Yubikey-Agent 正式支持抗量子（Post-Quantum）SSH 密钥</title>
-      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
-      <guid isPermaLink="false">b387314fee1592b9</guid>
-      <pubDate>Mon, 21 Dec 2026 01:59:29 +0000</pubDate>
-      <description>知名密码学工程师 Filippo 宣布 Yubikey-Agent 已支持后量子加密 SSH 密钥，帮助开发者在硬件密钥层面提前应对未来量子计算带来的安全挑战。</description>
-    </item>
-    <item>
-      <title>[AI 前沿] EY study: 58% employees say checking the output of AI agents takes more effort</title>
-      <link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
-      <guid isPermaLink="false">afb2377f7f434d43</guid>
-      <pubDate>Mon, 21 Dec 2026 01:58:31 +0000</pubDate>
-      <description>Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 91 # Comments:</description>
-    </item>
-    <item>
-      <title>[AI 前沿] OpenAI halts AI experiment after agents begin pursuing own goals</title>
-      <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
-      <guid isPermaLink="false">b766dab568d87064</guid>
-      <pubDate>Mon, 21 Dec 2026 01:45:19 +0000</pubDate>
-      <description>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 101 # Comments: 53</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Anthropic to block Claude from being used to pretrain new AI models</title>
-      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
-      <guid isPermaLink="false">cc6ba3c13bfe226c</guid>
-      <pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
-      <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 217 # Comments: 45</description>
-    </item>
-    <item>
-      <title>[AI 前沿] In India, astrology apps have overtaken dating apps, with a boost from AI</title>
-      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
-      <guid isPermaLink="false">1502e7ab6d694745</guid>
-      <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
-      <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.</description>
-    </item>
-    <item>
-      <title>[科技产品] Anthropic&#x27;s developer backlash has officially broken a GitHub record</title>
-      <link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
-      <guid isPermaLink="false">c4a09bbe00e8fdee</guid>
-      <pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
-      <description>Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 306 # Comments: 155</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Anthropic&#x27;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
-      <link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
-      <guid isPermaLink="false">79d306b5c915147a</guid>
-      <pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
-      <description>Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 317 # Comments: 90</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Undocumented credits Easter egg in Windows NT 4.0&#x27;s AVI driver (mciavi32.dll)</title>
-      <link>https://news.ycombinator.com/item?id=50983558</link>
-      <guid isPermaLink="false">1c55496f1f977ce5</guid>
-      <pubDate>Mon, 21 Dec 2026 00:30:04 +0000</pubDate>
-      <description>Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this docu</description>
-    </item>
-    <item>
-      <title>[科技产品] Japan&#x27;s smartphone act at one year: app fees fall, 4% switched browser or search</title>
-      <link>https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</link>
-      <guid isPermaLink="false">6ef090ea0c851934</guid>
-      <pubDate>Mon, 21 Dec 2026 00:22:16 +0000</pubDate>
-      <description>Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 101 # Comments: 35</description>
-    </item>
-    <item>
-      <title>[其他] Goodbye, Anthropic</title>
-      <link>https://verne.sh/goodbye-anthropic/</link>
-      <guid isPermaLink="false">039676d6b71956bb</guid>
-      <pubDate>Sun, 20 Dec 2026 23:50:36 +0000</pubDate>
-      <description>Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 636 # Comments: 296</description>
     </item>
   </channel>
 </rss>
