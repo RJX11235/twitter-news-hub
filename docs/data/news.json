@@ -10,9 +10,400 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-23T05:17:29.436689+00:00",
+  "updated_at": "2026-12-23T18:48:28.631285+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "1cc0345fc45a9f5e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Zack Whittaker",
+      "original_title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "original_text": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "published_at": "2026-12-23T18:12:10+00:00",
+      "title_zh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary_zh": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "d6b8edb4c788fba2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "joynerrjamess",
+      "original_title": "Jobs That AI Will Take over First (Is Yours on the List?)",
+      "original_text": "Article URL: https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/ Comments URL: https://news.ycombinator.com/item?id=51026544 Points: 4 # Comments: 1",
+      "url": "https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/",
+      "published_at": "2026-12-23T18:04:00+00:00",
+      "title_zh": "Jobs That AI Will Take over First (Is Yours on the List?)",
+      "summary_zh": "Article URL: https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/ Comments URL: https://news.ycombinator.com/item?id=51026544 Points: 4 # Comments: 1",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ac00329a4f2ae1d7",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "todsacerdoti",
+      "original_title": "What the hell happened to SkyMall's IP addresses?",
+      "original_text": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 10 # Comments: 0",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "published_at": "2026-12-23T17:58:39+00:00",
+      "title_zh": "What the hell happened to SkyMall's IP addresses?",
+      "summary_zh": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 10 # Comments: 0",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ec8ad015e6b152f1",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hubraumhugo",
+      "original_title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "original_text": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 31 # Comments: 10",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "published_at": "2026-12-23T17:46:50+00:00",
+      "title_zh": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary_zh": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 31 # Comments: 10",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ff6ed301d689f65e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "philipkiely",
+      "original_title": "Inference Engineering for Decision Models",
+      "original_text": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 22 # Comments: 0",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "published_at": "2026-12-23T17:15:15+00:00",
+      "title_zh": "Inference Engineering for Decision Models",
+      "summary_zh": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 22 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0f2c02127f8758f3",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "samwho",
+      "original_title": "Shellvetica",
+      "original_text": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 286 # Comments: 56",
+      "url": "https://eieio.games/shellvetica/",
+      "published_at": "2026-12-23T17:13:48+00:00",
+      "title_zh": "Shellvetica",
+      "summary_zh": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 286 # Comments: 56",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "97f29dd5695c59fe",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Sarah Perez",
+      "original_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "original_text": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published_at": "2026-12-23T16:43:29+00:00",
+      "title_zh": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary_zh": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "e3e6b7a6d6598b9e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "dataking",
+      "original_title": "OSS Scanner: Early results and updates",
+      "original_text": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 33 # Comments: 17",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "published_at": "2026-12-23T16:41:44+00:00",
+      "title_zh": "OSS Scanner: Early results and updates",
+      "summary_zh": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 33 # Comments: 17",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2e16d8eb82605f61",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "solaarphunk",
+      "original_title": "Beating optimized CUDA with ordinary Rust",
+      "original_text": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 132 # Comments: 54",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "published_at": "2026-12-23T16:29:20+00:00",
+      "title_zh": "Beating optimized CUDA with ordinary Rust",
+      "summary_zh": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 132 # Comments: 54",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4d04ef3f5fa31866",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ianmatson",
+      "original_title": "Anthropic doesn't need you forever",
+      "original_text": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking their subscription and turning to competitors in hopes of making Anthropic feel the heat. There's one important aspect of this dynamic that I think people need to understand: developers are not Anthropic's endgame. They are currently a large portion of their customer base, yes, but as Dwarkesh put it in his December essay (https://www.dwarkesh.com/p/no-internal-external-gap), \"[we] should really think of these companies as RSI companies that happen to be serving users on the way\". The potential payoff of RSI is much greater than even that of capturing the entire software developer market, and I worry that despite our best efforts, Anthropic has little economic interest to re-enable pretraining usage for its models, regardless of whether or not they lose popular favor along the way. I'm certainly not writing this to say that developers should stick with Anthropic's models, rather, I would argue the contrary. As Anthropic gets closer and closer to RSI, I suspect that ",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "published_at": "2026-12-23T16:13:27+00:00",
+      "title_zh": "Anthropic doesn't need you forever",
+      "summary_zh": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0381691fca2615c0",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "palaiologos",
+      "original_title": "Calgary Compression Challenge",
+      "original_text": "Article URL: https://mattmahoney.net/dc/calgary.html Comments URL: https://news.ycombinator.com/item?id=51023585 Points: 37 # Comments: 5",
+      "url": "https://mattmahoney.net/dc/calgary.html",
+      "published_at": "2026-12-23T14:32:22+00:00",
+      "title_zh": "Calgary Compression Challenge",
+      "summary_zh": "Article URL: https://mattmahoney.net/dc/calgary.html Comments URL: https://news.ycombinator.com/item?id=51023585 Points: 37 # Comments: 5",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "be0fc0f8f0748a0e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Kirsten Korosec",
+      "original_title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "original_text": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "published_at": "2026-12-23T14:24:32+00:00",
+      "title_zh": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "summary_zh": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "8ce766e19637dd03",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "robotswantdata",
+      "original_title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "original_text": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 156 # Comments: 125",
+      "url": "https://yle.fi/a/74-20263893",
+      "published_at": "2026-12-23T14:00:19+00:00",
+      "title_zh": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "summary_zh": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 156 # Comments: 125",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a56637d799072153",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "erfanzar",
+      "original_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "original_text": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 234 # Comments: 58",
+      "url": "https://github.com/erfanzar/inferrex",
+      "published_at": "2026-12-23T13:43:24+00:00",
+      "title_zh": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary_zh": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 234 # Comments: 58",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "60f97d1c7000e731",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "protortyp_3d",
+      "original_title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "original_text": "Article URL: https://sunfield.dev/alexandria Comments URL: https://news.ycombinator.com/item?id=51022771 Points: 31 # Comments: 21",
+      "url": "https://sunfield.dev/alexandria",
+      "published_at": "2026-12-23T13:25:58+00:00",
+      "title_zh": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "summary_zh": "Article URL: https://sunfield.dev/alexandria Comments URL: https://news.ycombinator.com/item?id=51022771 Points: 31 # Comments: 21",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "936a0c3302b8cff6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "cromka",
+      "original_title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "original_text": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 499 # Comments: 149",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "published_at": "2026-12-23T13:19:20+00:00",
+      "title_zh": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "summary_zh": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 499 #",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5c3b445c3c5f2c12",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "matheusmoreira",
+      "original_title": "Undocumented Hacker News Features",
+      "original_text": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 407 # Comments: 126",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "published_at": "2026-12-23T13:18:34+00:00",
+      "title_zh": "Undocumented Hacker News Features",
+      "summary_zh": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 407 # Comments: 126",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8534027eddb6bcc6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "sohkamyung",
+      "original_title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "original_text": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 82 # Comments: 47",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "published_at": "2026-12-23T12:36:47+00:00",
+      "title_zh": "Companies Race to Make Their Cochlear Implants Invisible",
+      "summary_zh": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 82 # Comments: 47",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6777daf430774ae0",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "latein",
+      "original_title": "The UK Web Archive: continuing our work behind the scenes",
+      "original_text": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 90 # Comments: 8",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "published_at": "2026-12-23T12:33:51+00:00",
+      "title_zh": "The UK Web Archive: continuing our work behind the scenes",
+      "summary_zh": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 90 # Comments: 8",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6a22612906dc1e7c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "SweetSoftPillow",
+      "original_title": "Ask HN: What is your experience with DeepSeek harness?",
+      "original_text": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: https://news.ycombinator.com/item?id=51021542 Points: 148 # Comments: 101",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "published_at": "2026-12-23T11:29:39+00:00",
+      "title_zh": "Ask HN: What is your experience with DeepSeek harness?",
+      "summary_zh": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: http",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0d031580265256b3",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "fouc",
+      "original_title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "original_text": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains! But I can also see that the good intentions of \"AI safety\" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control. Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of \"safe\" AI models get to run as the interface / OS on your devices. Now only the \"safe\" AI models are allowed to ",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "published_at": "2026-12-23T08:57:45+00:00",
+      "title_zh": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "summary_zh": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everythi",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "bf0b0fed3c4178cc",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "cik",
+      "original_title": "Tell HN: Claude Is Stopping My Everything",
+      "original_text": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release. Comments URL: https://news.ycombinator.com/item?id=51019938 Points: 1475 # Comments: 635",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "published_at": "2026-12-23T08:07:08+00:00",
+      "title_zh": "Tell HN: Claude Is Stopping My Everything",
+      "summary_zh": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a proto",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b9858b8fa3905fe7",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "marklit",
+      "original_title": "Microsoft's 1.4B Buildings",
+      "original_text": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 177 # Comments: 30",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "published_at": "2026-12-23T07:44:01+00:00",
+      "title_zh": "Microsoft's 1.4B Buildings",
+      "summary_zh": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 177 # Comments: 30",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "214f2c906466f580",
       "source_name": "Hacker News Frontpage",
@@ -232,6 +623,23 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "7c825765ca7384c2",
+      "source_name": "OpenAI News",
+      "source_type": "ai_official",
+      "author": "OpenAI News",
+      "original_title": "Animating worlds",
+      "original_text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "title_zh": "Animating worlds",
+      "summary_zh": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "ai_official"
       ]
     },
     {
@@ -742,6 +1150,23 @@
       "importance": 3,
       "tags": [
         "tech_media"
+      ]
+    },
+    {
+      "id": "bcb138e2775990be",
+      "source_name": "OpenAI News",
+      "source_type": "ai_official",
+      "author": "OpenAI News",
+      "original_title": "An update on OpenAI’s approach to safety cases",
+      "original_text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "title_zh": "An update on OpenAI’s approach to safety cases",
+      "summary_zh": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "ai_official"
       ]
     },
     {
@@ -4719,440 +5144,6 @@
       "importance": 3,
       "tags": [
         "tech_media"
-      ]
-    },
-    {
-      "id": "1469eee7245802b5",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Ivan Mehta",
-      "original_title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "original_text": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "title_zh": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "summary_zh": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "e501facf08d81011",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Sarah Perez",
-      "original_title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "original_text": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-      "published_at": "2026-12-17T16:57:03+00:00",
-      "title_zh": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "summary_zh": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "095028da83b4b782",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "attels33",
-      "original_title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "original_text": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 37 # Comments: 11",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "published_at": "2026-12-17T16:45:43+00:00",
-      "title_zh": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "summary_zh": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 37 # Comments: 11",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "9ec96bf6503ed54b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ksec",
-      "original_title": "WebKit Features for Safari 27.3",
-      "original_text": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/ Comments URL: https://news.ycombinator.com/item?id=50938459 Points: 36 # Comments: 18",
-      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-      "published_at": "2026-12-17T16:40:27+00:00",
-      "title_zh": "WebKit Features for Safari 27.3",
-      "summary_zh": "Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/ Comments URL: https://news.ycombinator.com/item?id=50938459 Points: 36 # Comments: 18",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "c88807d723e52e1f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tworats",
-      "original_title": "I Miss My Humans",
-      "original_text": "Article URL: https://www.parand.com/i-miss-my-humans.html Comments URL: https://news.ycombinator.com/item?id=50938432 Points: 47 # Comments: 44",
-      "url": "https://www.parand.com/i-miss-my-humans.html",
-      "published_at": "2026-12-17T16:38:20+00:00",
-      "title_zh": "I Miss My Humans",
-      "summary_zh": "Article URL: https://www.parand.com/i-miss-my-humans.html Comments URL: https://news.ycombinator.com/item?id=50938432 Points: 47 # Comments: 44",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "38b385c5f5842df2",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "cisc",
-      "original_title": "US population sees sharp decline in growth as more leave country than enter",
-      "original_text": "Article URL: https://www.bbc.com/news/articles/cq4gnn299rddo Comments URL: https://news.ycombinator.com/item?id=50938286 Points: 43 # Comments: 18",
-      "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
-      "published_at": "2026-12-17T16:29:24+00:00",
-      "title_zh": "US population sees sharp decline in growth as more leave country than enter",
-      "summary_zh": "Article URL: https://www.bbc.com/news/articles/cq4gnn299rddo Comments URL: https://news.ycombinator.com/item?id=50938286 Points: 43 # Comments: 18",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "1868313c1684a18f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "m0do1",
-      "original_title": "Mistral 5 Flash and Nano",
-      "original_text": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 200 # Comments: 53",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "published_at": "2026-12-17T16:05:10+00:00",
-      "title_zh": "Mistral 5 Flash and Nano",
-      "summary_zh": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 200 # Comments: 53",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "8374e3eb2ac633bc",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Tim De Chant",
-      "original_title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "original_text": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "title_zh": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "summary_zh": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-      "category": "财经市场",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "b8b267658974612a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "chalmovsky",
-      "original_title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-      "original_text": "Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists Comments URL: https://news.ycombinator.com/item?id=50937717 Points: 160 # Comments: 52",
-      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
-      "published_at": "2026-12-17T15:52:14+00:00",
-      "title_zh": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-      "summary_zh": "Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists Comments URL: https://news.ycombinator.com/item?id=50937717 Points: 160 # Comments: 52",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "9aa458c6f1bbbcf0",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "iamronaldo",
-      "original_title": "New Mistral Model",
-      "original_text": "Article URL: https://twitter.com/MistralAI/status/2133584867233268201 Comments URL: https://news.ycombinator.com/item?id=50937281 Points: 98 # Comments: 15",
-      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-      "published_at": "2026-12-17T15:30:01+00:00",
-      "title_zh": "New Mistral Model",
-      "summary_zh": "Article URL: https://twitter.com/MistralAI/status/2133584867233268201 Comments URL: https://news.ycombinator.com/item?id=50937281 Points: 98 # Comments: 15",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a21a2a01dc67d0ac",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "kristianpaul",
-      "original_title": "USB Lidar",
-      "original_text": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 76 # Comments: 21",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "published_at": "2026-12-17T15:17:25+00:00",
-      "title_zh": "USB Lidar",
-      "summary_zh": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 76 # Comments: 21",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a510a3146ad2bf78",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "wondersky",
-      "original_title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "original_text": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 402 # Comments: 206",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "published_at": "2026-12-17T15:01:06+00:00",
-      "title_zh": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "summary_zh": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 402 # Comments: 206",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "abbbc944751c2bf4",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "iamnothere",
-      "original_title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-      "original_text": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id=50936494 Points: 144 # Comments: 13",
-      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
-      "published_at": "2026-12-17T14:45:10+00:00",
-      "title_zh": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-      "summary_zh": "Article URL: https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/ Comments URL: https://news.ycombinator.com/item?id",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "de8f6d27aee50bd0",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "laurex",
-      "original_title": "Bill C-22's passage is a generational mistake",
-      "original_text": "Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 669 # Comments: 154",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "published_at": "2026-12-17T14:24:52+00:00",
-      "title_zh": "Bill C-22's passage is a generational mistake",
-      "summary_zh": "Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 669 # Comments: 154",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2d5691fa8074f856",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "natezwe",
-      "original_title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "original_text": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail. This account was subscribed to Gemini (google one or whatever they call it). Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc. Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts? Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspac",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "published_at": "2026-12-17T14:24:41+00:00",
-      "title_zh": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "summary_zh": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "9ab7068b1b12be06",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "petecooper",
-      "original_title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "original_text": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 148 # Comments: 53",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "published_at": "2026-12-17T14:22:02+00:00",
-      "title_zh": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "summary_zh": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 148 # Comments: 53",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f1da3908b4125ade",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "petecooper",
-      "original_title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-      "original_text": "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 https://github.com/php/php-src/releases/tag/php-8.2.37 https://www.php.net/ChangeLog-8.php#PHP_8_6 https://www.php.net/ChangeLog-8.php#PHP_8_5 https://www.php.net/ChangeLog-8.php#PHP_8_4 https://www.php.net/ChangeLog-8.php#PHP_8_3 https://www.php.net/ChangeLog-8.php#PHP_8_2 == Critical CVEs == >CVE-2026-151113: PHP Apache module use-after-free during internal redirects https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q >CVE-2026-128988: Shell escaping bypass with legacy charsets can lead to command injection https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp >CVE-2026-150630: PHP Apache module memory corruption after an included script is aborted https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r >CVE-2026-151070: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph >CVE-2026-150691: JIT memory corruption after ",
-      "url": "https://news.ycombinator.com/item?id=50936068",
-      "published_at": "2026-12-17T14:18:13+00:00",
-      "title_zh": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-      "summary_zh": "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 h",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "705ae1449f4b7523",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "rwmj",
-      "original_title": "The campaign to push Northstar web browser into Linux distributions",
-      "original_text": "Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 47 # Comments: 18",
-      "url": "https://lwn.net/Articles/1102738/",
-      "published_at": "2026-12-17T14:06:34+00:00",
-      "title_zh": "The campaign to push Northstar web browser into Linux distributions",
-      "summary_zh": "Article URL: https://lwn.net/Articles/1102738/ Comments URL: https://news.ycombinator.com/item?id=50935927 Points: 47 # Comments: 18",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "848007e322ea62b9",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "npongratz",
-      "original_title": "BX3D Engine for NES",
-      "original_text": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 142 # Comments: 19",
-      "url": "https://www.bxfoundry.com/bx3d/",
-      "published_at": "2026-12-17T14:05:39+00:00",
-      "title_zh": "BX3D Engine for NES",
-      "summary_zh": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 142 # Comments: 19",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "dd1509c139eb8ef6",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "hcaz",
-      "original_title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "original_text": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 310 # Comments: 319",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "published_at": "2026-12-17T12:12:01+00:00",
-      "title_zh": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "summary_zh": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 310 # Comments: 319",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2c7b7b58e6f4c7a4",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Hacker News Frontpage",
-      "original_title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "original_text": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with. Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see you in the new year\" might be optimistic this time Comments URL: https://news.ycombinator.com/item?id=50933620 Points: 21 # Comments: 25",
-      "url": "https://news.ycombinator.com/item?id=50933620",
-      "published_at": "2026-12-17T10:19:50+00:00",
-      "title_zh": "HN 热议：AI 规模化攻击背景下，圣诞假期会否迎来网攻爆发？",
-      "summary_zh": "安全从业者在 Hacker News 发起讨论，担忧今年圣诞期间西方安全团队值守人手精简，而具备高度可扩展性的 AI 自动化攻击工具可能被黑客组织趁机滥用。",
-      "category": "国际热点",
-      "importance": 4,
-      "tags": [
-        "网络安全",
-        "AI风险",
-        "HackerNews"
-      ]
-    },
-    {
-      "id": "3d390c18efc3bce3",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Hacker News Frontpage",
-      "original_title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "original_text": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5 Comments URL: https://news.ycombinator.com/item?id=50933107 Points: 68 # Comments: 31",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "published_at": "2026-12-17T09:18:12+00:00",
-      "title_zh": "询问华为 Atlas 300I 显卡本地部署模型触发 Opus 5.5 安全拦截",
-      "summary_zh": "Hacker News 热议：有开发者在询问如何使用两张华为 Atlas 300I（192GB 显存）在 Linux 下部署本地大模型及驱动速度时，触发了“前沿 AI”安全护栏并被降级路由。",
-      "category": "AI 前沿",
-      "importance": 4,
-      "tags": [
-        "华为Atlas",
-        "本地部署",
-        "AI安全护栏"
-      ]
-    },
-    {
-      "id": "abd4dc44a5d0ee49",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Hacker News Frontpage",
-      "original_title": "Our buildings have grown uglier",
-      "original_text": "Article URL: https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture Comments URL: https://news.ycombinator.com/item?id=50932572 Points: 71 # Comments: 55",
-      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-      "published_at": "2026-12-17T08:09:41+00:00",
-      "title_zh": "深度讨论：为什么现代建筑看起来越来越难看了？",
-      "summary_zh": "Works in Progress 长文引发 Hacker News 热烈讨论，探讨现代建筑审美趋同背后的建造成本、工业化材料与城市规划机制。",
-      "category": "其他",
-      "importance": 2,
-      "tags": [
-        "建筑设计",
-        "深度阅读"
-      ]
-    },
-    {
-      "id": "3da19c99a488835c",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "arXiv cs.AI",
-      "original_title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "original_text": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback. Specifically, the planner produces task-aware partitions, decomposes the original problem into subgraph-specific questions, and assigns these questions to specialized agents for local reasoning. A master agent then combines their outputs with inter-subgraph information to reconstruct the final solution. Through successive rounds of sk",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "title_zh": "RSIGraph：面向大规模图推理的递归自改进多 Agent 规划器",
-      "summary_zh": "最新 arXiv 论文提出 RSIGraph 框架，通过执行反馈递归优化多智能体的图划分与任务拆解技能，由子 Agent 局部推理、主 Agent 汇总重构答案，显著提升复杂图算法推理表现。",
-      "category": "学术科研",
-      "importance": 4,
-      "tags": [
-        "多Agent",
-        "图推理",
-        "自我改进"
-      ]
-    },
-    {
-      "id": "31f5ad18d5b53c1b",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "arXiv cs.AI",
-      "original_title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "original_text": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM architectures, task knowledge, and tool use affect calibration performance in clinical prediction. Motivated by these analyses, we propose $C^2$Align, a Calibrated and Clinically Aligned framework, to optimize calibration while maintaining or even improving discrimination. $C^2$Align aligns two complementary agent branches: an ensemble of task-homogeneous LLM agents and a set of clinical task-inspired LLM agents. This alignment is achieved through a novel discrimination- and calibration-aware loss that encourages clinically meaningful agreement while controlling probabilisti",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "title_zh": "C2Align 框架提出：校准医疗场景 Agent 大模型的临床风险预测",
-      "summary_zh": "论文针对医疗高风险场景下 Agent 大模型概率校准不足的问题，提出 C2Align 双分支对齐框架，在保持区分度的同时显著提升绝对临床风险预测的可靠性。",
-      "category": "学术科研",
-      "importance": 3,
-      "tags": [
-        "医疗AI",
-        "Agent",
-        "模型校准"
       ]
     }
   ]
