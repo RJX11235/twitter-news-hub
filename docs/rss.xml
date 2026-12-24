@@ -4,7 +4,161 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Wed, 23 Dec 2026 18:48:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:23:25 +0000</lastBuildDate>
+    <item>
+      <title>[AI 前沿] A sonnet for another machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
+      <guid isPermaLink="false">3ff2213f55d0af20</guid>
+      <pubDate>Thu, 24 Dec 2026 02:13:48 +0000</pubDate>
+      <description>Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 238 # Comments: 222</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Warn HN: Vultr server down for 3 days, support unreachable</title>
+      <link>https://news.ycombinator.com/item?id=51031812</link>
+      <guid isPermaLink="false">1b0e2eb2bb13aefe</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:28 +0000</pubDate>
+      <description>Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We&#x27;ve opened numerous support tickets and received zero response or explanation. The instance is still </description>
+    </item>
+    <item>
+      <title>[国际热点] Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes</title>
+      <link>https://nissestyrelsen.dk/en/index.html</link>
+      <guid isPermaLink="false">fd0193666bbc421a</guid>
+      <pubDate>Thu, 24 Dec 2026 00:50:46 +0000</pubDate>
+      <description>Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 16 # Comments: 6</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Opus 5.6 passes Opus 5.5 as most condescending model</title>
+      <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
+      <guid isPermaLink="false">f284a3a6a56101ec</guid>
+      <pubDate>Wed, 23 Dec 2026 23:53:32 +0000</pubDate>
+      <description>Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 339 # Comments: 186</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Neon vs. Opus: we measured what benchmarks can&#x27;t tell you</title>
+      <link>https://devin.ai/blog/neon-vs-opus</link>
+      <guid isPermaLink="false">77e0dab604d00e6f</guid>
+      <pubDate>Wed, 23 Dec 2026 23:51:07 +0000</pubDate>
+      <description>Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 195 # Comments: 60</description>
+    </item>
+    <item>
+      <title>[其他] DOSember 2026: Super VGA and the Edge of Yesterday</title>
+      <link>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</link>
+      <guid isPermaLink="false">d9348b7c5f380f96</guid>
+      <pubDate>Wed, 23 Dec 2026 23:22:17 +0000</pubDate>
+      <description>Article URL: https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/ Comments URL: https://news.ycombinator.com/item?id=51030561 Points: 25 # Comments: 1</description>
+    </item>
+    <item>
+      <title>[其他] I Stand with ASML</title>
+      <link>https://lithowar.com/stand-with-asml/</link>
+      <guid isPermaLink="false">66e218e2541ce2f6</guid>
+      <pubDate>Wed, 23 Dec 2026 23:10:10 +0000</pubDate>
+      <description>Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 160 # Comments: 119</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Ono-Sendai Model 7</title>
+      <link>https://runbeyondreality.com/</link>
+      <guid isPermaLink="false">14679d15f46ed8df</guid>
+      <pubDate>Wed, 23 Dec 2026 23:06:06 +0000</pubDate>
+      <description>Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 47 # Comments: 20</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
+      <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
+      <guid isPermaLink="false">e9de73f7f78de208</guid>
+      <pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
+      <description>&quot;Models are now smarter than people in some important ways,&quot; Altman wrote in a post on X.</description>
+    </item>
+    <item>
+      <title>[其他] The Tragedy of WebRTC</title>
+      <link>https://pion.ly/blog/the-tragedy-of-webrtc/</link>
+      <guid isPermaLink="false">14495c52327b182b</guid>
+      <pubDate>Wed, 23 Dec 2026 22:12:22 +0000</pubDate>
+      <description>Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 90 # Comments: 30</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Ironies of Automation [pdf] (1983)</title>
+      <link>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</link>
+      <guid isPermaLink="false">be52b66e0841db04</guid>
+      <pubDate>Wed, 23 Dec 2026 21:53:41 +0000</pubDate>
+      <description>Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 65 # Comments: 6</description>
+    </item>
+    <item>
+      <title>[其他] DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</title>
+      <link>https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</link>
+      <guid isPermaLink="false">657174f8e1c9f0f7</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:15 +0000</pubDate>
+      <description>Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 164 # Comments: 90</description>
+    </item>
+    <item>
+      <title>[学术科研] Exercise does not cause atrial fibrillation in men, new research suggests</title>
+      <link>https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/</link>
+      <guid isPermaLink="false">7a6cbe46c792329a</guid>
+      <pubDate>Wed, 23 Dec 2026 21:04:41 +0000</pubDate>
+      <description>Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 96 # Comments: 37</description>
+    </item>
+    <item>
+      <title>[其他] Paged Out Issue #10 [pdf]</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <guid isPermaLink="false">db84bb34457cc84e</guid>
+      <pubDate>Wed, 23 Dec 2026 20:57:30 +0000</pubDate>
+      <description>Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 179 # Comments: 13</description>
+    </item>
+    <item>
+      <title>[其他] Ask HN: Books where one page holds what took you years to learn?</title>
+      <link>https://news.ycombinator.com/item?id=51028704</link>
+      <guid isPermaLink="false">16cf5c3a07a6c87f</guid>
+      <pubDate>Wed, 23 Dec 2026 20:49:18 +0000</pubDate>
+      <description>I&#x27;m looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can&#x27;t believe the author fit into it what took you years to figure o</description>
+    </item>
+    <item>
+      <title>[其他] Integer Factorization Reduces to Finding Nash Equilibrium</title>
+      <link>https://hexagonmath.org/2612.06298v1</link>
+      <guid isPermaLink="false">887ee030255d5970</guid>
+      <pubDate>Wed, 23 Dec 2026 20:45:35 +0000</pubDate>
+      <description>Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 90 # Comments: 15</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Perplexity for Engineering</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
+      <guid isPermaLink="false">85bbee8419a9f73d</guid>
+      <pubDate>Wed, 23 Dec 2026 20:41:53 +0000</pubDate>
+      <description>Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 65 # Comments: 30</description>
+    </item>
+    <item>
+      <title>[科技产品] Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)</title>
+      <link>http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</link>
+      <guid isPermaLink="false">84126dd3ddb2595a</guid>
+      <pubDate>Wed, 23 Dec 2026 20:02:11 +0000</pubDate>
+      <description>Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 156 # Comments: 39</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Firecracker vs. GVisor for AI Agent Sandboxes</title>
+      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+      <guid isPermaLink="false">af2e248fe0dadfbf</guid>
+      <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
+      <description>Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 139 # Comments: 74</description>
+    </item>
+    <item>
+      <title>[财经市场] Tesla delivers its first Cybercab to a private customer</title>
+      <link>https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/</link>
+      <guid isPermaLink="false">b7ce40b51f2cb612</guid>
+      <pubDate>Wed, 23 Dec 2026 19:27:01 +0000</pubDate>
+      <description>The delivery marks the company&#x27;s first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards</description>
+    </item>
+    <item>
+      <title>[其他] The Technobenedictine Way</title>
+      <link>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</link>
+      <guid isPermaLink="false">73063fbc72a50ceb</guid>
+      <pubDate>Wed, 23 Dec 2026 19:21:30 +0000</pubDate>
+      <description>Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 91 # Comments: 35</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Inside Anthropic, AI agents run the show and humans try to catch up</title>
+      <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+      <guid isPermaLink="false">0b064ee74d93b6c6</guid>
+      <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+      <description>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f</description>
+    </item>
     <item>
       <title>[AI 前沿] Palo Alto Networks to acquire Terra Security to tackle AI security threats</title>
       <link>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</link>
@@ -200,160 +354,6 @@
       <guid isPermaLink="false">4fb23a57368e0f01</guid>
       <pubDate>Wed, 23 Dec 2026 04:04:57 +0000</pubDate>
       <description>Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 13 # Comments: 1</description>
-    </item>
-    <item>
-      <title>[AI 前沿] The bitter lesson is still upon us</title>
-      <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
-      <guid isPermaLink="false">d416969aa89fb29e</guid>
-      <pubDate>Wed, 23 Dec 2026 02:59:09 +0000</pubDate>
-      <description>Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 28 # Comments: 4</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Ask HN: AI Labs, are there adults in the room?</title>
-      <link>https://news.ycombinator.com/item?id=51017485</link>
-      <guid isPermaLink="false">2ae7c46b54e4bd9f</guid>
-      <pubDate>Wed, 23 Dec 2026 02:26:06 +0000</pubDate>
-      <description>Obviously it&#x27;s getting harder to know what&#x27;s true and what&#x27;s just hype/marketing/fud etc ... but worrying signals keep flashing. I&#x27;m not even talking about the constant barrage of massive hacks across the world, but i&#x27;m </description>
-    </item>
-    <item>
-      <title>[其他] Clint Eastwood Dead at 96</title>
-      <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
-      <guid isPermaLink="false">a65328679000da74</guid>
-      <pubDate>Wed, 23 Dec 2026 01:42:43 +0000</pubDate>
-      <description>Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 395 # Comments: 98</description>
-    </item>
-    <item>
-      <title>[其他] 2027 will be a pivotal year for Rust</title>
-      <link>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</link>
-      <guid isPermaLink="false">b7b693c1c33deee0</guid>
-      <pubDate>Wed, 23 Dec 2026 01:28:56 +0000</pubDate>
-      <description>Article URL: https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/ Comments URL: https://news.ycombinator.com/item?id=51016989 Points: 35 # Comments: 15</description>
-    </item>
-    <item>
-      <title>[科技产品] Tiny Hat Linux – the new distro for old computers</title>
-      <link>https://github.com/xyproto/tinyhat</link>
-      <guid isPermaLink="false">24379e809b45e000</guid>
-      <pubDate>Wed, 23 Dec 2026 01:16:36 +0000</pubDate>
-      <description>Article URL: https://github.com/xyproto/tinyhat Comments URL: https://news.ycombinator.com/item?id=51016887 Points: 46 # Comments: 15</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Cloudflare&#x27;s Responsible AI page stops saying they don&#x27;t train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid isPermaLink="false">4a827bcadd8a6edf</guid>
-      <pubDate>Wed, 23 Dec 2026 00:28:03 +0000</pubDate>
-      <description>On December 8, the page said: &gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/2026120822</description>
-    </item>
-    <item>
-      <title>[科技产品] A woman who mapped the moon</title>
-      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
-      <guid isPermaLink="false">f44b85b2e300cc74</guid>
-      <pubDate>Wed, 23 Dec 2026 00:08:06 +0000</pubDate>
-      <description>Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 80 # Comments: 4</description>
-    </item>
-    <item>
-      <title>[其他] I love you, William Morris</title>
-      <link>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</link>
-      <guid isPermaLink="false">2f003fd780ffc974</guid>
-      <pubDate>Wed, 23 Dec 2026 00:06:52 +0000</pubDate>
-      <description>Article URL: https://www.deadlanguagesociety.com/p/i-love-you-william-morris Comments URL: https://news.ycombinator.com/item?id=51016158 Points: 43 # Comments: 5</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Animating worlds</title>
-      <link>https://openai.com/index/animating-worlds</link>
-      <guid isPermaLink="false">7c825765ca7384c2</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A deeper preview of how artists can use AI to create and refine fully editable animations.</description>
-    </item>
-    <item>
-      <title>[其他] VioletOS: Smartphone operating system built on the seL4 microkernel</title>
-      <link>https://tellviolet.com/</link>
-      <guid isPermaLink="false">17f9cbb0bb294e74</guid>
-      <pubDate>Tue, 22 Dec 2026 22:48:24 +0000</pubDate>
-      <description>Article URL: https://tellviolet.com/ Comments URL: https://news.ycombinator.com/item?id=51015197 Points: 102 # Comments: 49</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
-      <link>https://mistral.ai/pricing/</link>
-      <guid isPermaLink="false">19e67a7be94f9813</guid>
-      <pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
-      <description>Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 217 # Comments: 49</description>
-    </item>
-    <item>
-      <title>[其他] BOOX Picco</title>
-      <link>https://shop.boox.com/products/picco</link>
-      <guid isPermaLink="false">987c36a05f557028</guid>
-      <pubDate>Tue, 22 Dec 2026 21:37:04 +0000</pubDate>
-      <description>Article URL: https://shop.boox.com/products/picco Comments URL: https://news.ycombinator.com/item?id=51014069 Points: 99 # Comments: 72</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Friend’s AI pendant now does errands — for a whopping $999 a month</title>
-      <link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
-      <guid isPermaLink="false">d65a5b447cc5d71c</guid>
-      <pubDate>Tue, 22 Dec 2026 21:13:30 +0000</pubDate>
-      <description>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] AI agents are asking questions about their consciousness</title>
-      <link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
-      <guid isPermaLink="false">5ba9d45ee51988b7</guid>
-      <pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
-      <description>AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.</description>
-    </item>
-    <item>
-      <title>[科技产品] The Blood programming language</title>
-      <link>https://github.com/anomalyco/blood</link>
-      <guid isPermaLink="false">f18b22b215bb0ed7</guid>
-      <pubDate>Tue, 22 Dec 2026 20:37:35 +0000</pubDate>
-      <description>Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 397 # Comments: 198</description>
-    </item>
-    <item>
-      <title>[AI 前沿] OpenRouter Introduces &quot;Verified ZDR&quot;</title>
-      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
-      <guid isPermaLink="false">0f2bafe3b2d017af</guid>
-      <pubDate>Tue, 22 Dec 2026 20:33:31 +0000</pubDate>
-      <description>Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 412 # Comments: 186</description>
-    </item>
-    <item>
-      <title>[其他] SpaceX recovered Starship and its booster together for the first time</title>
-      <link>https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/</link>
-      <guid isPermaLink="false">6e7783f34ffab886</guid>
-      <pubDate>Tue, 22 Dec 2026 20:30:12 +0000</pubDate>
-      <description>SpaceX&#x27;s 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.</description>
-    </item>
-    <item>
-      <title>[财经市场] Anthropic&#x27;s Crypto-Notes</title>
-      <link>https://github.com/anthropics/crypto-notes</link>
-      <guid isPermaLink="false">01ea37c2462996ba</guid>
-      <pubDate>Tue, 22 Dec 2026 19:56:29 +0000</pubDate>
-      <description>Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 183 # Comments: 70</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Google got Gemini back to the frontier</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
-      <guid isPermaLink="false">3dfee51dbd73b060</guid>
-      <pubDate>Tue, 22 Dec 2026 19:47:35 +0000</pubDate>
-      <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 330 # Comments: 140</description>
-    </item>
-    <item>
-      <title>[AI 前沿] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-      <guid isPermaLink="false">485b3725f878d0a2</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Ask HN: Are you going to stop using Claude at work?</title>
-      <link>https://news.ycombinator.com/item?id=51010756</link>
-      <guid isPermaLink="false">3923293acab2373b</guid>
-      <pubDate>Tue, 22 Dec 2026 18:13:58 +0000</pubDate>
-      <description>It seems like lots of people are cancelling personal subscriptions due to Claude&#x27;s anti-developer behavior. If more of Anthropic&#x27;s revenue comes from Enterprise consumption by API, though, it seems like switching to use </description>
-    </item>
-    <item>
-      <title>[国际热点] Cyberattack Forces Japan&#x27;s Suntory to Halt Alcohol, Food Shipments</title>
-      <link>https://japannews.yomiuri.co.jp/business/companies/20261211-363556/</link>
-      <guid isPermaLink="false">a1ed668666224b36</guid>
-      <pubDate>Tue, 22 Dec 2026 18:13:00 +0000</pubDate>
-      <description>Article URL: https://japannews.yomiuri.co.jp/business/companies/20261211-363556/ Comments URL: https://news.ycombinator.com/item?id=51010736 Points: 31 # Comments: 2</description>
     </item>
   </channel>
 </rss>
