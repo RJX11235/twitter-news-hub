@@ -10,9 +10,315 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-24T05:23:25.655884+00:00",
+  "updated_at": "2026-12-24T18:27:40.058291+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "8aa6203422530566",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Jimmc414",
+      "original_title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "original_text": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 37 # Comments: 1",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "published_at": "2026-12-24T17:05:01+00:00",
+      "title_zh": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "summary_zh": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 37 # Comments: 1",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "da9a4b7a530897f2",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Ram Iyer",
+      "original_title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "original_text": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "published_at": "2026-12-24T16:38:02+00:00",
+      "title_zh": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary_zh": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "7d4a715e87ef99d0",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Amanda Silberling",
+      "original_title": "Why tech made us feel insane this year",
+      "original_text": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published_at": "2026-12-24T16:01:28+00:00",
+      "title_zh": "Why tech made us feel insane this year",
+      "summary_zh": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "a38c0f5271e59745",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Bluestein",
+      "original_title": "Tell HN: Merry Christmas",
+      "original_text": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wi",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "published_at": "2026-12-24T15:58:26+00:00",
+      "title_zh": "Tell HN: Merry Christmas",
+      "summary_zh": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w0",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "073f56fa4b20f446",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "trollied",
+      "original_title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "original_text": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 224 # Comments: 98",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "published_at": "2026-12-24T15:42:51+00:00",
+      "title_zh": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "summary_zh": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 224 # Comments: 98",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6e74df99a0d51459",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Aisha Malik",
+      "original_title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "original_text": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "published_at": "2026-12-24T15:40:17+00:00",
+      "title_zh": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "summary_zh": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "ffc4db7543a2a952",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Sarah Perez",
+      "original_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "original_text": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "title_zh": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary_zh": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "47487b63fcb2b75c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "torutofu",
+      "original_title": "Rust 1.101.0",
+      "original_text": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 142 # Comments: 19",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "published_at": "2026-12-24T14:10:34+00:00",
+      "title_zh": "Rust 1.101.0",
+      "summary_zh": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 142 # Comments: 19",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "eee9b0780fa8f195",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Zack Whittaker",
+      "original_title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "original_text": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "published_at": "2026-12-24T13:45:26+00:00",
+      "title_zh": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "summary_zh": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "aba87660740a2885",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "vkaku",
+      "original_title": "Show HN: BUSE – Block Devices in Userspace",
+      "original_text": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 51 # Comments: 24",
+      "url": "https://github.com/guilt/buse",
+      "published_at": "2026-12-24T13:12:45+00:00",
+      "title_zh": "Show HN: BUSE – Block Devices in Userspace",
+      "summary_zh": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 51 # Comments: 24",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fd9eeb21f7a3e12f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "theanonymousone",
+      "original_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "original_text": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 842 # Comments: 497",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "published_at": "2026-12-24T11:33:09+00:00",
+      "title_zh": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary_zh": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 842 # Comments: 497",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "cd3ab7a2324ceb2c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jacquesm",
+      "original_title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "original_text": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 358 # Comments: 843",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "published_at": "2026-12-24T11:23:22+00:00",
+      "title_zh": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "summary_zh": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 358 # Comments: 843",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ed5093f09a0ab083",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mektrik",
+      "original_title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "original_text": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 144 # Comments: 67",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "published_at": "2026-12-24T11:07:04+00:00",
+      "title_zh": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "summary_zh": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 144 # Comments: 67",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a654de4df459ad18",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "giuliomagnifico",
+      "original_title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "original_text": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 160 # Comments: 76",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "published_at": "2026-12-24T10:20:46+00:00",
+      "title_zh": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "summary_zh": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 160 # Comments: 76",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "87bfcd60a0ae4630",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "eric_khun",
+      "original_title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "original_text": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes there's a fun card with a fact you wouldn't expect. Built with MapLibre + Protomaps (thanks brandon!) and using it in many place in the app (including the packet ;) ) . Spent a good amount of time on the onboarding: if you have an iPhone, check out https://wikimile.com/i/eric . It uses an iOS App Clip, so you open your first card before downloading anything ( App Clips are underrated )! Android is an APK for now, Google Play is still reviewing it (I have google play testing if you prefer, just get into the waitlist). Now the fun part I did to get users: The iOS version got released the same week I",
+      "url": "https://wikimile.com/",
+      "published_at": "2026-12-24T07:51:17+00:00",
+      "title_zh": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "summary_zh": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started i",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "31129c471b86af14",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "bluepnume",
+      "original_title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "original_text": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
+      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+      "published_at": "2026-12-24T07:01:01+00:00",
+      "title_zh": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "summary_zh": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6b2164a3bdad2b54",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "thrtythreeforty",
+      "original_title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "original_text": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 635 # Comments: 296",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "published_at": "2026-12-24T06:01:58+00:00",
+      "title_zh": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "summary_zh": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 635 # Comments: 296",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "f3bc297e3678b810",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Jingyuan Cai, Balaji Padmanabhan",
+      "original_title": "(Why) Are AI Models Dishonest?",
+      "original_text": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that ",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "title_zh": "(Why) Are AI Models Dishonest?",
+      "summary_zh": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training tha",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
     {
       "id": "3ff2213f55d0af20",
       "source_name": "Hacker News Frontpage",
@@ -150,6 +456,23 @@
       ]
     },
     {
+      "id": "f10f3d2c5794428d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "booleanbetrayal",
+      "original_title": "He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them",
+      "original_text": "Article URL: https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html Comments URL: https://news.ycombinator.com/item?id=51030004 Points: 7 # Comments: 3",
+      "url": "https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html",
+      "published_at": "2026-12-23T22:34:30+00:00",
+      "title_zh": "He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them",
+      "summary_zh": "Article URL: https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html Comments URL: https://news.ycombinator.com/item?id=51030004 Points: 7 # Comments: 3",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
       "id": "e9de73f7f78de208",
       "source_name": "TechCrunch",
       "source_type": "tech_media",
@@ -218,6 +541,23 @@
       ]
     },
     {
+      "id": "b103c4782dfb7087",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "theoslater",
+      "original_title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "original_text": "Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha testing. It is still very young and bugs will be found, but it has gained 300+ stars on github and has been granted by ChatGPT for OSS. It is powered by ladybird, not chromium, gecko or webkit so it is a genuinely new browser ontop of a new browser engine. Definitely worth checking out! https://github.com/obliqueco/elaris https://x.com/theo_slat/status/2135454237685633524 Comments URL: https://news.ycombinator.com/item?id=51029005 Points: 6 # Comments: 0",
+      "url": "https://www.elarisbrowser.com/",
+      "published_at": "2026-12-23T21:16:35+00:00",
+      "title_zh": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "summary_zh": "Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha testing. It is still very young and bugs",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
       "id": "7a6cbe46c792329a",
       "source_name": "Hacker News Frontpage",
       "source_type": "tech_community",
@@ -246,6 +586,23 @@
       "title_zh": "Paged Out Issue #10 [pdf]",
       "summary_zh": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 179 # Comments: 13",
       "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fc8f89ffe3474714",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "toomuchtodo",
+      "original_title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "original_text": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 11 # Comments: 2",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "published_at": "2026-12-23T20:50:59+00:00",
+      "title_zh": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "summary_zh": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 11 # Comments: 2",
+      "category": "国际热点",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -297,6 +654,23 @@
       "title_zh": "Perplexity for Engineering",
       "summary_zh": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 65 # Comments: 30",
       "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0dd318e1707a535c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "adammiribyan",
+      "original_title": "Show HN: Say Sans – see how English sounds",
+      "original_text": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 11 # Comments: 4",
+      "url": "https://adam.am/saysans/",
+      "published_at": "2026-12-23T20:34:29+00:00",
+      "title_zh": "Show HN: Say Sans – see how English sounds",
+      "summary_zh": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 11 # Comments: 4",
+      "category": "国际热点",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -364,6 +738,40 @@
       "published_at": "2026-12-23T19:21:30+00:00",
       "title_zh": "The Technobenedictine Way",
       "summary_zh": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 91 # Comments: 35",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "12e8114589503195",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jorispeeters",
+      "original_title": "Open-source AI backers are organizing for a Washington fight",
+      "original_text": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 9 # Comments: 0",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "published_at": "2026-12-23T19:17:45+00:00",
+      "title_zh": "Open-source AI backers are organizing for a Washington fight",
+      "summary_zh": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 9 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d9ac42d61b293b9e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "aragonite",
+      "original_title": "Gorilla Arm Syndrome (2022)",
+      "original_text": "Article URL: https://tiller.fyi/gorilla-arms/ Comments URL: https://news.ycombinator.com/item?id=51027263 Points: 33 # Comments: 11",
+      "url": "https://tiller.fyi/gorilla-arms/",
+      "published_at": "2026-12-23T18:55:20+00:00",
+      "title_zh": "Gorilla Arm Syndrome (2022)",
+      "summary_zh": "Article URL: https://tiller.fyi/gorilla-arms/ Comments URL: https://news.ycombinator.com/item?id=51027263 Points: 33 # Comments: 11",
       "category": "其他",
       "importance": 3,
       "tags": [
@@ -1490,6 +1898,23 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "3df0162a4f68cdb9",
+      "source_name": "Google DeepMind Blog",
+      "source_type": "ai_official",
+      "author": "Google DeepMind Blog",
+      "original_title": "Bringing real-time security oversight to AI agents",
+      "original_text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "title_zh": "Bringing real-time security oversight to AI agents",
+      "summary_zh": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "ai_official"
       ]
     },
     {
@@ -4719,431 +5144,6 @@
       "importance": 3,
       "tags": [
         "tech_community"
-      ]
-    },
-    {
-      "id": "81d13c3e834abd65",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "LucidLynx",
-      "original_title": "The irony behind Anna's Archive shutdown",
-      "original_text": "Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 195 # Comments: 50",
-      "url": "https://carette.xyz/posts/money_vs_justice/",
-      "published_at": "2026-12-18T12:27:33+00:00",
-      "title_zh": "The irony behind Anna's Archive shutdown",
-      "summary_zh": "Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 195 # Comments: 50",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "742a545ebc32d344",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "sirobg",
-      "original_title": "Ask HN: Should HN have its own /meet page?",
-      "original_text": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I seriously think the world is missing out just because HN doesn't have /meet. For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105 I'm not aware of every meetup but I'm sure there are plenty more examples. Comments URL: https://news.ycombinator.com/item?id=50950472 Points: 191 # Comments: 94",
-      "url": "https://news.ycombinator.com/item?id=50950472",
-      "published_at": "2026-12-18T12:25:18+00:00",
-      "title_zh": "Ask HN: Should HN have its own /meet page?",
-      "summary_zh": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he w",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "9bb0d12c3ff87195",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "louis_w_gk",
-      "original_title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-      "original_text": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0",
-      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-      "published_at": "2026-12-18T12:01:11+00:00",
-      "title_zh": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-      "summary_zh": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "cdad49cf9370fcc8",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ratio53",
-      "original_title": "IP address retention by ISPs approved in Germany",
-      "original_text": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 375 # Comments: 276",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "published_at": "2026-12-18T11:30:32+00:00",
-      "title_zh": "IP address retention by ISPs approved in Germany",
-      "summary_zh": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 375 # Comments: 276",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "88f5bfc0a828ea1a",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "original_text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published_at": "2026-12-18T11:30:00+00:00",
-      "title_zh": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary_zh": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "a42ddbd5edf496d4",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "matt_d",
-      "original_title": "Lies, Damned Lies, and AI Benchmarks",
-      "original_text": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 333 # Comments: 140",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "published_at": "2026-12-18T08:44:07+00:00",
-      "title_zh": "Lies, Damned Lies, and AI Benchmarks",
-      "summary_zh": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 333 # Comments: 140",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "88243b2551bd3a7b",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "How we built Intelligent UI in ChatGPT",
-      "original_text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "title_zh": "How we built Intelligent UI in ChatGPT",
-      "summary_zh": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "59a3bc9939b05d6b",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "original_text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "title_zh": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary_zh": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "88650670be33e2b4",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "goodburb",
-      "original_title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "original_text": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 514 # Comments: 142",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "published_at": "2026-12-18T05:40:48+00:00",
-      "title_zh": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "summary_zh": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 514 # Comments: 142",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2a26ba02543d4e69",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "bigwhite",
-      "original_title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "original_text": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 221 # Comments: 108",
-      "url": "https://github.com/web-casa/divemakeup",
-      "published_at": "2026-12-18T05:30:04+00:00",
-      "title_zh": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "summary_zh": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 221 # Comments: 108",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "174b9762978ab635",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "so-cal-schemer",
-      "original_title": "The Hacker News community in your city",
-      "original_text": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 691 # Comments: 243",
-      "url": "https://meet.hn",
-      "published_at": "2026-12-18T04:55:30+00:00",
-      "title_zh": "The Hacker News community in your city",
-      "summary_zh": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 69",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "048797806f15a804",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "meixg",
-      "original_title": "My first hardware project in Shenzhen",
-      "original_text": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 228 # Comments: 99",
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "published_at": "2026-12-18T03:26:32+00:00",
-      "title_zh": "My first hardware project in Shenzhen",
-      "summary_zh": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 228 # Comments: 99",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "bc3b7049edb44023",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "matt_d",
-      "original_title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "original_text": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 8 # Comments: 0",
-      "url": "https://arxiv.org/abs/2612.26424",
-      "published_at": "2026-12-18T02:53:49+00:00",
-      "title_zh": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "summary_zh": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 8 # Comments: 0",
-      "category": "学术科研",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7746de6878ba81a6",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Connie Loizos",
-      "original_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "original_text": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "published_at": "2026-12-18T01:32:25+00:00",
-      "title_zh": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary_zh": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "19a6b5fb8cba925f",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Jagmeet Singh",
-      "original_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "original_text": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "published_at": "2026-12-18T01:02:00+00:00",
-      "title_zh": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "summary_zh": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "0e7dd37f918d17f5",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "frozenseven",
-      "original_title": "Mathocalypse Tracker",
-      "original_text": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 90 # Comments: 70",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "published_at": "2026-12-18T00:33:39+00:00",
-      "title_zh": "Mathocalypse Tracker",
-      "summary_zh": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 90 # Comments: 70",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a022d5edfb27bdc8",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "juxtaposicion",
-      "original_title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "original_text": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 66 # Comments: 14",
-      "url": "https://www.pi.website/blog/pi1",
-      "published_at": "2026-12-18T00:32:18+00:00",
-      "title_zh": "Π1: Expanding the Horizon of Physical Autonomy",
-      "summary_zh": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 66 # Comments: 14",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5bd559d3620895a8",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "original_text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "title_zh": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary_zh": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "cafa28babd98a68f",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "original_text": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "title_zh": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary_zh": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "d83a856607b58afd",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "Market beyond your means",
-      "original_text": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "title_zh": "Market beyond your means",
-      "summary_zh": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "30bc467cf00aa228",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "From better models to faster inference with Etched",
-      "original_text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "title_zh": "From better models to faster inference with Etched",
-      "summary_zh": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "92a3a67a6a2dcc05",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Kirsten Korosec",
-      "original_title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "original_text": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "published_at": "2026-12-17T22:55:45+00:00",
-      "title_zh": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "summary_zh": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "47f45443e0e4dd4c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "FedNazar",
-      "original_title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "original_text": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 59 # Comments: 16",
-      "url": "https://github.com/FedNazar/KittenRed",
-      "published_at": "2026-12-17T22:46:15+00:00",
-      "title_zh": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "summary_zh": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 59 # Comments: 16",
-      "category": "财经市场",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5c32c56e01d655ce",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "weidlingc",
-      "original_title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "original_text": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 54 # Comments: 7",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "published_at": "2026-12-17T22:30:17+00:00",
-      "title_zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "summary_zh": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 54 # Comments: 7",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "35b54e5f8243a43e",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Amanda Silberling",
-      "original_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "original_text": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "published_at": "2026-12-17T22:16:36+00:00",
-      "title_zh": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary_zh": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
       ]
     }
   ]
