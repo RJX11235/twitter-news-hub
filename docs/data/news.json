@@ -10,9 +10,247 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-24T18:27:40.058291+00:00",
+  "updated_at": "2026-12-25T05:05:56.606459+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "c3c57ae4630cfffc",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "Google Antigravity Gemini quota reset: weekly timing - NeoTeo",
+      "original_text": "Google Antigravity Gemini quota reset: weekly timing NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmg0WlplSEZfd3ZaUmo3SXdOdnN2VmVWU2NiaXpVWkRwQWY4bG9SRHFFSDdWTkJkUG51cEtEMnhfSkE0UkQzR1R4SmpuWGZvT2JTamk0aGtRMm5ta0NkeG0xa1lJakxyQ3N0UG5GLXZ5OVZGYUR2RWlvUXUzbnVYNk9uNVhqaU1uQUQ5Z3ZWOV94dEdFcFhyVzl6ajZnS2Frc3l3SlI4emg?oc=5",
+      "published_at": "2026-12-25T04:21:35+00:00",
+      "title_zh": "Google Antigravity Gemini quota reset: weekly timing - NeoTeo",
+      "summary_zh": "Google Antigravity Gemini quota reset: weekly timing NeoTeo",
+      "category": "福利优惠",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
+      ]
+    },
+    {
+      "id": "62a9cedd73518628",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "Google Antigravity resets Gemini quotas for Christmas while keeping the regular weekly refresh schedule unchanged - KarloBag.eu",
+      "original_text": "Google Antigravity resets Gemini quotas for Christmas while keeping the regular weekly refresh schedule unchanged KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmNGUnNLUG5pQ0N5NDlOSzZnT0sxbkNhblhuTUlHQUh5UVRJc3ozbW40N0hJMG8zbTZqbUhSR0EyQW5QZlBEbThEOHRVaWtvVDRUQmh1ZURMNVY2NFNLRjFqTWRJV21jRzJCM2pnSmd4LWhyY0YtblpFNjBYc3loZXZBT3BJS1BBbWd0Ym1MN3h0LVdnR2Z2endQYXY1Y3Z1TF9vaWVxX2FNT1ZDR0ZjVkJodFU4aXZ6WExaSg?oc=5",
+      "published_at": "2026-12-25T03:23:15+00:00",
+      "title_zh": "Google Antigravity resets Gemini quotas for Christmas while keeping the regular weekly refresh schedule unchanged - KarloBag.eu",
+      "summary_zh": "Google Antigravity resets Gemini quotas for Christmas while keeping the regular weekly refresh schedule unchanged KarloBag.eu",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
+      ]
+    },
+    {
+      "id": "c6ce3d5b87104ca1",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "nithinbekal",
+      "original_title": "What's New in Ruby 4.1",
+      "original_text": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 57 # Comments: 7",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "published_at": "2026-12-25T02:58:54+00:00",
+      "title_zh": "What's New in Ruby 4.1",
+      "summary_zh": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 57 # Comments: 7",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e584ad2ee7ce3e8b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "deepspace",
+      "original_title": "Zerotier Data Security Incident",
+      "original_text": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 40 # Comments: 25",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "published_at": "2026-12-25T02:49:27+00:00",
+      "title_zh": "Zerotier Data Security Incident",
+      "summary_zh": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 40 # Comments: 25",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "93c3140a5116ef4f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hn_acker",
+      "original_title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "original_text": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 34 # Comments: 4",
+      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "published_at": "2026-12-25T01:04:56+00:00",
+      "title_zh": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "summary_zh": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 34 # Comments: 4",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7e12c791861cb19e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Amanda Silberling",
+      "original_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "original_text": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "title_zh": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary_zh": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "e77571a7e610f099",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "DeepLogin",
+      "original_title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "original_text": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 226 # Comments: 68",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "published_at": "2026-12-24T21:58:46+00:00",
+      "title_zh": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "summary_zh": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 226 # Comments: 68",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "525c6cccb8035dcb",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "tech234a",
+      "original_title": "A full 0-click AirDrop chain from a TLS bug",
+      "original_text": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 208 # Comments: 67",
+      "url": "https://calif.io/research/airdrop",
+      "published_at": "2026-12-24T21:42:31+00:00",
+      "title_zh": "A full 0-click AirDrop chain from a TLS bug",
+      "summary_zh": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 208 # Comments: 67",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "bf43f2664d53af20",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "arjunbajaj",
+      "original_title": "Roc is sans-io",
+      "original_text": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 113 # Comments: 15",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "published_at": "2026-12-24T20:40:16+00:00",
+      "title_zh": "Roc is sans-io",
+      "summary_zh": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 113 # Comments: 15",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "468c19da3bdd36ae",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them - Fello AI",
+      "original_text": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
+      "published_at": "2026-12-24T20:15:56+00:00",
+      "title_zh": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them - Fello AI",
+      "summary_zh": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them Fello AI",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
+      ]
+    },
+    {
+      "id": "ba7dd503c22ae71f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "amlweems",
+      "original_title": "Backdoor in upstream anacron since Dec 2025",
+      "original_text": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 415 # Comments: 112",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "published_at": "2026-12-24T19:48:05+00:00",
+      "title_zh": "Backdoor in upstream anacron since Dec 2025",
+      "summary_zh": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 415 # Comments: 112",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "dc51b86607f6389c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "faresahmed",
+      "original_title": "An Ode to Header Files (2025)",
+      "original_text": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 116 # Comments: 89",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "published_at": "2026-12-24T18:33:57+00:00",
+      "title_zh": "An Ode to Header Files (2025)",
+      "summary_zh": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 116 # Comments: 89",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a8c731c29d5e9e83",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ingve",
+      "original_title": "The App Store and the end of software scarcity",
+      "original_text": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 100 # Comments: 94",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "published_at": "2026-12-24T17:56:56+00:00",
+      "title_zh": "The App Store and the end of software scarcity",
+      "summary_zh": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 100 # Comments: 94",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0f97c82eb28f1a51",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free - Fello AI",
+      "original_text": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc1VVdDdvczk1c3FiYllxSzlzbzgtOUU2RmVjNWZJczRuSU9mbEt1TlY3bnZERF9PTHBoaWpwNDZyeUdKVmtpbnYwcFNBZw?oc=5",
+      "published_at": "2026-12-24T17:48:11+00:00",
+      "title_zh": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free - Fello AI",
+      "summary_zh": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free Fello AI",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
+      ]
+    },
     {
       "id": "8aa6203422530566",
       "source_name": "Hacker News Frontpage",
@@ -167,6 +405,23 @@
       ]
     },
     {
+      "id": "604cd2595b44b2ec",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "How Can Kenyan SME Owners Use a Claude AI Video Generator to Make Promo Videos? - Bizna Kenya",
+      "original_text": "How Can Kenyan SME Owners Use a Claude AI Video Generator to Make Promo Videos? Bizna Kenya",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YcDZrNzdkTGwxdGxlSkd1cEhabWdENnJkVldfMjNBZExlOW44YjhiZ2JodVFpeVZYZHZ4LUVyNlBOSU4tTE5HQzJuZ2h6d1VJVVZUeEtSVG91WUFxRHoyTXBYSFRPWnBlcnVN?oc=5",
+      "published_at": "2026-12-24T13:24:57+00:00",
+      "title_zh": "How Can Kenyan SME Owners Use a Claude AI Video Generator to Make Promo Videos? - Bizna Kenya",
+      "summary_zh": "How Can Kenyan SME Owners Use a Claude AI Video Generator to Make Promo Videos? Bizna Kenya",
+      "category": "福利优惠",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
+      ]
+    },
+    {
       "id": "aba87660740a2885",
       "source_name": "Hacker News Frontpage",
       "source_type": "tech_community",
@@ -228,6 +483,23 @@
       "published_at": "2026-12-24T11:07:04+00:00",
       "title_zh": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
       "summary_zh": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 144 # Comments: 67",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "27091eefde465477",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Brajeshwar",
+      "original_title": "I built a live commentator for my kids' table hockey game",
+      "original_text": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 125 # Comments: 19",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "published_at": "2026-12-24T10:33:33+00:00",
+      "title_zh": "I built a live commentator for my kids' table hockey game",
+      "summary_zh": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 125 # Comments: 19",
       "category": "其他",
       "importance": 3,
       "tags": [
@@ -320,6 +592,23 @@
       ]
     },
     {
+      "id": "aed1dcb8715fa9f1",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "abixb",
+      "original_title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "original_text": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 141 # Comments: 63",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "published_at": "2026-12-24T03:58:11+00:00",
+      "title_zh": "The IBM mainframe: How it runs and why it survives (2023)",
+      "summary_zh": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 141 # Comments: 63",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
       "id": "3ff2213f55d0af20",
       "source_name": "Hacker News Frontpage",
       "source_type": "tech_community",
@@ -399,6 +688,23 @@
       "title_zh": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "summary_zh": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 195 # Comments: 60",
       "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "536a87cb69b468cf",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "paulpauper",
+      "original_title": "The hard problem of consciousness doesn't correlate with anything",
+      "original_text": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 216 # Comments: 388",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "published_at": "2026-12-23T23:50:16+00:00",
+      "title_zh": "The hard problem of consciousness doesn't correlate with anything",
+      "summary_zh": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 216 # Comments: 388",
+      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -2051,6 +2357,23 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "be9b256ef8f37aeb",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits - Fello AI",
+      "original_text": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tWko5QzJxdV94d1BiUG9hdzcxOFZHelEwTEZkdlJCbXl2V1FCQ3Z5Q2JrWXZDZVpQUThxWDZsNGpRbDNPZGRIRVFZbw?oc=5",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "title_zh": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits - Fello AI",
+      "summary_zh": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits Fello AI",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
       ]
     },
     {
@@ -4818,329 +5141,6 @@
       "title_zh": "Bongo Cat",
       "summary_zh": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 195 # Comments: 28",
       "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d9f47b82fc2ebfc7",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "V3sr",
-      "original_title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "original_text": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 242 # Comments: 80",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "published_at": "2026-12-18T19:57:18+00:00",
-      "title_zh": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "summary_zh": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 242 # Comments: 80",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "badbccc828437647",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "TechCrunch Events",
-      "original_title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "original_text": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "published_at": "2026-12-18T19:29:10+00:00",
-      "title_zh": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "summary_zh": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "dac1308081e24a48",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "dp-hackernews",
-      "original_title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "original_text": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 400 # Comments: 76",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "published_at": "2026-12-18T18:20:59+00:00",
-      "title_zh": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "summary_zh": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 400 # Comments: 76",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5cd337340b5a0223",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "rendx",
-      "original_title": "Anna's Archive Torrent Swarm Triage",
-      "original_text": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 961 # Comments: 288",
-      "url": "https://project-elyx.github.io/ATor/",
-      "published_at": "2026-12-18T18:06:01+00:00",
-      "title_zh": "Anna's Archive Torrent Swarm Triage",
-      "summary_zh": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 961 # Comments: 288",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "bcd83a8c656f002a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "rendx",
-      "original_title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "original_text": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 246 # Comments: 18",
-      "url": "https://github.com/emberian/swarmholler",
-      "published_at": "2026-12-18T18:04:36+00:00",
-      "title_zh": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "summary_zh": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Sw",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "12f0df82160800b3",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Sarah Perez",
-      "original_title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "original_text": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "published_at": "2026-12-18T17:04:15+00:00",
-      "title_zh": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "summary_zh": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "ac559db927eedc16",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "p-o",
-      "original_title": "Ask HN: What is the point of LICENCE in AI age?",
-      "original_text": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 6 # Comments: 1",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "published_at": "2026-12-18T16:59:32+00:00",
-      "title_zh": "Ask HN: What is the point of LICENCE in AI age?",
-      "summary_zh": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b36de114d6e3bd8d",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "jruohonen",
-      "original_title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-      "original_text": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 118 # Comments: 85",
-      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-      "published_at": "2026-12-18T16:48:29+00:00",
-      "title_zh": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-      "summary_zh": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 118 # Comments: 85",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d5f66f509930544b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "_hmj",
-      "original_title": "Gemini Helium",
-      "original_text": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 169 # Comments: 128",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "published_at": "2026-12-18T16:33:12+00:00",
-      "title_zh": "Gemini Helium",
-      "summary_zh": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 169 # Comments: 128",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "8d09cdaec4275607",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "elsewhen",
-      "original_title": "Gemini Helium",
-      "original_text": "Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium Comments URL: https://news.ycombinator.com/item?id=50953462 Points: 24 # Comments: 6",
-      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-      "published_at": "2026-12-18T16:24:46+00:00",
-      "title_zh": "Gemini Helium",
-      "summary_zh": "Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium Comments URL: https://news.ycombinator.com/item?id=50953462 Points: 24 # Comments: 6",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "496e24f305498e1d",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "guybedo",
-      "original_title": "Anthropic's Rattle Language",
-      "original_text": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 161 # Comments: 99",
-      "url": "https://github.com/anthropics/rattle",
-      "published_at": "2026-12-18T16:15:01+00:00",
-      "title_zh": "Anthropic's Rattle Language",
-      "summary_zh": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 161 # Comments: 99",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "54074e258ff9ea75",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ilkkao",
-      "original_title": "GPT‑Live‑1.2 with full-duplex video",
-      "original_text": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 154 # Comments: 45",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "published_at": "2026-12-18T16:04:39+00:00",
-      "title_zh": "GPT‑Live‑1.2 with full-duplex video",
-      "summary_zh": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 154 # Comments: 45",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "89e5ed66400dbe23",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Ivan Mehta",
-      "original_title": "OpenAI adds live video chat to ChatGPT",
-      "original_text": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "title_zh": "OpenAI adds live video chat to ChatGPT",
-      "summary_zh": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "d700019a91a5c808",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "JumpCrisscross",
-      "original_title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
-      "original_text": "Article URL: https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138 Comments URL: https://news.ycombinator.com/item?id=50952722 Points: 37 # Comments: 27",
-      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "published_at": "2026-12-18T15:26:17+00:00",
-      "title_zh": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
-      "summary_zh": "Article URL: https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138 Comments URL: https://news.ycombinator.com/item?id=50952722 Points: 37 # Comments: 27",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3a13c726594b47ff",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "xnx",
-      "original_title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "original_text": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 16 # Comments: 4",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "published_at": "2026-12-18T14:57:47+00:00",
-      "title_zh": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "summary_zh": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 16 # Comments: 4",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7b7d152b61d75f88",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Y-bar",
-      "original_title": "The Future of Libjpeg-Turbo",
-      "original_text": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 77 # Comments: 38",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "published_at": "2026-12-18T14:18:32+00:00",
-      "title_zh": "The Future of Libjpeg-Turbo",
-      "summary_zh": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 77 # Comments: 38",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ace30183eba7961e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "chalmovsky",
-      "original_title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "original_text": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 193 # Comments: 43",
-      "url": "https://chalmovsky.com/posts/contabo",
-      "published_at": "2026-12-18T14:10:45+00:00",
-      "title_zh": "Contabo got pwned. How bad is it? They'd like to know too",
-      "summary_zh": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 193 # Comments: 43",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d705ad8e56397d04",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "antononcube",
-      "original_title": "Using Apple's foundation models in Wolfram Language sessions",
-      "original_text": "Article URL: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659 Comments URL: https://news.ycombinator.com/item?id=50951473 Points: 53 # Comments: 15",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "published_at": "2026-12-18T13:52:56+00:00",
-      "title_zh": "Using Apple's foundation models in Wolfram Language sessions",
-      "summary_zh": "Article URL: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659 Comments URL: https://news.ycombinator.com/item?id=50951473 Points: 53 # Comments: 15",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5bb17b8428f3161a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "illo",
-      "original_title": "Long Live Anna's Archive",
-      "original_text": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 659 # Comments: 189",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "published_at": "2026-12-18T13:33:32+00:00",
-      "title_zh": "Long Live Anna's Archive",
-      "summary_zh": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 659 # Comments: 189",
-      "category": "科技产品",
       "importance": 3,
       "tags": [
         "tech_community"
