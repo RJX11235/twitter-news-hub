@@ -10,9 +10,383 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-26T05:03:36.784506+00:00",
+  "updated_at": "2026-12-26T17:29:01.363110+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "004ddbda82224e93",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "pacarvalho",
+      "original_title": "Ask HN: What is with the whole stop reading code posts?",
+      "original_text": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me? 2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built by understanding the nuances and details of the decisions that culminate into the system. Said nuances, are thoroughly expressed in the code and often skimmed over in documentation. 3 - I enjoy the wo",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "published_at": "2026-12-26T16:42:17+00:00",
+      "title_zh": "Ask HN: What is with the whole stop reading code posts?",
+      "summary_zh": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "45cdc552181d9f31",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ksec",
+      "original_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "original_text": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 133 # Comments: 52",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "published_at": "2026-12-26T16:19:19+00:00",
+      "title_zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary_zh": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 133 # Comments: 52",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d2bb3670ed936016",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "dwm",
+      "original_title": "Global Blackboard service outage due to security incident",
+      "original_text": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 31 # Comments: 6",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "published_at": "2026-12-26T16:09:16+00:00",
+      "title_zh": "Global Blackboard service outage due to security incident",
+      "summary_zh": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 31 # Comments: 6",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5ba86e302597d28f",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-26T16:00:00+00:00",
+      "title_zh": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "2ef44a5f5e859345",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Betelbuddy",
+      "original_title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "original_text": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 186 # Comments: 55",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "published_at": "2026-12-26T15:33:02+00:00",
+      "title_zh": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "summary_zh": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 186 # Comments: 55",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "40037b89e1eddda8",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Bluestein",
+      "original_title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "original_text": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 120 # Comments: 83",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "published_at": "2026-12-26T15:29:30+00:00",
+      "title_zh": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "summary_zh": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 120 # Comments: 83",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "665b56285c189c49",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "_tk_",
+      "original_title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "original_text": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 173 # Comments: 78",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "published_at": "2026-12-26T15:20:23+00:00",
+      "title_zh": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "summary_zh": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 173 # Comments: 78",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e81b43a442df600c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "thelamer",
+      "original_title": "Everyone is building something and no one is using anything",
+      "original_text": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side. Comments URL: https://news.ycombinator.com/item?id=51061881 Points: 330 # Comments: 249",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "published_at": "2026-12-26T15:10:46+00:00",
+      "title_zh": "Everyone is building something and no one is using anything",
+      "summary_zh": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "c03fc58929f7997f",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "title_zh": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "b0f0e181bb7a71e8",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jequals5",
+      "original_title": "We are investigating a security incident affecting the Gem platform",
+      "original_text": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 59 # Comments: 39",
+      "url": "https://status.gem.com",
+      "published_at": "2026-12-26T14:28:07+00:00",
+      "title_zh": "We are investigating a security incident affecting the Gem platform",
+      "summary_zh": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 59 # Comments: 39",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "c1a1f3c3ce79d2ff",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Brajeshwar",
+      "original_title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "original_text": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives Comments URL: https://news.ycombinator.com/item?id=51061295 Points: 90 # Comments: 38",
+      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "published_at": "2026-12-26T14:19:02+00:00",
+      "title_zh": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "summary_zh": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-fla",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a384addd3a4b8be5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Obi-",
+      "original_title": "Show HN: Last Page",
+      "original_text": "a stickman game set inside a school notebook Comments URL: https://news.ycombinator.com/item?id=51061284 Points: 11 # Comments: 5",
+      "url": "https://last-page-game.vercel.app",
+      "published_at": "2026-12-26T14:18:15+00:00",
+      "title_zh": "Show HN: Last Page",
+      "summary_zh": "a stickman game set inside a school notebook Comments URL: https://news.ycombinator.com/item?id=51061284 Points: 11 # Comments: 5",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "c3f8e54ccf8db4f4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ilumanty",
+      "original_title": "Ask HN: Why are phone networks not compromised yet?",
+      "original_text": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 83 # Comments: 84",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "published_at": "2026-12-26T14:04:54+00:00",
+      "title_zh": "Ask HN: Why are phone networks not compromised yet?",
+      "summary_zh": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https:/",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5cbbb58745fb0d6a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hdjY28",
+      "original_title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "original_text": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 72 # Comments: 47",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "published_at": "2026-12-26T13:43:39+00:00",
+      "title_zh": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "summary_zh": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 72 # Comments: 47",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "699c3c38bef265ad",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "kunnbb",
+      "original_title": "Simpler, Faster, Alternative to Nix",
+      "original_text": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 197 # Comments: 102",
+      "url": "https://namios.dev/#",
+      "published_at": "2026-12-26T13:08:10+00:00",
+      "title_zh": "Simpler, Faster, Alternative to Nix",
+      "summary_zh": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 197 # Comments: 102",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "eb85694106df4873",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "paulnpace",
+      "original_title": "Lost our home in Georgia to eminent domain for a data center",
+      "original_text": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 256 # Comments: 248",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "published_at": "2026-12-26T13:05:59+00:00",
+      "title_zh": "Lost our home in Georgia to eminent domain for a data center",
+      "summary_zh": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 256 # Comments: 248",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "da7d7f7bd0645ea9",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "classified",
+      "original_title": "A Year of GrapheneOS",
+      "original_text": "Article URL: https://mossward.li/articles/a-year-of-grapheneos/ Comments URL: https://news.ycombinator.com/item?id=51060211 Points: 70 # Comments: 35",
+      "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+      "published_at": "2026-12-26T12:09:13+00:00",
+      "title_zh": "A Year of GrapheneOS",
+      "summary_zh": "Article URL: https://mossward.li/articles/a-year-of-grapheneos/ Comments URL: https://news.ycombinator.com/item?id=51060211 Points: 70 # Comments: 35",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fc364985d621feec",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ukd1",
+      "original_title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "original_text": "Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0",
+      "url": "https://9mothers.com/careers",
+      "published_at": "2026-12-26T12:00:09+00:00",
+      "title_zh": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "summary_zh": "Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "16cbdda7290f4f22",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "tuct",
+      "original_title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "original_text": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 177 # Comments: 50",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "published_at": "2026-12-26T10:26:18+00:00",
+      "title_zh": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "summary_zh": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 177 # Comments: 50",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ae3def9b42823b8e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "dankamongmen",
+      "original_title": "Glibc cbrt is not monotonic",
+      "original_text": "Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 62 # Comments: 18",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "published_at": "2026-12-26T08:55:13+00:00",
+      "title_zh": "Glibc cbrt is not monotonic",
+      "summary_zh": "Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 62 # Comments: 18",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "66eb8a957501e37f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "doodlesdev",
+      "original_title": "Happy Eyeballs v3 in Firefox",
+      "original_text": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 144 # Comments: 85",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "published_at": "2026-12-26T06:49:32+00:00",
+      "title_zh": "Happy Eyeballs v3 in Firefox",
+      "summary_zh": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 144 # Comments: 85",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "794f4ee0a2f5a8f2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "resarytrew",
+      "original_title": "Bookworm is a 3D PDF reader",
+      "original_text": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 76 # Comments: 24",
+      "url": "https://github.com/resarytrew/bookworm",
+      "published_at": "2026-12-26T06:32:15+00:00",
+      "title_zh": "Bookworm is a 3D PDF reader",
+      "summary_zh": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 76 # Comments: 24",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "4154073004058e1c",
       "source_name": "Hacker News Frontpage",
@@ -1388,6 +1762,23 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "2589c4de65a9c339",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested - Fello AI",
+      "original_text": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OQ0wxTkJuMzZjN2toSklxNXFNVmJGVjZWUGxRc2NpWUU5U3FTaUhpNmhhT0o0Ujk3WEVxdGRnWDJ5QVNjaGRIVlM0OHNPbWlJOUJ5MW02dw?oc=5",
+      "published_at": "2026-12-24T06:05:39+00:00",
+      "title_zh": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested - Fello AI",
+      "summary_zh": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested Fello AI",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
       ]
     },
     {
@@ -4750,397 +5141,6 @@
       "title_zh": "3FS: High Performance Distributed Filesystem",
       "summary_zh": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 274 # Comments: 58",
       "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "99b4fe875c25f203",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "todsacerdoti",
-      "original_title": "A 17 year old macOS bug",
-      "original_text": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 178 # Comments: 20",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "published_at": "2026-12-20T18:11:16+00:00",
-      "title_zh": "A 17 year old macOS bug",
-      "summary_zh": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 178 # Comments: 20",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "108560924c6740e7",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "kordlessagain",
-      "original_title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "original_text": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 127 # Comments: 20",
-      "url": "https://luxir.org/",
-      "published_at": "2026-12-20T17:54:24+00:00",
-      "title_zh": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "summary_zh": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 127 # Comments: 20",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0871548cf1baf7b9",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "indigodaddy",
-      "original_title": "Lode Runner 2099 (now with online vs/coop play)",
-      "original_text": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 84 # Comments: 31",
-      "url": "https://loderunner2099.techpique.com",
-      "published_at": "2026-12-20T17:41:43+00:00",
-      "title_zh": "Lode Runner 2099 (now with online vs/coop play)",
-      "summary_zh": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 84 # Comments: 31",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3856b089fcb2acaa",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Anthony Ha",
-      "original_title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "original_text": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "published_at": "2026-12-20T17:26:34+00:00",
-      "title_zh": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary_zh": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "e8ac5fbf5a7feea2",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Kirsten Korosec",
-      "original_title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "original_text": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "published_at": "2026-12-20T17:05:00+00:00",
-      "title_zh": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "summary_zh": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "c98798dac129daff",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "aghuang",
-      "original_title": "It's (Already) Too Late",
-      "original_text": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 15 # Comments: 3",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "published_at": "2026-12-20T16:41:00+00:00",
-      "title_zh": "It's (Already) Too Late",
-      "summary_zh": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 15 # Comments: 3",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e31198c1f048eeac",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Julie Bort",
-      "original_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "original_text": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "published_at": "2026-12-20T16:10:00+00:00",
-      "title_zh": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "summary_zh": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "c3f6e73c2e703bd5",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "wallflower",
-      "original_title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "original_text": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 14 # Comments: 1",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "published_at": "2026-12-20T15:23:44+00:00",
-      "title_zh": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "summary_zh": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 14 # Comments: 1",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "fdee3fd67833330c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "csomar",
-      "original_title": "Ask HN: What are your predictions for 2027?",
-      "original_text": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none? 2016: https://news.ycombinator.com/item?id=10809767 2015: https://news.ycombinator.com/item?id=8822723 2014: https://news.ycombinator.com/item?id=6994370 2013: none? 2012: https://news.ycombinator.com/item?id=3395201 2011: https://news.ycombinator.com/item?id=1970023 2010: https://news.ycombinator.com/item?id=1025681 Comments URL: https://news.ycombinator.com/item?id=50977627 Points: 17 # Comments: 31",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "published_at": "2026-12-20T15:06:01+00:00",
-      "title_zh": "Ask HN: What are your predictions for 2027?",
-      "summary_zh": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.c",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5665cf93ed4088da",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "JiachengMiao25",
-      "original_title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "original_text": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 51 # Comments: 3",
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "published_at": "2026-12-20T14:40:15+00:00",
-      "title_zh": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "summary_zh": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 51 # Comments: 3",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "68a710b81f24a719",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "unknownboard",
-      "original_title": "What RLHF and human in the loop mean",
-      "original_text": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 27 # Comments: 4",
-      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
-      "published_at": "2026-12-20T13:27:42+00:00",
-      "title_zh": "What RLHF and human in the loop mean",
-      "summary_zh": "Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean Comments URL: https://news.ycombinator.com/item?id=50976694 Points: 27 # Comments: 4",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5653c4ccae800c90",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ashbreaker",
-      "original_title": "Block Anthropic traffic from your websites",
-      "original_text": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 918 # Comments: 393",
-      "url": "https://github.com/LEXUGE/robotic",
-      "published_at": "2026-12-20T12:37:23+00:00",
-      "title_zh": "Block Anthropic traffic from your websites",
-      "summary_zh": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 918 # Comments: 393",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "881f2e4eec902c03",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ferfumarma",
-      "original_title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "original_text": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 388 # Comments: 217",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "published_at": "2026-12-20T11:13:15+00:00",
-      "title_zh": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "summary_zh": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 388 # Comments: 217",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "45c01e825064ed1a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "vrganj",
-      "original_title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "original_text": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 243 # Comments: 140",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "published_at": "2026-12-20T10:44:11+00:00",
-      "title_zh": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "summary_zh": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 243 # Comments: 140",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "08fc1cae59bb88a5",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "qwertox",
-      "original_title": "40C3 – Schedule Calendar",
-      "original_text": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 127 # Comments: 11",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "published_at": "2026-12-20T10:20:00+00:00",
-      "title_zh": "40C3 – Schedule Calendar",
-      "summary_zh": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 127 # Comments: 11",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e0ff94536337fb41",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "johndamaia",
-      "original_title": "Show HN: A web browser for going down rabbit holes",
-      "original_text": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally. It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority. The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!) I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place. I'd love to hear what you think, good or bad! Comments URL: https://news.ycombinator.com/item?id=50975131 Points:",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "published_at": "2026-12-20T09:50:06+00:00",
-      "title_zh": "Show HN: A web browser for going down rabbit holes",
-      "summary_zh": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a4348eae4e6a124f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "iamank",
-      "original_title": "Can Archives Remain Open in the Age of AI?",
-      "original_text": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 47 # Comments: 15",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "published_at": "2026-12-20T07:51:46+00:00",
-      "title_zh": "Can Archives Remain Open in the Age of AI?",
-      "summary_zh": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 47 # Comments: 15",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "49611ffbc6911667",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "colinmcd",
-      "original_title": "TypeScript's new Content Mapper API is a big deal",
-      "original_text": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 392 # Comments: 101",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "published_at": "2026-12-20T07:48:49+00:00",
-      "title_zh": "TypeScript's new Content Mapper API is a big deal",
-      "summary_zh": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 392 # Comments: 101",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "645af50809bccd5c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ethicsNotFound",
-      "original_title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "original_text": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 34 # Comments: 13",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "published_at": "2026-12-20T02:44:21+00:00",
-      "title_zh": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary_zh": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 34 # Comments: 13",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0c866cbd2d1d9d5a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "coderion",
-      "original_title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "original_text": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 8 # Comments: 0",
-      "url": "https://github.com/gianklug/esp-dect",
-      "published_at": "2026-12-20T02:43:03+00:00",
-      "title_zh": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "summary_zh": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 8 # Comments: 0",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a41e053d6ca03161",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "brian-bfz",
-      "original_title": "Claudnt: A chatbot that refuses every request",
-      "original_text": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 143 # Comments: 24",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "published_at": "2026-12-20T02:16:33+00:00",
-      "title_zh": "Claudnt: A chatbot that refuses every request",
-      "summary_zh": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 143 # Comments: 24",
-      "category": "学术科研",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e02888c435286b8e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "aghuang",
-      "original_title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "original_text": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 103 # Comments: 87",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "published_at": "2026-12-20T00:59:15+00:00",
-      "title_zh": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "summary_zh": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 103 # Comments: 87",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "06893d72604e8ed1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Bluestein",
-      "original_title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "original_text": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 24 # Comments: 2",
-      "url": "https://mrbruh.com/zoom/#exploitation",
-      "published_at": "2026-12-19T23:40:53+00:00",
-      "title_zh": "Finding a zero-day RCE in Zoom's custom video codec",
-      "summary_zh": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 24 # Comments: 2",
-      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
