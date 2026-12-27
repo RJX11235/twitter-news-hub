@@ -10,9 +10,349 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-27T04:52:14.211919+00:00",
+  "updated_at": "2026-12-27T17:52:46.233332+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "453f653d636630a7",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Anthony Ha",
+      "original_title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "original_text": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "published_at": "2026-12-27T17:18:49+00:00",
+      "title_zh": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "summary_zh": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "feac6f0f4d6c1a52",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Kate Park",
+      "original_title": "Asia-Pacific ends 2026 on high cyber alert",
+      "original_text": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "title_zh": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary_zh": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "33dd5ce3a70dd88f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "matthewmatthew",
+      "original_title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "original_text": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 17 # Comments: 4",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "published_at": "2026-12-27T16:51:00+00:00",
+      "title_zh": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary_zh": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 17 # Comments: 4",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "09821482d1c7be4d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "freelaptops",
+      "original_title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "original_text": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 4 # Comments: 1",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "published_at": "2026-12-27T16:16:26+00:00",
+      "title_zh": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "summary_zh": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 4 # Comments: 1",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b6ab64d56fba4e55",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-27T16:00:00+00:00",
+      "title_zh": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what make",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "00cb2bc15e54cf86",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "sebastian_z",
+      "original_title": "Model_Citizens: 40th Chaos Communication Congress",
+      "original_text": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 71 # Comments: 17",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "published_at": "2026-12-27T15:05:27+00:00",
+      "title_zh": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary_zh": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 71 # Comments: 17",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "eee27f571bfeb08a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "joshstrange",
+      "original_title": "Pulling Up the Ladder, Locking Down the Future",
+      "original_text": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 63 # Comments: 28",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "published_at": "2026-12-27T15:02:38+00:00",
+      "title_zh": "Pulling Up the Ladder, Locking Down the Future",
+      "summary_zh": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 63 # Comments: 28",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a696edd28276d6cb",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "rbinv",
+      "original_title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "original_text": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 107 # Comments: 124",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_at": "2026-12-27T15:01:07+00:00",
+      "title_zh": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "summary_zh": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 107 # Comments: 124",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5a351ea61ba7b8cd",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "title_zh": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "4802b0d1fa08ce70",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "_mpn_",
+      "original_title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "original_text": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 149 # Comments: 20",
+      "url": "https://tinyapps.org/",
+      "published_at": "2026-12-27T13:45:12+00:00",
+      "title_zh": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "summary_zh": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 149 # Comments: 20",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "460595537776b91b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "acossta",
+      "original_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "original_text": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 166 # Comments: 93",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "published_at": "2026-12-27T13:29:24+00:00",
+      "title_zh": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary_zh": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 166 # Comments: 93",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "dbca27bd2e6470b2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "joddystreet",
+      "original_title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "original_text": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an explanation from mathematics, physics, biology, computer science, economics, human behaviour or any other discipline. What's your favourite explanation of this kind? What makes it particularly beautiful to you? And what do you see differently as a consequence of understanding it? - John Brockman I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on [edge.org](https://edge.org/annual-question/what-is-your-favorite-deep-elegant-or-beautiful-explanation) Previous entries in the series: - December 13th, 2026 | What are you optimistic about? (https://news.ycombinator.com/item?id=50872798) - December 14th, 2026 | What questions are you asking yourself? (https://news.ycombinator.com/item?id=50890738) - December 15th, 2026 | What is the most important invention in the past 2000 years? (https://news.ycombinator.com/",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "published_at": "2026-12-27T12:48:39+00:00",
+      "title_zh": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "summary_zh": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or som",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "dc60ce0ef1482f89",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "quantumauditlab",
+      "original_title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "original_text": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 374 # Comments: 122",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "published_at": "2026-12-27T11:10:56+00:00",
+      "title_zh": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "summary_zh": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 374 # Comments: 122",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e2284213c3e091ae",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "bryanrasmussen",
+      "original_title": "He was one of the World's most wanted men. So he bought a west African country",
+      "original_text": "Article URL: https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 167 # Comments: 79",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "published_at": "2026-12-27T10:48:46+00:00",
+      "title_zh": "He was one of the World's most wanted men. So he bought a west African country",
+      "summary_zh": "Article URL: https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 167 # Comments: 79",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "36dccc3a1760037e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hjun1052",
+      "original_title": "Asahi Linux Progress Linux 7.4",
+      "original_text": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 306 # Comments: 128",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "published_at": "2026-12-27T10:13:54+00:00",
+      "title_zh": "Asahi Linux Progress Linux 7.4",
+      "summary_zh": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 306 # Comments: 128",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "58ae539400865f99",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "bananaflag",
+      "original_title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "original_text": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 Comments URL: https://news.ycombinator.com/item?id=51072320 Points: 71 # Comments: 17",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "published_at": "2026-12-27T10:10:21+00:00",
+      "title_zh": "Full Birch and Swinnerton-Dyer Conjecture",
+      "summary_zh": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 Comments URL: https://news.ycombinator.com/item?id=51072320 Poin",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "eff8738410548677",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "DeepLogin",
+      "original_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "original_text": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 356 # Comments: 209",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "published_at": "2026-12-27T09:16:39+00:00",
+      "title_zh": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary_zh": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 356 # Comments: 209",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0e7dec990428debe",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "Cursor Student Discount 2026: What Changed for Students - Fello AI",
+      "original_text": "Cursor Student Discount 2026: What Changed for Students Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BLWxPTnFhZ2J2UGRxQ29LOGhQc1JXdjZaN3NzUFVvV3hDYkZ5OUxKTnhzSWlCbUYxTDZhQk5JbGJabk8wNW5GTEZHblpJUnJmZU1JWFhXaw?oc=5",
+      "published_at": "2026-12-27T07:54:52+00:00",
+      "title_zh": "Cursor Student Discount 2026: What Changed for Students - Fello AI",
+      "summary_zh": "Cursor Student Discount 2026: What Changed for Students Fello AI",
+      "category": "福利优惠",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
+      ]
+    },
+    {
+      "id": "6d5c5738df8658e4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ksec",
+      "original_title": "Dav1d 1.6.0 Concorde",
+      "original_text": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 226 # Comments: 44",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "published_at": "2026-12-27T06:48:48+00:00",
+      "title_zh": "Dav1d 1.6.0 Concorde",
+      "summary_zh": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 226 # Comments: 44",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5233420ebe3f11ce",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "peter_d_sherman",
+      "original_title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "original_text": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 113 # Comments: 55",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "published_at": "2026-12-27T04:46:00+00:00",
+      "title_zh": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary_zh": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 113 # Comments: 55",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "e72eb8b2023a1a83",
       "source_name": "Hacker News Frontpage",
@@ -25,6 +365,23 @@
       "title_zh": "Dither is a programming language for creative coding",
       "summary_zh": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 4 # Comments: 1",
       "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "347add1c54ca3942",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "gmays",
+      "original_title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "original_text": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 174 # Comments: 293",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "published_at": "2026-12-27T03:47:52+00:00",
+      "title_zh": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "summary_zh": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 174 # Comments: 293",
+      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -263,6 +620,23 @@
       "title_zh": "Proxmox VE flaw lets container console users run commands as root on the host",
       "summary_zh": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 164 # Comments: 76",
       "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "12a134bb469333db",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "msephton",
+      "original_title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "original_text": "Article URL: https://twitter.com/gandamu_ml/status/2136341459129565560 Comments URL: https://news.ycombinator.com/item?id=51063422 Points: 20 # Comments: 3",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "published_at": "2026-12-26T16:54:35+00:00",
+      "title_zh": "Neural nets, fluids and splats on a 1988 console [video]",
+      "summary_zh": "Article URL: https://twitter.com/gandamu_ml/status/2136341459129565560 Comments URL: https://news.ycombinator.com/item?id=51063422 Points: 20 # Comments: 3",
+      "category": "国际热点",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -4737,409 +5111,6 @@
       "importance": 3,
       "tags": [
         "tech_media"
-      ]
-    },
-    {
-      "id": "8befefa1a9ffdf4d",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ourmandave",
-      "original_title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "original_text": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 190 # Comments: 97",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "published_at": "2026-12-21T14:31:34+00:00",
-      "title_zh": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "summary_zh": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 190 # Comments: 97",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ec72f50c0de59824",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "xiaoyu2006",
-      "original_title": "Darktable 5.8.0",
-      "original_text": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 213 # Comments: 58",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "published_at": "2026-12-21T14:25:54+00:00",
-      "title_zh": "Darktable 5.8.0",
-      "summary_zh": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 213 # Comments: 58",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "9935b53850acd722",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "Introducing OpenAI Voyager",
-      "original_text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://openai.com/index/voyager",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "title_zh": "Introducing OpenAI Voyager",
-      "summary_zh": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "b285b7b2d59b1061",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "thm",
-      "original_title": "OpenAI Voyager",
-      "original_text": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 454 # Comments: 344",
-      "url": "https://openai.com/index/voyager/",
-      "published_at": "2026-12-21T13:58:01+00:00",
-      "title_zh": "OpenAI Voyager",
-      "summary_zh": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 454 # Comments: 344",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "268ed2e6b60f4ecd",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "chaos_emergent",
-      "original_title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "original_text": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 283 # Comments: 116",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "published_at": "2026-12-21T13:56:21+00:00",
-      "title_zh": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "summary_zh": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 283 # Comments: 116",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "deal-google-ai-studio-free-202612",
-      "source_name": "Google AI Studio",
-      "source_type": "deals_tracker",
-      "author": "Google AI Studio",
-      "original_title": "Google AI Studio Permanent Free Tier for Gemini Flash API",
-      "original_text": "Google AI Studio offers a permanent free API tier for Gemini Flash models with generous daily request quotas and 1M+ token context windows, ideal for personal agents and automation workflows.",
-      "url": "https://aistudio.google.com/apikey",
-      "published_at": "2026-12-21T13:20:00+00:00",
-      "title_zh": "【免费额度】Google AI Studio 长期提供 Gemini Flash 免费 API 额度",
-      "summary_zh": "Google AI Studio 面向个人开发者提供永久免费层（无需绑卡即可申请 Key），Flash 系列模型每日提供充裕免费请求额度并支持百万级长上下文，非常适合搭建个人 Agent 与自动化新闻摘要。",
-      "category": "福利优惠",
-      "pinned": true,
-      "importance": 5,
-      "tags": [
-        "免费API",
-        "Gemini",
-        "送额度",
-        "福利优惠"
-      ]
-    },
-    {
-      "id": "deal-openrouter-groq-deepseek-202612",
-      "source_name": "AI 开发者福利聚合",
-      "source_type": "deals_tracker",
-      "author": "OpenRouter / Groq / DeepSeek",
-      "original_title": "Free Agent API Token Channels: OpenRouter :free, Groq Free Tier & DeepSeek Off-Peak Discount",
-      "original_text": "Developers building agents can access free daily token quotas via OpenRouter :free models, Groq/Cerebras high-speed free tiers, Cloudflare Workers AI daily free neurons, and DeepSeek off-peak half-price windows.",
-      "url": "https://openrouter.ai/models?max_price=0",
-      "published_at": "2026-12-21T13:15:00+00:00",
-      "title_zh": "【羊毛汇总】Agent 零成本/低价 Token 渠道：OpenRouter 免费模型、Groq 与 DeepSeek 错峰半价",
-      "summary_zh": "OpenRouter 持续提供多款 `:free` 零费用模型供 Agent 调试；Groq / Cerebras 与 Cloudflare Workers AI 提供每日免费高速推理额度；DeepSeek API 则在特定错峰时段提供低价折扣，适合低成本跑自动化任务。",
-      "category": "福利优惠",
-      "pinned": true,
-      "importance": 5,
-      "tags": [
-        "免费Token",
-        "OpenRouter",
-        "DeepSeek优惠",
-        "福利优惠"
-      ]
-    },
-    {
-      "id": "headline-tibo-codex-reset-202612",
-      "source_name": "X @thsottiaux (Tibo)",
-      "source_type": "twitter_headline",
-      "author": "@thsottiaux (Tibo · OpenAI Codex)",
-      "original_title": "Tibo (@thsottiaux) Codex Global Usage Limit Reset Schedule (Dec 2026)",
-      "original_text": "OpenAI Codex lead Thibault Sottiaux (@thsottiaux) announced a December 2026 global usage quota reset targeting 4:00 PM PST (approx. Dec 20, 08:00 Beijing Time), rolling out account-by-account alongside frontier model updates (e.g., GPT-6.3 Astra). Track @thsottiaux on X for live rollout progress and future reset windows.",
-      "url": "https://x.com/thsottiaux",
-      "published_at": "2026-12-21T12:56:00+00:00",
-      "title_zh": "【头条】Codex 额度重置时间追踪：重点紧盯 Tibo（@thsottiaux）推特动态",
-      "summary_zh": "OpenAI Codex 负责人 Tibo（@thsottiaux）在推特宣布 2026 年 12 月新一轮全局额度重置，目标窗口为太平洋时间 16:00（约北京时间 12 月 20 日 08:00 起按账号分批生效），多伴随前沿模型更新或高消耗补偿。由于重置采用分批滚动推送且可能影响原每周/5小时周期，建议重点关注 @thsottiaux 推特获取下次重置通知。",
-      "category": "AI 前沿",
-      "importance": 5,
-      "tags": [
-        "Codex重置",
-        "Tibo",
-        "OpenAI",
-        "头条"
-      ],
-      "pinned": true
-    },
-    {
-      "id": "0b17cf713c246d1f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "frostbyte7",
-      "original_title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "original_text": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 275 # Comments: 103",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "published_at": "2026-12-21T12:54:46+00:00",
-      "title_zh": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "summary_zh": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 275 # Comments: 103",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "9f1b661c3f43879b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "fcse",
-      "original_title": "I am not afraid for the future of mathematics",
-      "original_text": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 155 # Comments: 118",
-      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "published_at": "2026-12-21T12:25:03+00:00",
-      "title_zh": "I am not afraid for the future of mathematics",
-      "summary_zh": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 155 # Comments: 118",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0e27d9ca77b06f33",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ndr",
-      "original_title": "Meta Spies on Muse Conversations",
-      "original_text": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 426 # Comments: 151",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "published_at": "2026-12-21T12:23:01+00:00",
-      "title_zh": "Meta Spies on Muse Conversations",
-      "summary_zh": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 426 # Comments: 151",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3b470571c2719421",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Hacker News Frontpage",
-      "original_title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "original_text": "Article URL: https://actionmeshv2.rsabathier.com/ Comments URL: https://news.ycombinator.com/item?id=50989370 Points: 13 # Comments: 1",
-      "url": "https://actionmeshv2.rsabathier.com/",
-      "published_at": "2026-12-21T12:01:44+00:00",
-      "title_zh": "ActionMeshV2 发布：面向长时 4D 生成的自监督 3D 形状分解技术",
-      "summary_zh": "新研究 ActionMeshV2 提出自监督 3D 形状分解方法，显著提升长序列动态 4D 网格生成的时间一致性与几何细节质量。",
-      "category": "AI 前沿",
-      "importance": 4,
-      "tags": [
-        "4D生成",
-        "3D视觉",
-        "AIGC"
-      ]
-    },
-    {
-      "id": "32597749e5121837",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Hacker News Frontpage",
-      "original_title": "Working on Servo and improving the web platform for everyone",
-      "original_text": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 154 # Comments: 35",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "published_at": "2026-12-21T09:47:28+00:00",
-      "title_zh": "Igalia 分享 Rust 浏览器引擎 Servo 进展，持续推动 Web 平台多元化",
-      "summary_zh": "Igalia 工程师撰文介绍参与开源 Rust 浏览器引擎 Servo 开发的最新成果，强调多引擎生态对保持开放 Web 标准健康发展的重要性。",
-      "category": "科技产品",
-      "importance": 4,
-      "tags": [
-        "Servo",
-        "Rust",
-        "浏览器引擎"
-      ]
-    },
-    {
-      "id": "965b4a0a426fcd68",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Hacker News Frontpage",
-      "original_title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "original_text": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 421 # Comments: 163",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "published_at": "2026-12-21T09:32:34+00:00",
-      "title_zh": "Mistral CEO 推特公开喊话 Anthropic，引发 AI 开源与竞争热议",
-      "summary_zh": "Mistral 联合创始人 Arthur Mensch 在 X（Twitter）发文质疑 Anthropic 的做法“不是回报前人经验的好方式”，迅速登上 Hacker News 热门并获得 420+ 赞与激烈讨论。",
-      "category": "AI 前沿",
-      "importance": 5,
-      "tags": [
-        "Anthropic",
-        "Mistral",
-        "推特热点"
-      ]
-    },
-    {
-      "id": "64769ed81d8814fe",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Hacker News Frontpage",
-      "original_title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
-      "original_text": "Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU Comments URL: https://news.ycombinator.com/item?id=50987861 Points: 57 # Comments: 16",
-      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
-      "published_at": "2026-12-21T09:02:41+00:00",
-      "title_zh": "历时 4 年的全球现代奴役现象深度调查纪录片引发关注",
-      "summary_zh": "一部耗时 4 年追踪全球供应链与跨国强迫劳动问题的深度调查视频在科技与国际社区引发广泛讨论，揭示隐蔽劳动剥削现状的严峻程度。",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "国际调查",
-        "社会议题"
-      ]
-    },
-    {
-      "id": "446ffdd3202a17c5",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "original_text": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "published_at": "2026-12-21T06:00:00+00:00",
-      "title_zh": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary_zh": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "e6b31fe8b000c0a8",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "arXiv cs.AI",
-      "original_title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "original_text": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action ",
-      "url": "https://arxiv.org/abs/2612.29645",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "title_zh": "英伟达实验室开源安全电脑操作 Agent 框架 NOCA",
-      "summary_zh": "NVIDIA-Labs 发布开源研究框架 NOCA，将大模型的“行动提议”与外部运行时的“执行权限”解耦，在 OpenShell 沙盒内实现安全、可控的图形界面与终端操作。",
-      "category": "AI 前沿",
-      "importance": 5,
-      "tags": [
-        "NVIDIA",
-        "Computer Use",
-        "Agent安全"
-      ]
-    },
-    {
-      "id": "b2555c83e8b9b2f2",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "arXiv cs.AI",
-      "original_title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "original_text": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some f",
-      "url": "https://arxiv.org/abs/2612.29685",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "title_zh": "跨 60 个大模型实测：模型自我认知与目标坚持倾向如何随规模演变",
-      "summary_zh": "最新 arXiv 论文在横跨 20 个家族、0.26B 至 402B 参数的 60 个模型上统一评测自我识别与目标守护指标，发现部分倾向随规模增强，而自我保护等行为更多取决于模型家族与训练规范。",
-      "category": "学术科研",
-      "importance": 4,
-      "tags": [
-        "大模型评测",
-        "Scaling",
-        "AI对齐"
-      ]
-    },
-    {
-      "id": "b3b5bdbbd059fa9d",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "arXiv cs.AI",
-      "original_title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-      "original_text": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a comp",
-      "url": "https://arxiv.org/abs/2612.29693",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "title_zh": "CRISP 新架构：生成式推荐不必照搬大语言模型离散 Token 化",
-      "summary_zh": "论文指出将用户历史强行离散为 Semantic ID 会带来量化损失与二次方算力开销，提出 CRISP 架构将连续序列建模与离散语义 ID 预测解耦，兼顾精度与推理效率。",
-      "category": "学术科研",
-      "importance": 4,
-      "tags": [
-        "生成式推荐",
-        "架构创新",
-        "论文"
-      ]
-    },
-    {
-      "id": "ce5d0edeb0c0f198",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "arXiv cs.AI",
-      "original_title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-      "original_text": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge",
-      "url": "https://arxiv.org/abs/2612.29697",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "title_zh": "多模态脑成像基础模型 TRIBE v2 首次迁移至自然实时对话场景",
-      "summary_zh": "研究人员将全脑 fMRI 基础模型适配到真实双人即兴对话数据，结合文本、音频与视频流后神经信号预测精度提升 17%，并展示出跨语料零样本泛化能力。",
-      "category": "学术科研",
-      "importance": 4,
-      "tags": [
-        "脑科学",
-        "fMRI",
-        "多模态模型"
-      ]
-    },
-    {
-      "id": "4db12deb192df48f",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "arXiv cs.AI",
-      "original_title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "original_text": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over n",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "title_zh": "一致性画像归纳法：提升大模型用户模拟（Silicon Samples）的跨场景准确率",
-      "summary_zh": "论文提出“一致性画像归纳”方法，通过在对比语境下提取稳健的用户偏好特征，将大模型在用户行为模拟中的跨场景预测准确率提升超 11 个百分点。",
-      "category": "学术科研",
-      "importance": 3,
-      "tags": [
-        "用户模拟",
-        "Persona",
-        "大模型"
-      ]
-    },
-    {
-      "id": "69c95e4df81dab47",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "el_io",
-      "original_title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "original_text": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 34 # Comments: 18",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "published_at": "2026-12-21T03:14:44+00:00",
-      "title_zh": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "summary_zh": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 34 # Comments: 18",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
       ]
     }
   ]
