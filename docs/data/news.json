@@ -10,9 +10,434 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-28T05:20:03.356368+00:00",
+  "updated_at": "2026-12-28T22:07:58.995042+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "018aafb49a16e42e",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Aditya Mehta",
+      "original_title": "Can a word-guessing game keep AI under control?",
+      "original_text": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "title_zh": "Can a word-guessing game keep AI under control?",
+      "summary_zh": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "50bfb3efa26d49f8",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "Megaspeed now faces criminal charges in Singapore",
+      "original_text": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "published_at": "2026-12-28T21:24:37+00:00",
+      "title_zh": "Megaspeed now faces criminal charges in Singapore",
+      "summary_zh": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "a3e23fb048174d46",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "1659447091",
+      "original_title": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
+      "original_text": "Article URL: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media Comments URL: https://news.ycombinator.com/item?id=51094527 Points: 21 # Comments: 2",
+      "url": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+      "published_at": "2026-12-28T21:22:32+00:00",
+      "title_zh": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
+      "summary_zh": "Article URL: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media Comments URL: https://news.ycombinator.com/item?id=51094527 Points: 21 # Comments: 2",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "64b28a7f15ab7d64",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ImmortalCrow",
+      "original_title": "Caldera – Abstract Strategy Game",
+      "original_text": "Article URL: https://github.com/TheImmortalPython/caldera-game Comments URL: https://news.ycombinator.com/item?id=51094404 Points: 5 # Comments: 0",
+      "url": "https://github.com/TheImmortalPython/caldera-game",
+      "published_at": "2026-12-28T21:13:19+00:00",
+      "title_zh": "Caldera – Abstract Strategy Game",
+      "summary_zh": "Article URL: https://github.com/TheImmortalPython/caldera-game Comments URL: https://news.ycombinator.com/item?id=51094404 Points: 5 # Comments: 0",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d2f240a4761ef1ef",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Jimmc414",
+      "original_title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "original_text": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 46 # Comments: 5",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "published_at": "2026-12-28T20:39:24+00:00",
+      "title_zh": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "summary_zh": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 46 # Comments: 5",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "931d6efb6b79b3f4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "prototo3",
+      "original_title": "Check if Claude's trojan ran on your device",
+      "original_text": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 228 # Comments: 73",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "published_at": "2026-12-28T20:36:56+00:00",
+      "title_zh": "Check if Claude's trojan ran on your device",
+      "summary_zh": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 228 # Comments: 73",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "faf2b867752ed044",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "javierhonduco",
+      "original_title": "Beyond the Git bottleneck: scaling Git on any server",
+      "original_text": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 20 # Comments: 4",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "published_at": "2026-12-28T20:36:38+00:00",
+      "title_zh": "Beyond the Git bottleneck: scaling Git on any server",
+      "summary_zh": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 20 # Comments: 4",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "663f61c0cb8fbb45",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hdjY28",
+      "original_title": "Time to DeClaude",
+      "original_text": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 374 # Comments: 62",
+      "url": "https://de-claude.net/",
+      "published_at": "2026-12-28T20:36:07+00:00",
+      "title_zh": "Time to DeClaude",
+      "summary_zh": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 374 # Comments: 62",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e1c75c5bbf008b3b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Tomasmillar",
+      "original_title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "original_text": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 16 # Comments: 4",
+      "url": "https://yacht-simulator.up.railway.app",
+      "published_at": "2026-12-28T20:35:37+00:00",
+      "title_zh": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "summary_zh": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 16 # Comments: 4",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "54e26f838491972d",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Rebecca Bellan",
+      "original_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "original_text": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "title_zh": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary_zh": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "bc34fdadd5d2e51e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "LawnGnome",
+      "original_title": "Linux man-pages are no longer maintained due to lack of funding",
+      "original_text": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 299 # Comments: 137",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "published_at": "2026-12-28T20:16:25+00:00",
+      "title_zh": "Linux man-pages are no longer maintained due to lack of funding",
+      "summary_zh": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 299 # Comments: 137",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fcd2e1e8caa3df9e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Purplestein",
+      "original_title": "Tell HN: Read more \"noob\" stories and comments",
+      "original_text": "Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them. Stories from new accounts (\" noobs \"): https://news.ycombinator.com/noobstories Comments from new accounts: https://news.ycombinator.com/noobcomments Comments URL: https://news.ycombinator.com/item?id=51093184 Points: 36 # Comments: 15",
+      "url": "https://news.ycombinator.com/item?id=51093184",
+      "published_at": "2026-12-28T19:55:10+00:00",
+      "title_zh": "Tell HN: Read more \"noob\" stories and comments",
+      "summary_zh": "Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them. Stories from new accounts (\" noobs \"): https://news.ycombinator.com/noobstories Comments from new account",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "098daeb30475237d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "airhangerf15",
+      "original_title": "The Mind of a DeepSeek Engineer",
+      "original_text": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 87 # Comments: 26",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "published_at": "2026-12-28T19:51:59+00:00",
+      "title_zh": "The Mind of a DeepSeek Engineer",
+      "summary_zh": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 87 # Comments: 26",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e68c8e4e9479718e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hakunin",
+      "original_title": "Old cRPGs on a Cheap Plastic Handheld",
+      "original_text": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 43 # Comments: 18",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "published_at": "2026-12-28T19:48:43+00:00",
+      "title_zh": "Old cRPGs on a Cheap Plastic Handheld",
+      "summary_zh": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 43 # Comments: 18",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7356eb991e7d2832",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Ivan Mehta",
+      "original_title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "original_text": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "published_at": "2026-12-28T19:41:10+00:00",
+      "title_zh": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "summary_zh": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "78964c43db38e194",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ChrisArchitect",
+      "original_title": "What will enter the public domain in 2027?",
+      "original_text": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 152 # Comments: 38",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "published_at": "2026-12-28T19:39:32+00:00",
+      "title_zh": "What will enter the public domain in 2027?",
+      "summary_zh": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 152 # Comments: 38",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4d9efa885c446bc5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "bookofjoe",
+      "original_title": "Mosquito biting preferences at a large music festival",
+      "original_text": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 48 # Comments: 29",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "published_at": "2026-12-28T19:36:56+00:00",
+      "title_zh": "Mosquito biting preferences at a large music festival",
+      "summary_zh": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 48 # Comments: 29",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "abf52307807800cb",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Ivan Mehta",
+      "original_title": "How Hinge is courting an AI-wary Gen Z",
+      "original_text": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "published_at": "2026-12-28T19:08:14+00:00",
+      "title_zh": "How Hinge is courting an AI-wary Gen Z",
+      "summary_zh": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and ke",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "253a7835f2b99045",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "pluc",
+      "original_title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "original_text": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 115 # Comments: 21",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "published_at": "2026-12-28T18:06:20+00:00",
+      "title_zh": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary_zh": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 115 # Comments: 21",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4ad7d2e6161e47ed",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "chmaynard",
+      "original_title": "File descriptors with strings attached",
+      "original_text": "Article URL: https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/ Comments URL: https://news.ycombinator.com/item?id=51090522 Points: 47 # Comments: 11",
+      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "published_at": "2026-12-28T17:03:47+00:00",
+      "title_zh": "File descriptors with strings attached",
+      "summary_zh": "Article URL: https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/ Comments URL: https://news.ycombinator.com/item?id=51090522 Points: 47 # Comments: 11",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5b0c9ef24c7b23c8",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "geerlingguy",
+      "original_title": "Major breach of Ansible's official registry",
+      "original_text": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 332 # Comments: 78",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "published_at": "2026-12-28T17:00:54+00:00",
+      "title_zh": "Major breach of Ansible's official registry",
+      "summary_zh": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 332 # Comments: 78",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b0a25f471285ecf6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "_doctor_love",
+      "original_title": "Claymation with Three.js",
+      "original_text": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 468 # Comments: 85",
+      "url": "https://github.com/fournarin/claymation",
+      "published_at": "2026-12-28T16:52:49+00:00",
+      "title_zh": "Claymation with Three.js",
+      "summary_zh": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 468 # Comments: 85",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "c90e3d466e2db4dc",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "baddash",
+      "original_title": "Geoffrey Hinton wants open weights banned",
+      "original_text": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 227 # Comments: 314",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "published_at": "2026-12-28T16:47:41+00:00",
+      "title_zh": "Geoffrey Hinton wants open weights banned",
+      "summary_zh": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 227 # Comments: 314",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7caa7145fe19d928",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mysterydip",
+      "original_title": "QBasically",
+      "original_text": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 180 # Comments: 78",
+      "url": "https://www.qbasically.com/",
+      "published_at": "2026-12-28T15:40:59+00:00",
+      "title_zh": "QBasically",
+      "summary_zh": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 180 # Comments: 78",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "61a019d1886f401b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hellcow",
+      "original_title": "OpenSSH 10.7",
+      "original_text": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 458 # Comments: 120",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "published_at": "2026-12-28T13:41:43+00:00",
+      "title_zh": "OpenSSH 10.7",
+      "summary_zh": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 458 # Comments: 120",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "6e05433fadf2fa3f",
       "source_name": "Hacker News Frontpage",
@@ -4686,431 +5111,6 @@
       "importance": 3,
       "tags": [
         "deals_tracker"
-      ]
-    },
-    {
-      "id": "7b8f6bed15377215",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "fnoef",
-      "original_title": "Ask HN: Where did you move to from Claude Code",
-      "original_text": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 1004 # Comments: 437",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "published_at": "2026-12-22T07:21:28+00:00",
-      "title_zh": "Ask HN: Where did you move to from Claude Code",
-      "summary_zh": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agen",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "73c1e4b7ed52f4cf",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "hoodied",
-      "original_title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "original_text": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1515 # Comments: 458",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "published_at": "2026-12-22T06:05:14+00:00",
-      "title_zh": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary_zh": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1515 # Comments: 458",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7548b5b02b954d41",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "thelastgallon",
-      "original_title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "original_text": "Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombinator.com/item?id=51002321 Points: 248 # Comments: 59",
-      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-      "published_at": "2026-12-22T05:48:35+00:00",
-      "title_zh": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "summary_zh": "Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombinator.com/item?id=51002321 Points: 248 # Comments: 59",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b3e3618022b42d4c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "jasonjmcghee",
-      "original_title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "original_text": "Article URL: https://jason.today/radiance-sweeping-post Comments URL: https://news.ycombinator.com/item?id=51001954 Points: 7 # Comments: 0",
-      "url": "https://jason.today/radiance-sweeping-post",
-      "published_at": "2026-12-22T04:53:09+00:00",
-      "title_zh": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "summary_zh": "Article URL: https://jason.today/radiance-sweeping-post Comments URL: https://news.ycombinator.com/item?id=51001954 Points: 7 # Comments: 0",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f89f85bb9b2da748",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "kristopolous",
-      "original_title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "original_text": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 23 # Comments: 0",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "published_at": "2026-12-22T03:39:25+00:00",
-      "title_zh": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "summary_zh": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 23 # Comments: 0",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b102de6a02d4fa01",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Lockal",
-      "original_title": "Sitting Congress members have ties to Anthropic",
-      "original_text": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 205 # Comments: 48",
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-      "published_at": "2026-12-22T03:33:41+00:00",
-      "title_zh": "Sitting Congress members have ties to Anthropic",
-      "summary_zh": "Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/ Comments URL: https://news.ycombinator.com/item?id=51001448 Points: 205 # Comments: 48",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e7c82686d6d94cf0",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "epsteingpt",
-      "original_title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "original_text": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 163 # Comments: 22",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "published_at": "2026-12-22T02:25:42+00:00",
-      "title_zh": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "summary_zh": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=510009",
-      "category": "学术科研",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "fa68a83edd6526f1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "0xbadcafebee",
-      "original_title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "original_text": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 320 # Comments: 134",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "published_at": "2026-12-22T02:18:16+00:00",
-      "title_zh": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary_zh": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 320 # Comments: 134",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "4ac5b262c4fe0017",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tocariimaa",
-      "original_title": "Kimi K3.2 Flash",
-      "original_text": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 359 # Comments: 84",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "published_at": "2026-12-22T02:10:43+00:00",
-      "title_zh": "Kimi K3.2 Flash",
-      "summary_zh": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 359 # Comments: 84",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ca99dd0febf6829c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "mesmertech",
-      "original_title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "original_text": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 97 # Comments: 20",
-      "url": "https://mesmer.tools/free-tools/tts-generator",
-      "published_at": "2026-12-22T00:48:53+00:00",
-      "title_zh": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "summary_zh": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 97 # Comments: 20",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3e3fb16726c3949b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "acossta",
-      "original_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "original_text": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 259 # Comments: 47",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "published_at": "2026-12-22T00:09:39+00:00",
-      "title_zh": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary_zh": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 259 # Comments: 47",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f0d10c2831494cc6",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "Opening an OpenAI Office in Canada",
-      "original_text": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "title_zh": "Opening an OpenAI Office in Canada",
-      "summary_zh": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "4c1c715b4d630bf6",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "yearoftherabbit",
-      "original_title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "original_text": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 331 # Comments: 72",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "published_at": "2026-12-21T23:59:00+00:00",
-      "title_zh": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "summary_zh": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 331 # Comments: 72",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e64e90ec67fe8191",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "based2",
-      "original_title": "Apple Container (2025)",
-      "original_text": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 175 # Comments: 32",
-      "url": "https://github.com/apple/container",
-      "published_at": "2026-12-21T23:42:42+00:00",
-      "title_zh": "Apple Container (2025)",
-      "summary_zh": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 175 # Comments: 32",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2d83cc92713d29fb",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ubutler",
-      "original_title": "\"I can't give you that tokenizer\"",
-      "original_text": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1452 # Comments: 452",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "published_at": "2026-12-21T23:34:20+00:00",
-      "title_zh": "\"I can't give you that tokenizer\"",
-      "summary_zh": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1452 # Comments: 452",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "cb48398d1c16e61e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "aburan28",
-      "original_title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "original_text": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 69 # Comments: 15",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "published_at": "2026-12-21T22:56:11+00:00",
-      "title_zh": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "summary_zh": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 69 # Comments: 15",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d6a857fefe9d04c7",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Julie Bort",
-      "original_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "original_text": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "published_at": "2026-12-21T21:55:48+00:00",
-      "title_zh": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary_zh": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "1d698408f801d81e",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Lucas Ropek",
-      "original_title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "original_text": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "published_at": "2026-12-21T21:46:02+00:00",
-      "title_zh": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "summary_zh": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "f2d160170a4bb9f2",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Connie Loizos",
-      "original_title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "original_text": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "published_at": "2026-12-21T21:41:00+00:00",
-      "title_zh": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "summary_zh": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "66b63f25964e89ff",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Tim Fernholz",
-      "original_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "original_text": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "published_at": "2026-12-21T21:35:40+00:00",
-      "title_zh": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary_zh": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "4b23715598a5dd83",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Kirsten Korosec",
-      "original_title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "original_text": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "published_at": "2026-12-21T21:31:09+00:00",
-      "title_zh": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "summary_zh": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "713f7e188f17eb3e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "screenact-app",
-      "original_title": "macOS Golden Gate 27.3.1 Released",
-      "original_text": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 148 # Comments: 83",
-      "url": "https://support.apple.com/en-us/150285",
-      "published_at": "2026-12-21T20:56:46+00:00",
-      "title_zh": "macOS Golden Gate 27.3.1 Released",
-      "summary_zh": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 148 # Comments: 83",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d0fa4136c4df5ffe",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "unitpriceindex",
-      "original_title": "GNM – Google's new open-source 3D digital human head engine",
-      "original_text": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 103 # Comments: 16",
-      "url": "https://google.github.io/GNM/",
-      "published_at": "2026-12-21T20:41:55+00:00",
-      "title_zh": "GNM – Google's new open-source 3D digital human head engine",
-      "summary_zh": "Article URL: https://google.github.io/GNM/ Comments URL: https://news.ycombinator.com/item?id=50997015 Points: 103 # Comments: 16",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "8beb6d76e9cfa41a",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Sarah Perez",
-      "original_title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "original_text": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "published_at": "2026-12-21T20:14:47+00:00",
-      "title_zh": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary_zh": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "fa3810a23f369f11",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "MonLiH",
-      "original_title": "Upload your agent logs to accelerate open-source LLM research",
-      "original_text": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 601 # Comments: 231",
-      "url": "https://commontraces.org/",
-      "published_at": "2026-12-21T19:52:37+00:00",
-      "title_zh": "Upload your agent logs to accelerate open-source LLM research",
-      "summary_zh": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 601 # Comments: 231",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
       ]
     }
   ]
