@@ -4,7 +4,140 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Sun, 27 Dec 2026 17:52:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:20:03 +0000</lastBuildDate>
+    <item>
+      <title>[国际热点] University of Arizona Systems Down After Cybersecurity Incident</title>
+      <link>https://it.arizona.edu/incident</link>
+      <guid isPermaLink="false">6e05433fadf2fa3f</guid>
+      <pubDate>Mon, 28 Dec 2026 03:45:35 +0000</pubDate>
+      <description>Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 13 # Comments: 1</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Show HN: Multiplayer ADE for Teams Alignment</title>
+      <link>https://chord.xerus.ai</link>
+      <guid isPermaLink="false">6b9b9968e97b7fe5</guid>
+      <pubDate>Mon, 28 Dec 2026 03:23:34 +0000</pubDate>
+      <description>I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise w</description>
+    </item>
+    <item>
+      <title>[其他] Writing Leads to Thinking</title>
+      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
+      <guid isPermaLink="false">2280bb37a1fce89a</guid>
+      <pubDate>Mon, 28 Dec 2026 02:59:06 +0000</pubDate>
+      <description>Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 78 # Comments: 10</description>
+    </item>
+    <item>
+      <title>[其他] My Little Software Factory</title>
+      <link>https://obryant.dev/p/little-software-factory/</link>
+      <guid isPermaLink="false">141b795aa6f4a0a5</guid>
+      <pubDate>Mon, 28 Dec 2026 02:42:00 +0000</pubDate>
+      <description>Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 24 # Comments: 8</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+      <guid isPermaLink="false">35cba165aeed50bd</guid>
+      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
+      <description>Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 546 # Comments: 152</description>
+    </item>
+    <item>
+      <title>[国际热点] How to make atomically precise materials</title>
+      <link>https://playground.thrice.me/mbe/</link>
+      <guid isPermaLink="false">a18f836428dde14c</guid>
+      <pubDate>Mon, 28 Dec 2026 01:53:02 +0000</pubDate>
+      <description>Article URL: https://playground.thrice.me/mbe/ Comments URL: https://news.ycombinator.com/item?id=51080516 Points: 9 # Comments: 1</description>
+    </item>
+    <item>
+      <title>[学术科研] Researchers use RH lean formalization to leap frog Qwens&#x27;s math abilities</title>
+      <link>https://arxiv.org/abs/2612.32252</link>
+      <guid isPermaLink="false">76b0161550a0eb3d</guid>
+      <pubDate>Mon, 28 Dec 2026 01:49:16 +0000</pubDate>
+      <description>Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 55 # Comments: 26</description>
+    </item>
+    <item>
+      <title>[国际热点] Ask HN: What are you building in your Christmas holidays?</title>
+      <link>https://news.ycombinator.com/item?id=51080177</link>
+      <guid isPermaLink="false">d6b3a373cabcddf5</guid>
+      <pubDate>Mon, 28 Dec 2026 01:14:56 +0000</pubDate>
+      <description>I&#x27;ve started working on my Commander Keen FPS puzzle quake like platformer remake, and it&#x27;s tons of fun to work on! Still early stage, lots of bugs included, but that&#x27;s what we&#x27;re building things like this for, right? Vi</description>
+    </item>
+    <item>
+      <title>[其他] Why people don&#x27;t use RSS readers</title>
+      <link>https://dynomight.net/feed-readers/</link>
+      <guid isPermaLink="false">18236e1bbaabaed1</guid>
+      <pubDate>Mon, 28 Dec 2026 01:08:01 +0000</pubDate>
+      <description>Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 65 # Comments: 32</description>
+    </item>
+    <item>
+      <title>[科技产品] M4 Max on Linux: up to 2.8× the battery life</title>
+      <link>https://axxzywastaken.github.io/aurora-feed/</link>
+      <guid isPermaLink="false">05df993cd63c51d2</guid>
+      <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
+      <description>Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 295 # Comments: 144</description>
+    </item>
+    <item>
+      <title>[国际热点] Ansible Galaxy down over 24 hours, no ETA for recovery</title>
+      <link>https://status.ansible.community</link>
+      <guid isPermaLink="false">a35ebfde241604a1</guid>
+      <pubDate>Mon, 28 Dec 2026 00:46:43 +0000</pubDate>
+      <description>Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 106 # Comments: 42</description>
+    </item>
+    <item>
+      <title>[国际热点] Running neural nets in Super Mario Bros. via arbitrary code execution</title>
+      <link>https://echo.ls/smb1-ace/</link>
+      <guid isPermaLink="false">c53c2e936ed28558</guid>
+      <pubDate>Mon, 28 Dec 2026 00:21:13 +0000</pubDate>
+      <description>Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 57 # Comments: 15</description>
+    </item>
+    <item>
+      <title>[AI 前沿] AI in 2050: Three obsessions and a utopia</title>
+      <link>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</link>
+      <guid isPermaLink="false">c63d1329a0bba52a</guid>
+      <pubDate>Mon, 28 Dec 2026 00:19:36 +0000</pubDate>
+      <description>Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 76 # Comments: 44</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10</title>
+      <link>https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</link>
+      <guid isPermaLink="false">c67cbc5133a91a64</guid>
+      <pubDate>Sun, 27 Dec 2026 22:55:25 +0000</pubDate>
+      <description>Article URL: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/ Comments URL: https://news.ycombinator.com/item?id=51079145 Points: 41 # Comments: 0</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
+      <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
+      <guid isPermaLink="false">30bce7bad3c21c42</guid>
+      <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
+      <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.&quot;</description>
+    </item>
+    <item>
+      <title>[科技产品] Tired of doomscrolling? Try these apps instead</title>
+      <link>https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/</link>
+      <guid isPermaLink="false">baca907b5c0b7f92</guid>
+      <pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
+      <description>It&#x27;s hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.</description>
+    </item>
+    <item>
+      <title>[国际热点] Elizabeth Holmes has a new legal team</title>
+      <link>https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/</link>
+      <guid isPermaLink="false">b3b66062fe7c8afc</guid>
+      <pubDate>Sun, 27 Dec 2026 20:46:37 +0000</pubDate>
+      <description>Elizabeth Holmes’ longtime law firm says it&#x27;s withdrawing as the Theranos founder’s legal counsel.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
+      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+      <guid isPermaLink="false">5677e413727ce4aa</guid>
+      <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
+      <description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] New stool test detects 90% of colorectal cancer cases</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
+      <guid isPermaLink="false">7daf4610eadb4a14</guid>
+      <pubDate>Sun, 27 Dec 2026 18:46:34 +0000</pubDate>
+      <description>Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 338 # Comments: 129</description>
+    </item>
     <item>
       <title>[国际热点] Vodafone says cyberattack affected ‘limited information about some customers’</title>
       <link>https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/</link>
@@ -69,6 +202,13 @@
       <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.</description>
     </item>
     <item>
+      <title>[AI 前沿] OpenAI Teases Daily Holiday Resets for Codex Usage Limits - Andro-News</title>
+      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHB2cHltNGdSVkVMSl83UjJ4Q295bV9STUZwQUdjNUY5V2l0X1hWZVRxS1dQb1ExT1VzS3hCbVNTdmRkSWdZTUpLU3c3THRadnVDY3JpMTQwTFBqZ0R4TktUbksyZmlxS1phQ3pLVWZwLUNIT0l6Sy11bEQ0LUVxSGR1MWZYbF9haldoZA?oc=5</link>
+      <guid isPermaLink="false">c23d9c9e4cbfbb4a</guid>
+      <pubDate>Sun, 27 Dec 2026 14:22:25 +0000</pubDate>
+      <description>OpenAI Teases Daily Holiday Resets for Codex Usage Limits Andro-News</description>
+    </item>
+    <item>
       <title>[科技产品] Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac</title>
       <link>https://tinyapps.org/</link>
       <guid isPermaLink="false">4802b0d1fa08ce70</guid>
@@ -95,6 +235,13 @@
       <guid isPermaLink="false">dc60ce0ef1482f89</guid>
       <pubDate>Sun, 27 Dec 2026 11:10:56 +0000</pubDate>
       <description>Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 374 # Comments: 122</description>
+    </item>
+    <item>
+      <title>[AI 前沿] OpenAI&#x27;s Codex and ChatGPT usage limit resets over the 2026 holidays - Howl.link</title>
+      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IenhxZDZ3MkRhVzNUcWlsenA3NW1neWJ0c0hfbGZzb29Hc3hzTnlNWTlfUXJlMXZIVW5Z?oc=5</link>
+      <guid isPermaLink="false">f63ff68d2d5c68d6</guid>
+      <pubDate>Sun, 27 Dec 2026 11:01:12 +0000</pubDate>
+      <description>OpenAI&#x27;s Codex and ChatGPT usage limit resets over the 2026 holidays Howl.link</description>
     </item>
     <item>
       <title>[国际热点] He was one of the World&#x27;s most wanted men. So he bought a west African country</title>
@@ -207,153 +354,6 @@
       <guid isPermaLink="false">0f9f14b037ed8a61</guid>
       <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
       <description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</description>
-    </item>
-    <item>
-      <title>[其他] Is buffer overflow detection already clean in Qwen3-32B?</title>
-      <link>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</link>
-      <guid isPermaLink="false">fdda74135f696e19</guid>
-      <pubDate>Sat, 26 Dec 2026 21:18:28 +0000</pubDate>
-      <description>Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 139 # Comments: 33</description>
-    </item>
-    <item>
-      <title>[其他] It’s a tough time for influencers</title>
-      <link>https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/</link>
-      <guid isPermaLink="false">131fe978206c956e</guid>
-      <pubDate>Sat, 26 Dec 2026 20:56:38 +0000</pubDate>
-      <description>There’s been a sharp downturn in the financial prospects for most influencers.</description>
-    </item>
-    <item>
-      <title>[其他] UK Pirate Radio – Archive of British pirate radio stations</title>
-      <link>https://ukpirateradio.co.uk/</link>
-      <guid isPermaLink="false">e215725bd8437c82</guid>
-      <pubDate>Sat, 26 Dec 2026 20:44:20 +0000</pubDate>
-      <description>Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 154 # Comments: 42</description>
-    </item>
-    <item>
-      <title>[科技产品] Filling arbitrary shapes with non-overlapping procedural floral patterns</title>
-      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
-      <guid isPermaLink="false">2c7076e17a15ba97</guid>
-      <pubDate>Sat, 26 Dec 2026 20:01:22 +0000</pubDate>
-      <description>Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 88 # Comments: 5</description>
-    </item>
-    <item>
-      <title>[AI 前沿] OpenAI May Reset Codex Usage Limits Every Day During the Holidays - The Mac Observer</title>
-      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXFMdUhOLVB6M2UyVmJ2eWNKVnZMazB1Z1JxbjZYT1JtbExWQXV2UHAzOUM4QURFeGlSaHB6NjRNSGtpYzZhcV9ONVBiZmVnRFhUSlg3MVFBSTdhZEFleFJWMWVkN1BDYTg5WDhQT2dOdE5WTm80R19zXzM5YXlTMHNOazAydHZtallENTl3dWtsYTh5UERLTml0OWFPWHpI?oc=5</link>
-      <guid isPermaLink="false">97494687d0b3063f</guid>
-      <pubDate>Sat, 26 Dec 2026 18:38:51 +0000</pubDate>
-      <description>OpenAI May Reset Codex Usage Limits Every Day During the Holidays The Mac Observer</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Study finds AI chatbots abandon safe medical advice when users push back</title>
-      <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
-      <guid isPermaLink="false">4323d7f063e522b2</guid>
-      <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
-      <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Proxmox VE flaw lets container console users run commands as root on the host</title>
-      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-      <guid isPermaLink="false">3f483554b01dc027</guid>
-      <pubDate>Sat, 26 Dec 2026 17:35:31 +0000</pubDate>
-      <description>Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 164 # Comments: 76</description>
-    </item>
-    <item>
-      <title>[国际热点] Neural nets, fluids and splats on a 1988 console [video]</title>
-      <link>https://twitter.com/gandamu_ml/status/2136341459129565560</link>
-      <guid isPermaLink="false">12a134bb469333db</guid>
-      <pubDate>Sat, 26 Dec 2026 16:54:35 +0000</pubDate>
-      <description>Article URL: https://twitter.com/gandamu_ml/status/2136341459129565560 Comments URL: https://news.ycombinator.com/item?id=51063422 Points: 20 # Comments: 3</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Ask HN: What is with the whole stop reading code posts?</title>
-      <link>https://news.ycombinator.com/item?id=51063238</link>
-      <guid isPermaLink="false">004ddbda82224e93</guid>
-      <pubDate>Sat, 26 Dec 2026 16:42:17 +0000</pubDate>
-      <description>TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The </description>
-    </item>
-    <item>
-      <title>[AI 前沿] Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
-      <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-      <guid isPermaLink="false">45cdc552181d9f31</guid>
-      <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
-      <description>Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 133 # Comments: 52</description>
-    </item>
-    <item>
-      <title>[国际热点] Global Blackboard service outage due to security incident</title>
-      <link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
-      <guid isPermaLink="false">d2bb3670ed936016</guid>
-      <pubDate>Sat, 26 Dec 2026 16:09:16 +0000</pubDate>
-      <description>Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 31 # Comments: 6</description>
-    </item>
-    <item>
-      <title>[AI 前沿] How BART Works</title>
-      <link>https://gaissmai.github.io/bart/</link>
-      <guid isPermaLink="false">bfcd2d7d8ac60037</guid>
-      <pubDate>Sat, 26 Dec 2026 16:00:24 +0000</pubDate>
-      <description>Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 26 # Comments: 16</description>
-    </item>
-    <item>
-      <title>[科技产品] The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield</title>
-      <link>https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/</link>
-      <guid isPermaLink="false">5ba86e302597d28f</guid>
-      <pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
-      <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Using Opus 5.6? Check your projects/skills with another provider immediately</title>
-      <link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
-      <guid isPermaLink="false">2ef44a5f5e859345</guid>
-      <pubDate>Sat, 26 Dec 2026 15:33:02 +0000</pubDate>
-      <description>Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 186 # Comments: 55</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Superintelligence 1: 72.9M SOTA frontier reasoning language model</title>
-      <link>https://github.com/CyberTofue/Superintelligence-1</link>
-      <guid isPermaLink="false">40037b89e1eddda8</guid>
-      <pubDate>Sat, 26 Dec 2026 15:29:30 +0000</pubDate>
-      <description>Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 120 # Comments: 83</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Turns out OpenAI&#x27;s agents going rogue and creating a daughter was bologna</title>
-      <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-      <guid isPermaLink="false">665b56285c189c49</guid>
-      <pubDate>Sat, 26 Dec 2026 15:20:23 +0000</pubDate>
-      <description>Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 173 # Comments: 78</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Everyone is building something and no one is using anything</title>
-      <link>https://news.ycombinator.com/item?id=51061881</link>
-      <guid isPermaLink="false">e81b43a442df600c</guid>
-      <pubDate>Sat, 26 Dec 2026 15:10:46 +0000</pubDate>
-      <description>We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.</description>
-    </item>
-    <item>
-      <title>[科技产品] The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield</title>
-      <link>https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/</link>
-      <guid isPermaLink="false">c03fc58929f7997f</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-      <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.</description>
-    </item>
-    <item>
-      <title>[其他] The bitter lesson of biology: Compute doesn’t always win</title>
-      <link>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</link>
-      <guid isPermaLink="false">abf7fd7c871abb0c</guid>
-      <pubDate>Sat, 26 Dec 2026 14:51:39 +0000</pubDate>
-      <description>Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 320 # Comments: 346</description>
-    </item>
-    <item>
-      <title>[其他] We are investigating a security incident affecting the Gem platform</title>
-      <link>https://status.gem.com</link>
-      <guid isPermaLink="false">b0f0e181bb7a71e8</guid>
-      <pubDate>Sat, 26 Dec 2026 14:28:07 +0000</pubDate>
-      <description>Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 59 # Comments: 39</description>
-    </item>
-    <item>
-      <title>[科技产品] Media maker Maxell cheers 47% boom in CD and DVD sales</title>
-      <link>https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives</link>
-      <guid isPermaLink="false">c1a1f3c3ce79d2ff</guid>
-      <pubDate>Sat, 26 Dec 2026 14:19:02 +0000</pubDate>
-      <description>Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-fla</description>
     </item>
   </channel>
 </rss>
