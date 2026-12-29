@@ -10,9 +10,30 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-28T22:07:58.995042+00:00",
+  "updated_at": "2026-12-29T03:14:02.355818+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "headline-tibo-codex-holiday-resets-20261229",
+      "source_name": "X @thsottiaux (Tibo)",
+      "source_type": "twitter_headline",
+      "author": "@thsottiaux (Tibo · OpenAI Codex)",
+      "original_title": "Tibo (@thsottiaux) Rolls Out 4 Consecutive Daily Codex Quota Resets (Dec 25–28, 2026)",
+      "original_text": "OpenAI Codex lead Thibault Sottiaux (@thsottiaux) launched a surprise Christmas sprint of consecutive daily global usage limit resets: Dec 25 (before 1:00 PM PST), Dec 26 (by 4:00 PM PST, teasing 'How about I reset every single day for a few days. Watch me.'), Dec 27 (by 4:00 PM PST / Dec 28 08:00 Beijing Time), and Dec 28 (around 4:00 PM PST / Dec 29 08:00 Beijing Time).",
+      "url": "https://x.com/thsottiaux",
+      "published_at": "2026-12-29T03:00:00+00:00",
+      "title_zh": "【重大置顶】Codex 圣诞连续 4 天每日重置额度！Tibo 推特最新时间线（12.25–12.29）",
+      "summary_zh": "OpenAI Codex 负责人 Tibo（@thsottiaux）圣诞期间开启连环福利重置：① 12/25 首轮（美西 13:00 前）；② 12/26 第二轮（美西 16:00），并霸气回应网友“连着几天每天重置，看着吧”；③ 12/27 第三轮（北京时间 12/28 08:00）；④ 12/28 第四轮（北京时间 12/29 08:00 刚刚生效）。重度编码用户可趁重置窗口集中跑任务，同时注意强制全局重置会刷新原有个人周期。",
+      "category": "福利优惠",
+      "pinned": true,
+      "importance": 5,
+      "tags": [
+        "Codex重置",
+        "Tibo",
+        "连续4天",
+        "福利优惠"
+      ]
+    },
     {
       "id": "018aafb49a16e42e",
       "source_name": "TechCrunch",
@@ -5094,23 +5115,6 @@
       "importance": 3,
       "tags": [
         "tech_community"
-      ]
-    },
-    {
-      "id": "be9b256ef8f37aeb",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits - Fello AI",
-      "original_text": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tWko5QzJxdV94d1BiUG9hdzcxOFZHelEwTEZkdlJCbXl2V1FCQ3Z5Q2JrWXZDZVpQUThxWDZsNGpRbDNPZGRIRVFZbw?oc=5",
-      "published_at": "2026-12-22T08:00:00+00:00",
-      "title_zh": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits - Fello AI",
-      "summary_zh": "Cursor Pricing 2026 (Grok Build): Plans and Usage Limits Fello AI",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
       ]
     }
   ]
