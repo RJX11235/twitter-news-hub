@@ -10,9 +10,60 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-29T03:14:02.355818+00:00",
+  "updated_at": "2026-12-29T06:24:58.353140+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "5ddd9300c44123cb",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "frostbyte64",
+      "original_title": "rm -rf /usr (2011)",
+      "original_text": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 30 # Comments: 3",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "published_at": "2026-12-29T05:28:12+00:00",
+      "title_zh": "rm -rf /usr (2011)",
+      "summary_zh": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 30 # Comments: 3",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2f46b9177c0c9f64",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "razorbeamz",
+      "original_title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "original_text": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 206 # Comments: 112",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "published_at": "2026-12-29T04:13:21+00:00",
+      "title_zh": "Every \"rogue AI\" incident was prompted to go rogue",
+      "summary_zh": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 206 # Comments: 112",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fa96d812fde386aa",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "zdw",
+      "original_title": "Gratitude in the Time of Private Equity",
+      "original_text": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 26 # Comments: 4",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "published_at": "2026-12-29T03:48:08+00:00",
+      "title_zh": "Gratitude in the Time of Private Equity",
+      "summary_zh": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 26 # Comments: 4",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "headline-tibo-codex-holiday-resets-20261229",
       "source_name": "X @thsottiaux (Tibo)",
@@ -32,6 +83,176 @@
         "Tibo",
         "连续4天",
         "福利优惠"
+      ]
+    },
+    {
+      "id": "28a6a100fc8f6c18",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ChrisArchitect",
+      "original_title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "original_text": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 24 # Comments: 4",
+      "url": "https://facebookresearch.github.io/DeFormer/",
+      "published_at": "2026-12-29T02:34:20+00:00",
+      "title_zh": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary_zh": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 24 # Comments: 4",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "92df4471a4f9598b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mmh0000",
+      "original_title": "OpenRouter for Uncensored Models",
+      "original_text": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 102 # Comments: 53",
+      "url": "https://openuncensored.com",
+      "published_at": "2026-12-29T01:30:04+00:00",
+      "title_zh": "OpenRouter for Uncensored Models",
+      "summary_zh": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 102 # Comments: 53",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e348331de84c7c66",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "matthieu_bl",
+      "original_title": "Removing a fraud prevention test from Claude",
+      "original_text": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 329 # Comments: 226",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "published_at": "2026-12-29T01:18:53+00:00",
+      "title_zh": "Removing a fraud prevention test from Claude",
+      "summary_zh": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 329 # Comments: 226",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b851d3f2a487feb8",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jxmorris12",
+      "original_title": "Humane",
+      "original_text": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 140 # Comments: 60",
+      "url": "https://www.yanirnulman.com/humane",
+      "published_at": "2026-12-29T01:13:50+00:00",
+      "title_zh": "Humane",
+      "summary_zh": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 140 # Comments: 60",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7167e0572ffda05b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "1659447091",
+      "original_title": "Springer Nature websites offline for days after cyberattack",
+      "original_text": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 72 # Comments: 41",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "published_at": "2026-12-29T01:05:50+00:00",
+      "title_zh": "Springer Nature websites offline for days after cyberattack",
+      "summary_zh": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 72 # Comments: 41",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d7a82e5c52abe6cd",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jruohonen",
+      "original_title": "Inference Cooperative",
+      "original_text": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 64 # Comments: 9",
+      "url": "https://inference.coop/",
+      "published_at": "2026-12-29T00:18:46+00:00",
+      "title_zh": "Inference Cooperative",
+      "summary_zh": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 64 # Comments: 9",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "1486f73c82217cc5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Jimmc414",
+      "original_title": "Progress in the slow removal of high memory",
+      "original_text": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 52 # Comments: 5",
+      "url": "https://lwn.net/Articles/1111617/",
+      "published_at": "2026-12-28T23:09:32+00:00",
+      "title_zh": "Progress in the slow removal of high memory",
+      "summary_zh": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 52 # Comments: 5",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "107c36ddee9dc6cb",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "original_text": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "title_zh": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary_zh": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "a534b5eba8503014",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "WaluigiBSOD",
+      "original_title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "original_text": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 178 # Comments: 34",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "published_at": "2026-12-28T22:13:22+00:00",
+      "title_zh": "The recovery of the Morris Worm's original source code, after 38 years",
+      "summary_zh": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 178 # Comments: 34",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6e755fa45f57c6a2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Reubend",
+      "original_title": "Show HN: Stem Fission, a new music source separation model",
+      "original_text": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now. Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark. But the result I'm personally most excited about is from our blind listening test. We collected hundreds of ratings from human listeners on the quality of vocal stems, and people rated the outputs of our model just as highly as the ground truth stems (and much higher than prior models). We recently published a research paper on this, and now we’re extremely happy to be open sourcing the weights + inference code under the MIT license! I'd love to hear what you think, what you end up using it for, and if it falls short of other models for anything. Happy to answer questions! Paper: https://arxiv.org/abs/2612.27694 GitHub: https://github.com/facebookresearch/stem-fi",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "published_at": "2026-12-28T21:28:47+00:00",
+      "title_zh": "Show HN: Stem Fission, a new music source separation model",
+      "summary_zh": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember D",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
       ]
     },
     {
@@ -100,6 +321,23 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "690fd6d4630ba4a4",
+      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "source_type": "deals_tracker",
+      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
+      "original_title": "Gemini quota reset announced for Antigravity, minus the weekly timer shuffle - Digg",
+      "original_text": "Gemini quota reset announced for Antigravity, minus the weekly timer shuffle Digg",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pNjV6V0p3Zl91ZFItSXBMUjlpMUpGR2VLUUp1aUhfM1NXVFQyaVNCSHJrTS15eGNRUUo2dWloT0paNEgz?oc=5",
+      "published_at": "2026-12-28T21:11:06+00:00",
+      "title_zh": "Gemini quota reset announced for Antigravity, minus the weekly timer shuffle - Digg",
+      "summary_zh": "Gemini quota reset announced for Antigravity, minus the weekly timer shuffle Digg",
+      "category": "福利优惠",
+      "importance": 3,
+      "tags": [
+        "deals_tracker"
       ]
     },
     {
@@ -426,6 +664,23 @@
       ]
     },
     {
+      "id": "0ec5388c1ee11f97",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "title_zh": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on wha",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
       "id": "7caa7145fe19d928",
       "source_name": "Hacker News Frontpage",
       "source_type": "tech_community",
@@ -440,6 +695,40 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "752047f3aa227d57",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "title_zh": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what mak",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "fbb16b555618382a",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim De Chant",
+      "original_title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "original_text": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "published_at": "2026-12-28T14:04:00+00:00",
+      "title_zh": "Energy storage had a big 2026. Its future looks even brighter.",
+      "summary_zh": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_media"
       ]
     },
     {
@@ -1052,6 +1341,23 @@
       "importance": 3,
       "tags": [
         "tech_community"
+      ]
+    },
+    {
+      "id": "abcee1bbffa8b241",
+      "source_name": "Codex 额度重置 & Tibo (@thsottiaux) 动态追踪",
+      "source_type": "twitter_tracker",
+      "author": "Codex 额度重置 & Tibo (@thsottiaux) 动态追踪",
+      "original_title": "OpenAI Gives Codex Users Another Usage Reset During the Holidays - WinCentral",
+      "original_text": "OpenAI Gives Codex Users Another Usage Reset During the Holidays WinCentral",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yLXFKdmM1cVVEbGJWOGoyRkc0Y0dMX1QzdVk0alpCVmYyYU9HX3RYSU9vVzNjRVVhWE5qMzl0STZyUEtVMnRMaXZYeEVwMjRPNHJ6c3puMjFaV2EzUWsybi1vWmQzektEekE4NzhibVVEYjgyb2pWZzlfS0M?oc=5",
+      "published_at": "2026-12-27T10:19:56+00:00",
+      "title_zh": "OpenAI Gives Codex Users Another Usage Reset During the Holidays - WinCentral",
+      "summary_zh": "OpenAI Gives Codex Users Another Usage Reset During the Holidays WinCentral",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "twitter_tracker"
       ]
     },
     {
@@ -4805,312 +5111,6 @@
       "published_at": "2026-12-22T16:53:20+00:00",
       "title_zh": "You probably want to train your own decision model",
       "summary_zh": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/ Comments URL: https://news.ycombinator.com/item?id=51009503 Points: 25 # Comments: 3",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "4f28525cabac4d26",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Sarah Perez",
-      "original_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "original_text": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "published_at": "2026-12-22T16:41:50+00:00",
-      "title_zh": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary_zh": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "8b85a7d8c2ae724f",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Aisha Malik",
-      "original_title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "original_text": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "published_at": "2026-12-22T16:36:21+00:00",
-      "title_zh": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "summary_zh": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "category": "财经市场",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "b30b6ce59cbee2d1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "mooreds",
-      "original_title": "W3C Security incident of 19–20 December 2026",
-      "original_text": "Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/ Comments URL: https://news.ycombinator.com/item?id=51009012 Points: 47 # Comments: 8",
-      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
-      "published_at": "2026-12-22T16:23:26+00:00",
-      "title_zh": "W3C Security incident of 19–20 December 2026",
-      "summary_zh": "Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/ Comments URL: https://news.ycombinator.com/item?id=51009012 Points: 47 # Comments: 8",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3e5bf4c21d6822ce",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "notfried",
-      "original_title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "original_text": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 653 # Comments: 126",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "published_at": "2026-12-22T15:58:09+00:00",
-      "title_zh": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary_zh": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 653 # Comments: 126",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3550aa63d085b8ed",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ricobecks",
-      "original_title": "Show HN: Native macOS Immich App",
-      "original_text": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free. Comments URL: https://news.ycombinator.com/item?id=51008514 Points: 50 # Comments: 17",
-      "url": "https://semblense.ricobeck.de",
-      "published_at": "2026-12-22T15:53:08+00:00",
-      "title_zh": "Show HN: Native macOS Immich App",
-      "summary_zh": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFl",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "83f1cdf14155f95e",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Sarah Perez",
-      "original_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "original_text": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "published_at": "2026-12-22T15:45:15+00:00",
-      "title_zh": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary_zh": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "9b477168eaddfa08",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Lucas Ropek",
-      "original_title": "Are we in the middle of the next crypto war?",
-      "original_text": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "title_zh": "Are we in the middle of the next crypto war?",
-      "summary_zh": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "9977487bdcb96aca",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Topfi",
-      "original_title": "Endometriosis: A cancer-like phenomenon",
-      "original_text": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 363 # Comments: 101",
-      "url": "https://www.intechopen.com/chapters/1241764",
-      "published_at": "2026-12-22T14:08:25+00:00",
-      "title_zh": "Endometriosis: A cancer-like phenomenon",
-      "summary_zh": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 363 # Comments: 101",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f374f4b3cc7ab385",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "prototo3",
-      "original_title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-      "original_text": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Inspiration: years ago here on HN I found lofiatc.com which played lofi music with live air traffic control audio. It shut down over audio stream licensing issues. It was an interesting idea that I wanted to revive. It was difficult to find live voice streams that are calm enough not to distract and can also be licensed. I'm based in the UK where restreaming radio not meant for you can also be a legal offence. I looked at airport, police, marine and taxi radio and tried computer-generated voices before settling on NASA's recordings. During Apollo 11 NASA recorded Mission Control's internal voice channels on tapes. The University of Texas at Dallas digitised them and they're available on the Internet Archive. I took some of these recordings and cut them into short clips, using Silero VAD to find the speech and Whisper to transcribe it, both running locally on my macbook. I also removed some of the hum and buzz, dropped a tape with lots of echo and filtered out clips where someone is ",
-      "url": "https://apollo.rokas.dev/",
-      "published_at": "2026-12-22T14:07:34+00:00",
-      "title_zh": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-      "summary_zh": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Inspiration: year",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3df0162a4f68cdb9",
-      "source_name": "Google DeepMind Blog",
-      "source_type": "ai_official",
-      "author": "Google DeepMind Blog",
-      "original_title": "Bringing real-time security oversight to AI agents",
-      "original_text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "title_zh": "Bringing real-time security oversight to AI agents",
-      "summary_zh": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "8b2808fad620a8ee",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "jgoyvaerts",
-      "original_title": "Linux on Apple Silicon M1-M6",
-      "original_text": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 532 # Comments: 409",
-      "url": "https://aurorasilicon.org/",
-      "published_at": "2026-12-22T13:38:26+00:00",
-      "title_zh": "Linux on Apple Silicon M1-M6",
-      "summary_zh": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 532 # Comments: 409",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ce8c7d3966ac64f3",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "trelane",
-      "original_title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "original_text": "Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 115 # Comments: 50",
-      "url": "https://lwn.net/Articles/1115634/",
-      "published_at": "2026-12-22T13:37:05+00:00",
-      "title_zh": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "summary_zh": "Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 115 # Comments: 50",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "fd11a2c641581e40",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Jagmeet Singh",
-      "original_title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "original_text": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "title_zh": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary_zh": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "bcb138e2775990be",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "An update on OpenAI’s approach to safety cases",
-      "original_text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "title_zh": "An update on OpenAI’s approach to safety cases",
-      "summary_zh": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "bbeb9d3e7e9824ce",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "bearbin",
-      "original_title": "A Language Model Built by Hand",
-      "original_text": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 84 # Comments: 30",
-      "url": "https://www.vals.ai/research/hand-built-language-model",
-      "published_at": "2026-12-22T11:50:33+00:00",
-      "title_zh": "A Language Model Built by Hand",
-      "summary_zh": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 84 # Comments: 30",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7968179aa1bb1178",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "n03dic0de3",
-      "original_title": "Bosch launches official heat pump APIs for local and remote access",
-      "original_text": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 355 # Comments: 189",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "published_at": "2026-12-22T11:36:06+00:00",
-      "title_zh": "Bosch launches official heat pump APIs for local and remote access",
-      "summary_zh": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 355 # Comments: 189",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d91850ef58e028f1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "xlii",
-      "original_title": "A Little Gift: Inboxctl",
-      "original_text": "Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 106 # Comments: 49",
-      "url": "https://xlii.space/eng/little-gift-inboxctl/",
-      "published_at": "2026-12-22T10:27:33+00:00",
-      "title_zh": "A Little Gift: Inboxctl",
-      "summary_zh": "Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 106 # Comments: 49",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2fff01a0f22d1059",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "pif",
-      "original_title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "original_text": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1148 # Comments: 496",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "published_at": "2026-12-22T09:36:14+00:00",
-      "title_zh": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary_zh": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1148 # Comments: 496",
       "category": "AI 前沿",
       "importance": 3,
       "tags": [
