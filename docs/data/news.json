@@ -10,9 +10,434 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-29T06:24:58.353140+00:00",
+  "updated_at": "2026-12-29T19:44:01.376975+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "65e806f1b8b8096f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "slyrus",
+      "original_title": "SBCL 2.7.0 Released",
+      "original_text": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 22 # Comments: 1",
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "published_at": "2026-12-29T19:14:39+00:00",
+      "title_zh": "SBCL 2.7.0 Released",
+      "summary_zh": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 22 # Comments: 1",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "cd3407422f2cfcd4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "atleastoptimal",
+      "original_title": "Ask HN: What is the end game of AI?",
+      "original_text": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done by AI? I can't imagine most humans would feel safe in a world where they are completely useless. Do you think OpenAI and Anthropic will stop AI development before this point? Comments URL: https://news.ycombinator.com/item?id=51108165 Points: 16 # Comments: 25",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "published_at": "2026-12-29T18:59:30+00:00",
+      "title_zh": "Ask HN: What is the end game of AI?",
+      "summary_zh": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they d",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4783c1ecd888375c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "taubek",
+      "original_title": "Discovery of radio emission from the exoplanet β Pictoris b",
+      "original_text": "Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 12 # Comments: 1",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "published_at": "2026-12-29T18:48:53+00:00",
+      "title_zh": "Discovery of radio emission from the exoplanet β Pictoris b",
+      "summary_zh": "Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 12 # Comments: 1",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5beb61376063bf87",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jpmcb",
+      "original_title": "The great de-skilling of tech workers",
+      "original_text": "Article URL: https://johncodes.com/archive/2026/12-29-im-angry/ Comments URL: https://news.ycombinator.com/item?id=51107861 Points: 35 # Comments: 26",
+      "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+      "published_at": "2026-12-29T18:35:58+00:00",
+      "title_zh": "The great de-skilling of tech workers",
+      "summary_zh": "Article URL: https://johncodes.com/archive/2026/12-29-im-angry/ Comments URL: https://news.ycombinator.com/item?id=51107861 Points: 35 # Comments: 26",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ce2ffe5e2601e0ab",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "arlogilbert",
+      "original_title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "original_text": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 145 # Comments: 61",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "published_at": "2026-12-29T18:35:08+00:00",
+      "title_zh": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "summary_zh": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 145 # Comments: 61",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "1b9811ce9cf28471",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "kpdyer",
+      "original_title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "original_text": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 56 # Comments: 9",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "published_at": "2026-12-29T17:38:47+00:00",
+      "title_zh": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "summary_zh": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 56 # Comments: 9",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b632104c08e37fb8",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "plurby",
+      "original_title": "Europe's Electricity, Live",
+      "original_text": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 273 # Comments: 80",
+      "url": "https://380kv.eu/",
+      "published_at": "2026-12-29T16:56:17+00:00",
+      "title_zh": "Europe's Electricity, Live",
+      "summary_zh": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 273 # Comments: 80",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4f43ad56ef6437ae",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "giuliomagnifico",
+      "original_title": "TSMC is looking to raise prices by 5% to 10% next year",
+      "original_text": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ Comments URL: https://news.ycombinator.com/item?id=51106320 Points: 61 # Comments: 15",
+      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+      "published_at": "2026-12-29T16:49:53+00:00",
+      "title_zh": "TSMC is looking to raise prices by 5% to 10% next year",
+      "summary_zh": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ Comments URL: https://news.ycombinator.com/item?id=51106320 Points: 61 # Comments: 15",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b0c49d2403a8341e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mikemo88",
+      "original_title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "original_text": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 24 # Comments: 0",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published_at": "2026-12-29T16:35:56+00:00",
+      "title_zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary_zh": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 24 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "40ca5041fcdd22ae",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "freelaptops",
+      "original_title": "Building language models from scratch [video]",
+      "original_text": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 141 # Comments: 13",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "published_at": "2026-12-29T16:30:26+00:00",
+      "title_zh": "Building language models from scratch [video]",
+      "summary_zh": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 141 # Comments: 13",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "69d3ac50a28095ea",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim De Chant",
+      "original_title": "Why nuclear startups are supersizing their small modular reactors",
+      "original_text": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "published_at": "2026-12-29T16:17:00+00:00",
+      "title_zh": "Why nuclear startups are supersizing their small modular reactors",
+      "summary_zh": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "aad043bb759cf287",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "so-cal-schemer",
+      "original_title": "F/OSS Comics #18: The Birth of 386BSD",
+      "original_text": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ Comments URL: https://news.ycombinator.com/item?id=51105800 Points: 48 # Comments: 6",
+      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+      "published_at": "2026-12-29T16:15:51+00:00",
+      "title_zh": "F/OSS Comics #18: The Birth of 386BSD",
+      "summary_zh": "Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/ Comments URL: https://news.ycombinator.com/item?id=51105800 Points: 48 # Comments: 6",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "21022bb6a336fa50",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Marina Temkin",
+      "original_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "original_text": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "title_zh": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary_zh": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "7fe297aeb7809d88",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "title_zh": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them s",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "73172ccdfa3cb974",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "CostasSarantino",
+      "original_title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "original_text": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 290 # Comments: 73",
+      "url": "https://github.com/simeronAI/marlin",
+      "published_at": "2026-12-29T15:45:09+00:00",
+      "title_zh": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary_zh": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 290 # Comments: 73",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "9029bbdd3760f7fe",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Rebecca Bellan",
+      "original_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "original_text": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published_at": "2026-12-29T15:45:00+00:00",
+      "title_zh": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary_zh": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "3ac32d9c5176c3f3",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "leephillips",
+      "original_title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "original_text": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 202 # Comments: 152",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "published_at": "2026-12-29T15:20:13+00:00",
+      "title_zh": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "summary_zh": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 202 # Comments: 152",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "eb2eba8916547a8f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "isoprophlex",
+      "original_title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "original_text": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907 Points: 146 # Comments: 21",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "published_at": "2026-12-29T15:18:47+00:00",
+      "title_zh": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "summary_zh": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907 Points: 146 # Comments: 21",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "64a5817d4bf00814",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "original_text": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "title_zh": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "summary_zh": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "014fff1eb78e78fd",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "saretup",
+      "original_title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "original_text": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output. You can try both models on our website (processes the audio on your own device, no telemetry). This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days! We'd love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impres",
+      "url": "https://kantiai.com/",
+      "published_at": "2026-12-29T14:34:56+00:00",
+      "title_zh": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "summary_zh": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e37a7ef576f08852",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "cainxinth",
+      "original_title": "1700 rave tapes uploaded to the Internet Archive",
+      "original_text": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 166 # Comments: 54",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "published_at": "2026-12-29T14:34:50+00:00",
+      "title_zh": "1700 rave tapes uploaded to the Internet Archive",
+      "summary_zh": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 166 # Comments: 54",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "96e2a92300be6b9e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mudil",
+      "original_title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "original_text": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 696 # Comments: 303",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "published_at": "2026-12-29T14:26:54+00:00",
+      "title_zh": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "summary_zh": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 696 # Comments: 303",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "06faff96d109c16e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "acossta",
+      "original_title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "original_text": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1135 # Comments: 596",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "published_at": "2026-12-29T14:16:35+00:00",
+      "title_zh": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "summary_zh": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1135 # Comments: 596",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "03065ba63c12c470",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "eab-",
+      "original_title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "original_text": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 219 # Comments: 152",
+      "url": "https://github.com/constantterm/gln",
+      "published_at": "2026-12-29T11:58:22+00:00",
+      "title_zh": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "summary_zh": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 219 # Comments: 152",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fe7b3f1f8ddcde5e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "g0xA52A2A",
+      "original_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "original_text": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 601 # Comments: 341",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "published_at": "2026-12-29T11:37:46+00:00",
+      "title_zh": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary_zh": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 601 # Comme",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "5ddd9300c44123cb",
       "source_name": "Hacker News Frontpage",
@@ -4687,431 +5112,6 @@
       "title_zh": "Clint Eastwood Dead at 96",
       "summary_zh": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 395 # Comments: 98",
       "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b7b693c1c33deee0",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "aragilar",
-      "original_title": "2027 will be a pivotal year for Rust",
-      "original_text": "Article URL: https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/ Comments URL: https://news.ycombinator.com/item?id=51016989 Points: 35 # Comments: 15",
-      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
-      "published_at": "2026-12-23T01:28:56+00:00",
-      "title_zh": "2027 will be a pivotal year for Rust",
-      "summary_zh": "Article URL: https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/ Comments URL: https://news.ycombinator.com/item?id=51016989 Points: 35 # Comments: 15",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "24379e809b45e000",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Gronnfalk",
-      "original_title": "Tiny Hat Linux – the new distro for old computers",
-      "original_text": "Article URL: https://github.com/xyproto/tinyhat Comments URL: https://news.ycombinator.com/item?id=51016887 Points: 46 # Comments: 15",
-      "url": "https://github.com/xyproto/tinyhat",
-      "published_at": "2026-12-23T01:16:36+00:00",
-      "title_zh": "Tiny Hat Linux – the new distro for old computers",
-      "summary_zh": "Article URL: https://github.com/xyproto/tinyhat Comments URL: https://news.ycombinator.com/item?id=51016887 Points: 46 # Comments: 15",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "4a827bcadd8a6edf",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "brushfoot",
-      "original_title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "original_text": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 292 # Comments: 29",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "published_at": "2026-12-23T00:28:03+00:00",
-      "title_zh": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary_zh": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/2026120822",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f44b85b2e300cc74",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "unpredict",
-      "original_title": "A woman who mapped the moon",
-      "original_text": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 80 # Comments: 4",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "published_at": "2026-12-23T00:08:06+00:00",
-      "title_zh": "A woman who mapped the moon",
-      "summary_zh": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 80 # Comments: 4",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2f003fd780ffc974",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "flimp",
-      "original_title": "I love you, William Morris",
-      "original_text": "Article URL: https://www.deadlanguagesociety.com/p/i-love-you-william-morris Comments URL: https://news.ycombinator.com/item?id=51016158 Points: 43 # Comments: 5",
-      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "published_at": "2026-12-23T00:06:52+00:00",
-      "title_zh": "I love you, William Morris",
-      "summary_zh": "Article URL: https://www.deadlanguagesociety.com/p/i-love-you-william-morris Comments URL: https://news.ycombinator.com/item?id=51016158 Points: 43 # Comments: 5",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "4fab33da78714cc2",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "A Sonnet for Another Machine",
-      "original_text": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "title_zh": "A Sonnet for Another Machine",
-      "summary_zh": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "7c825765ca7384c2",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "Animating worlds",
-      "original_text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "url": "https://openai.com/index/animating-worlds",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "title_zh": "Animating worlds",
-      "summary_zh": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "17f9cbb0bb294e74",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ENadyr",
-      "original_title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "original_text": "Article URL: https://tellviolet.com/ Comments URL: https://news.ycombinator.com/item?id=51015197 Points: 102 # Comments: 49",
-      "url": "https://tellviolet.com/",
-      "published_at": "2026-12-22T22:48:24+00:00",
-      "title_zh": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "summary_zh": "Article URL: https://tellviolet.com/ Comments URL: https://news.ycombinator.com/item?id=51015197 Points: 102 # Comments: 49",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "19e67a7be94f9813",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "perks_12",
-      "original_title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "original_text": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 217 # Comments: 49",
-      "url": "https://mistral.ai/pricing/",
-      "published_at": "2026-12-22T22:02:33+00:00",
-      "title_zh": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "summary_zh": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 217 # Comments: 49",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "987c36a05f557028",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tosh",
-      "original_title": "BOOX Picco",
-      "original_text": "Article URL: https://shop.boox.com/products/picco Comments URL: https://news.ycombinator.com/item?id=51014069 Points: 99 # Comments: 72",
-      "url": "https://shop.boox.com/products/picco",
-      "published_at": "2026-12-22T21:37:04+00:00",
-      "title_zh": "BOOX Picco",
-      "summary_zh": "Article URL: https://shop.boox.com/products/picco Comments URL: https://news.ycombinator.com/item?id=51014069 Points: 99 # Comments: 72",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d65a5b447cc5d71c",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Sarah Perez",
-      "original_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "original_text": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "published_at": "2026-12-22T21:13:30+00:00",
-      "title_zh": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary_zh": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "5ba9d45ee51988b7",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Amanda Silberling",
-      "original_title": "AI agents are asking questions about their consciousness",
-      "original_text": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "published_at": "2026-12-22T20:43:51+00:00",
-      "title_zh": "AI agents are asking questions about their consciousness",
-      "summary_zh": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "f18b22b215bb0ed7",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "closetheloopdev",
-      "original_title": "The Blood programming language",
-      "original_text": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 397 # Comments: 198",
-      "url": "https://github.com/anomalyco/blood",
-      "published_at": "2026-12-22T20:37:35+00:00",
-      "title_zh": "The Blood programming language",
-      "summary_zh": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 397 # Comments: 198",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0f2bafe3b2d017af",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Seattle3503",
-      "original_title": "OpenRouter Introduces \"Verified ZDR\"",
-      "original_text": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 412 # Comments: 186",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "published_at": "2026-12-22T20:33:31+00:00",
-      "title_zh": "OpenRouter Introduces \"Verified ZDR\"",
-      "summary_zh": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 412 # Comments: 186",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "6e7783f34ffab886",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Tim Fernholz",
-      "original_title": "SpaceX recovered Starship and its booster together for the first time",
-      "original_text": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "published_at": "2026-12-22T20:30:12+00:00",
-      "title_zh": "SpaceX recovered Starship and its booster together for the first time",
-      "summary_zh": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "01ea37c2462996ba",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "madars",
-      "original_title": "Anthropic's Crypto-Notes",
-      "original_text": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 183 # Comments: 70",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "published_at": "2026-12-22T19:56:29+00:00",
-      "title_zh": "Anthropic's Crypto-Notes",
-      "summary_zh": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 183 # Comments: 70",
-      "category": "财经市场",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3dfee51dbd73b060",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "xnx",
-      "original_title": "Google got Gemini back to the frontier",
-      "original_text": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 330 # Comments: 140",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "published_at": "2026-12-22T19:47:35+00:00",
-      "title_zh": "Google got Gemini back to the frontier",
-      "summary_zh": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 330 # Comments: 140",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "485b3725f878d0a2",
-      "source_name": "OpenAI News",
-      "source_type": "ai_official",
-      "author": "OpenAI News",
-      "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "original_text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published_at": "2026-12-22T19:00:00+00:00",
-      "title_zh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary_zh": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "ai_official"
-      ]
-    },
-    {
-      "id": "3923293acab2373b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "iamdamian",
-      "original_title": "Ask HN: Are you going to stop using Claude at work?",
-      "original_text": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for yourself, are you planning to try this out, too? Comments URL: https://news.ycombinator.com/item?id=51010756 Points: 26 # Comments: 5",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "published_at": "2026-12-22T18:13:58+00:00",
-      "title_zh": "Ask HN: Are you going to stop using Claude at work?",
-      "summary_zh": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a1ed668666224b36",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "mushstory",
-      "original_title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
-      "original_text": "Article URL: https://japannews.yomiuri.co.jp/business/companies/20261211-363556/ Comments URL: https://news.ycombinator.com/item?id=51010736 Points: 31 # Comments: 2",
-      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
-      "published_at": "2026-12-22T18:13:00+00:00",
-      "title_zh": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
-      "summary_zh": "Article URL: https://japannews.yomiuri.co.jp/business/companies/20261211-363556/ Comments URL: https://news.ycombinator.com/item?id=51010736 Points: 31 # Comments: 2",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "19380a840a97e1a8",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "garygitton",
-      "original_title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "original_text": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 111 # Comments: 42",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "published_at": "2026-12-22T17:56:45+00:00",
-      "title_zh": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "summary_zh": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 111 # Comments: 42",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "c020e87acbf16509",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "mr-karan",
-      "original_title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
-      "original_text": "Article URL: https://github.com/mr-karan/paraph Comments URL: https://news.ycombinator.com/item?id=51010129 Points: 13 # Comments: 0",
-      "url": "https://github.com/mr-karan/paraph",
-      "published_at": "2026-12-22T17:33:23+00:00",
-      "title_zh": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
-      "summary_zh": "Article URL: https://github.com/mr-karan/paraph Comments URL: https://news.ycombinator.com/item?id=51010129 Points: 13 # Comments: 0",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "679a6df9f788a238",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "borisjabes",
-      "original_title": "Claude Opus 5.6 requires data retention by default",
-      "original_text": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 338 # Comments: 181",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "published_at": "2026-12-22T17:21:32+00:00",
-      "title_zh": "Claude Opus 5.6 requires data retention by default",
-      "summary_zh": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 338 # Comments: 181",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2d4228406d3d1017",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Kirsten Korosec",
-      "original_title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "original_text": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "published_at": "2026-12-22T17:21:13+00:00",
-      "title_zh": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "summary_zh": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "e29447ae86313301",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "joshsny",
-      "original_title": "You probably want to train your own decision model",
-      "original_text": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/ Comments URL: https://news.ycombinator.com/item?id=51009503 Points: 25 # Comments: 3",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "published_at": "2026-12-22T16:53:20+00:00",
-      "title_zh": "You probably want to train your own decision model",
-      "summary_zh": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/ Comments URL: https://news.ycombinator.com/item?id=51009503 Points: 25 # Comments: 3",
-      "category": "AI 前沿",
       "importance": 3,
       "tags": [
         "tech_community"
