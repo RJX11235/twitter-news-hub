@@ -10,9 +10,434 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-30T05:30:33.419406+00:00",
+  "updated_at": "2026-12-30T23:39:13.546844+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "ca309eaf5bf30e93",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "xena",
+      "original_title": "How to Install Anubis on SteamOS",
+      "original_text": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 16 # Comments: 5",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "published_at": "2026-12-30T23:00:52+00:00",
+      "title_zh": "How to Install Anubis on SteamOS",
+      "summary_zh": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 16 # Comments: 5",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d9ac41e2894b8671",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "generichuman",
+      "original_title": "A Forge for Fossil Repositories",
+      "original_text": "Article URL: https://zeitforge.app/r/dmestas/quarry Comments URL: https://news.ycombinator.com/item?id=51125759 Points: 4 # Comments: 0",
+      "url": "https://zeitforge.app/r/dmestas/quarry",
+      "published_at": "2026-12-30T22:50:20+00:00",
+      "title_zh": "A Forge for Fossil Repositories",
+      "summary_zh": "Article URL: https://zeitforge.app/r/dmestas/quarry Comments URL: https://news.ycombinator.com/item?id=51125759 Points: 4 # Comments: 0",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3f5565af2f0afc73",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jacobedawson",
+      "original_title": "NIST – Cryptographic Algorithm Transitions",
+      "original_text": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 89 # Comments: 14",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "published_at": "2026-12-30T22:47:32+00:00",
+      "title_zh": "NIST – Cryptographic Algorithm Transitions",
+      "summary_zh": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 89 # Comments: 14",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2cf167d943c9f666",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "stinger",
+      "original_title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "original_text": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 26 # Comments: 3",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "published_at": "2026-12-30T22:34:47+00:00",
+      "title_zh": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "summary_zh": "Article URL: https://arxiv.org/abs/2612.40127 Comments URL: https://news.ycombinator.com/item?id=51125566 Points: 26 # Comments: 3",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "881f8bf01ad22c3c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ledoge",
+      "original_title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "original_text": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 93 # Comments: 23",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "published_at": "2026-12-30T22:10:02+00:00",
+      "title_zh": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "summary_zh": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=5112",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "57a598dafedce850",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "nickdrozd",
+      "original_title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "original_text": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 48 # Comments: 8",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "published_at": "2026-12-30T22:09:49+00:00",
+      "title_zh": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "summary_zh": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 48 # Comments: 8",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "44fd8f1a3ada9b42",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "upofadown",
+      "original_title": "Cryptography's Main-Character-Syndrome Problem",
+      "original_text": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 81 # Comments: 14",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "published_at": "2026-12-30T21:55:29+00:00",
+      "title_zh": "Cryptography's Main-Character-Syndrome Problem",
+      "summary_zh": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 81 # Comments: 14",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "9c1358610e1ab2b2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "surplus2889",
+      "original_title": "AI is taking away my vacation",
+      "original_text": "Article URL: https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation Comments URL: https://news.ycombinator.com/item?id=51125001 Points: 7 # Comments: 0",
+      "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+      "published_at": "2026-12-30T21:55:23+00:00",
+      "title_zh": "AI is taking away my vacation",
+      "summary_zh": "Article URL: https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation Comments URL: https://news.ycombinator.com/item?id=51125001 Points: 7 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5caebb96f7eb1f69",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "speckx",
+      "original_title": "RSS is the best social media network/platform/protocol, here's why",
+      "original_text": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 255 # Comments: 90",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "published_at": "2026-12-30T20:12:23+00:00",
+      "title_zh": "RSS is the best social media network/platform/protocol, here's why",
+      "summary_zh": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 255 # Comments: 90",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "22deb240acba595a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Rezo",
+      "original_title": "Terminal Graphics Kit",
+      "original_text": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 72 # Comments: 38",
+      "url": "https://www.tgk.dev/",
+      "published_at": "2026-12-30T19:51:05+00:00",
+      "title_zh": "Terminal Graphics Kit",
+      "summary_zh": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 72 # Comments: 38",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "80d297eeeea26eae",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Immediate-Paper",
+      "original_title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "original_text": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 72 # Comments: 49",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "published_at": "2026-12-30T19:38:51+00:00",
+      "title_zh": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "summary_zh": "Article URL: https://massr.net/maths/two-synthetic-rh/ Comments URL: https://news.ycombinator.com/item?id=51123175 Points: 72 # Comments: 49",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e0e7eced28e0b000",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "NaOH",
+      "original_title": "Past Imperfect: The art of telling the full story",
+      "original_text": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 33 # Comments: 5",
+      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+      "published_at": "2026-12-30T19:22:42+00:00",
+      "title_zh": "Past Imperfect: The art of telling the full story",
+      "summary_zh": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect Comments URL: https://news.ycombinator.com/item?id=51122943 Points: 33 # Comments: 5",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b374323a084a770c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jjeremycai",
+      "original_title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "original_text": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 47 # Comments: 24",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "published_at": "2026-12-30T19:16:35+00:00",
+      "title_zh": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "summary_zh": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing Comments URL: https://news.ycombinator.com/item?id=51122864 Points: 47 # Comments: 24",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2215a6659f921c20",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "firefax",
+      "original_title": "My Dinner with Rasputin (1924)",
+      "original_text": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 45 # Comments: 15",
+      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "published_at": "2026-12-30T19:16:23+00:00",
+      "title_zh": "My Dinner with Rasputin (1924)",
+      "summary_zh": "Article URL: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/ Comments URL: https://news.ycombinator.com/item?id=51122861 Points: 45 # Comments: 15",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e99a934675ab7b13",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "herokaizer",
+      "original_title": "Ask HN: Which Linux distros are your favs?",
+      "original_text": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinator.com/item?id=51122670 Points: 58 # Comments: 111",
+      "url": "https://news.ycombinator.com/item?id=51122670",
+      "published_at": "2026-12-30T19:03:14+00:00",
+      "title_zh": "Ask HN: Which Linux distros are your favs?",
+      "summary_zh": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinator.com/item?id=511226",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d67d72da1e035c40",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "Is Kalshi stacked against the little guy?",
+      "original_text": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "published_at": "2026-12-30T18:49:46+00:00",
+      "title_zh": "Is Kalshi stacked against the little guy?",
+      "summary_zh": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "028844dfbec70cd4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "privacyishuman",
+      "original_title": "Withings' reverses banning GrapheneOS after pressure",
+      "original_text": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 206 # Comments: 57",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "published_at": "2026-12-30T17:30:17+00:00",
+      "title_zh": "Withings' reverses banning GrapheneOS after pressure",
+      "summary_zh": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 206 # Comments: 57",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "dad85e551b979693",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "speckx",
+      "original_title": "Down the USB-C rabbit hole",
+      "original_text": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 271 # Comments: 165",
+      "url": "https://chuck.is/usb-c/",
+      "published_at": "2026-12-30T17:21:28+00:00",
+      "title_zh": "Down the USB-C rabbit hole",
+      "summary_zh": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 271 # Comments: 165",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3ca67f596e0ba316",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Zack Whittaker",
+      "original_title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "original_text": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "published_at": "2026-12-30T17:05:00+00:00",
+      "title_zh": "The worst hacks, breaches, and cyberattacks of 2026",
+      "summary_zh": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "14b6e0c5af3e65e4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "frabjoused",
+      "original_title": "Ladybird is now available for Windows",
+      "original_text": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 815 # Comments: 408",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "published_at": "2026-12-30T16:50:14+00:00",
+      "title_zh": "Ladybird is now available for Windows",
+      "summary_zh": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 815 # Comments: 408",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7d03cb4f98bd95b8",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim De Chant",
+      "original_title": "Geothermal promises to start reshaping the grid in 2027",
+      "original_text": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "published_at": "2026-12-30T16:45:00+00:00",
+      "title_zh": "Geothermal promises to start reshaping the grid in 2027",
+      "summary_zh": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "28164b2aad8fdf2c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jonathanhuang",
+      "original_title": "How LLMs work, an intuitive and visual guide",
+      "original_text": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 626 # Comments: 132",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "published_at": "2026-12-30T16:38:29+00:00",
+      "title_zh": "How LLMs work, an intuitive and visual guide",
+      "summary_zh": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 626 # Comments: 132",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0c33e5b94be3f50e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "idempotent_",
+      "original_title": "Shrooms.md – recreational drugs for your agent",
+      "original_text": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 340 # Comments: 112",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "published_at": "2026-12-30T16:34:35+00:00",
+      "title_zh": "Shrooms.md – recreational drugs for your agent",
+      "summary_zh": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 340 # Comments: 112",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8fae897d2c03e4c0",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Aisha Malik",
+      "original_title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "original_text": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "published_at": "2026-12-30T15:43:18+00:00",
+      "title_zh": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "summary_zh": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "abdceff32b3e1f27",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Amanda Silberling",
+      "original_title": "How to get the AI pop-ups in your Google Docs to go away",
+      "original_text": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "title_zh": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary_zh": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
     {
       "id": "0706c566f5cbd20f",
       "source_name": "arXiv cs.AI",
@@ -4687,431 +5112,6 @@
       "title_zh": "He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them",
       "summary_zh": "Article URL: https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html Comments URL: https://news.ycombinator.com/item?id=51030004 Points: 7 # Comments: 3",
       "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e9de73f7f78de208",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Amanda Silberling",
-      "original_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "original_text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "published_at": "2026-12-23T22:19:38+00:00",
-      "title_zh": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary_zh": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "14495c52327b182b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Sean-Der",
-      "original_title": "The Tragedy of WebRTC",
-      "original_text": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 90 # Comments: 30",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "published_at": "2026-12-23T22:12:22+00:00",
-      "title_zh": "The Tragedy of WebRTC",
-      "summary_zh": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 90 # Comments: 30",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "be52b66e0841db04",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "mavelikara",
-      "original_title": "Ironies of Automation [pdf] (1983)",
-      "original_text": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 65 # Comments: 6",
-      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "published_at": "2026-12-23T21:53:41+00:00",
-      "title_zh": "Ironies of Automation [pdf] (1983)",
-      "summary_zh": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 65 # Comments: 6",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "657174f8e1c9f0f7",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "pavel_lishin",
-      "original_title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "original_text": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 164 # Comments: 90",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "published_at": "2026-12-23T21:18:15+00:00",
-      "title_zh": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "summary_zh": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 164 # Comments: 90",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b103c4782dfb7087",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "theoslater",
-      "original_title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-      "original_text": "Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha testing. It is still very young and bugs will be found, but it has gained 300+ stars on github and has been granted by ChatGPT for OSS. It is powered by ladybird, not chromium, gecko or webkit so it is a genuinely new browser ontop of a new browser engine. Definitely worth checking out! https://github.com/obliqueco/elaris https://x.com/theo_slat/status/2135454237685633524 Comments URL: https://news.ycombinator.com/item?id=51029005 Points: 6 # Comments: 0",
-      "url": "https://www.elarisbrowser.com/",
-      "published_at": "2026-12-23T21:16:35+00:00",
-      "title_zh": "Show HN: Elaris – A UX focused browser powered by Ladybird",
-      "summary_zh": "Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha testing. It is still very young and bugs",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7a6cbe46c792329a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "PaulHoule",
-      "original_title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "original_text": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 96 # Comments: 37",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "published_at": "2026-12-23T21:04:41+00:00",
-      "title_zh": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "summary_zh": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 96 # Comments: 37",
-      "category": "学术科研",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "db84bb34457cc84e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "todsacerdoti",
-      "original_title": "Paged Out Issue #10 [pdf]",
-      "original_text": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 179 # Comments: 13",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "published_at": "2026-12-23T20:57:30+00:00",
-      "title_zh": "Paged Out Issue #10 [pdf]",
-      "summary_zh": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 179 # Comments: 13",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "fc8f89ffe3474714",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "toomuchtodo",
-      "original_title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "original_text": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 11 # Comments: 2",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "published_at": "2026-12-23T20:50:59+00:00",
-      "title_zh": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "summary_zh": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 11 # Comments: 2",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "16cf5c3a07a6c87f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "yoda7marinated",
-      "original_title": "Ask HN: Books where one page holds what took you years to learn?",
-      "original_text": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it. Comments URL: https://news.ycombinator.com/item?id=51028704 Points: 240 # Comments: 251",
-      "url": "https://news.ycombinator.com/item?id=51028704",
-      "published_at": "2026-12-23T20:49:18+00:00",
-      "title_zh": "Ask HN: Books where one page holds what took you years to learn?",
-      "summary_zh": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure o",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "887ee030255d5970",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "csheehan10",
-      "original_title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "original_text": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 90 # Comments: 15",
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "published_at": "2026-12-23T20:45:35+00:00",
-      "title_zh": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "summary_zh": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 90 # Comments: 15",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "85bbee8419a9f73d",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "gmays",
-      "original_title": "Perplexity for Engineering",
-      "original_text": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 65 # Comments: 30",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "published_at": "2026-12-23T20:41:53+00:00",
-      "title_zh": "Perplexity for Engineering",
-      "summary_zh": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 65 # Comments: 30",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0dd318e1707a535c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "adammiribyan",
-      "original_title": "Show HN: Say Sans – see how English sounds",
-      "original_text": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 11 # Comments: 4",
-      "url": "https://adam.am/saysans/",
-      "published_at": "2026-12-23T20:34:29+00:00",
-      "title_zh": "Show HN: Say Sans – see how English sounds",
-      "summary_zh": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 11 # Comments: 4",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "84126dd3ddb2595a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "hasheddan",
-      "original_title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "original_text": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 156 # Comments: 39",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "published_at": "2026-12-23T20:02:11+00:00",
-      "title_zh": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "summary_zh": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 156 # Comments: 39",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "af2e248fe0dadfbf",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "rtam07",
-      "original_title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "original_text": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 139 # Comments: 74",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "published_at": "2026-12-23T19:56:25+00:00",
-      "title_zh": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary_zh": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 139 # Comments: 74",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b7ce40b51f2cb612",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Aisha Malik",
-      "original_title": "Tesla delivers its first Cybercab to a private customer",
-      "original_text": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "published_at": "2026-12-23T19:27:01+00:00",
-      "title_zh": "Tesla delivers its first Cybercab to a private customer",
-      "summary_zh": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards",
-      "category": "财经市场",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "73063fbc72a50ceb",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "magoghm",
-      "original_title": "The Technobenedictine Way",
-      "original_text": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 91 # Comments: 35",
-      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "published_at": "2026-12-23T19:21:30+00:00",
-      "title_zh": "The Technobenedictine Way",
-      "summary_zh": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 91 # Comments: 35",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "12e8114589503195",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "jorispeeters",
-      "original_title": "Open-source AI backers are organizing for a Washington fight",
-      "original_text": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 9 # Comments: 0",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "published_at": "2026-12-23T19:17:45+00:00",
-      "title_zh": "Open-source AI backers are organizing for a Washington fight",
-      "summary_zh": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 9 # Comments: 0",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d9ac42d61b293b9e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "aragonite",
-      "original_title": "Gorilla Arm Syndrome (2022)",
-      "original_text": "Article URL: https://tiller.fyi/gorilla-arms/ Comments URL: https://news.ycombinator.com/item?id=51027263 Points: 33 # Comments: 11",
-      "url": "https://tiller.fyi/gorilla-arms/",
-      "published_at": "2026-12-23T18:55:20+00:00",
-      "title_zh": "Gorilla Arm Syndrome (2022)",
-      "summary_zh": "Article URL: https://tiller.fyi/gorilla-arms/ Comments URL: https://news.ycombinator.com/item?id=51027263 Points: 33 # Comments: 11",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0b064ee74d93b6c6",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Tim Fernholz",
-      "original_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "original_text": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published_at": "2026-12-23T18:51:10+00:00",
-      "title_zh": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary_zh": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "1cc0345fc45a9f5e",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Zack Whittaker",
-      "original_title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "original_text": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "published_at": "2026-12-23T18:12:10+00:00",
-      "title_zh": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary_zh": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "d6b8edb4c788fba2",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "joynerrjamess",
-      "original_title": "Jobs That AI Will Take over First (Is Yours on the List?)",
-      "original_text": "Article URL: https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/ Comments URL: https://news.ycombinator.com/item?id=51026544 Points: 4 # Comments: 1",
-      "url": "https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/",
-      "published_at": "2026-12-23T18:04:00+00:00",
-      "title_zh": "Jobs That AI Will Take over First (Is Yours on the List?)",
-      "summary_zh": "Article URL: https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/ Comments URL: https://news.ycombinator.com/item?id=51026544 Points: 4 # Comments: 1",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ac00329a4f2ae1d7",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "todsacerdoti",
-      "original_title": "What the hell happened to SkyMall's IP addresses?",
-      "original_text": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 10 # Comments: 0",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "published_at": "2026-12-23T17:58:39+00:00",
-      "title_zh": "What the hell happened to SkyMall's IP addresses?",
-      "summary_zh": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 10 # Comments: 0",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ec8ad015e6b152f1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "hubraumhugo",
-      "original_title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "original_text": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 31 # Comments: 10",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "published_at": "2026-12-23T17:46:50+00:00",
-      "title_zh": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary_zh": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 31 # Comments: 10",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ff6ed301d689f65e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "philipkiely",
-      "original_title": "Inference Engineering for Decision Models",
-      "original_text": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 22 # Comments: 0",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "published_at": "2026-12-23T17:15:15+00:00",
-      "title_zh": "Inference Engineering for Decision Models",
-      "summary_zh": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 22 # Comments: 0",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0f2c02127f8758f3",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "samwho",
-      "original_title": "Shellvetica",
-      "original_text": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 286 # Comments: 56",
-      "url": "https://eieio.games/shellvetica/",
-      "published_at": "2026-12-23T17:13:48+00:00",
-      "title_zh": "Shellvetica",
-      "summary_zh": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 286 # Comments: 56",
-      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
