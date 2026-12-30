@@ -10,9 +10,349 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-29T19:44:01.376975+00:00",
+  "updated_at": "2026-12-30T05:30:33.419406+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "0706c566f5cbd20f",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Gilles Dejaegere",
+      "original_title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "original_text": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neural network trained once on simulated decision makers. It receives the answered questions and returns, in a single evaluation, a posterior probability for each of six methods and a distribution over the parameters of each of them. The simulated decision makers answer with noise, and may be indifferent or unable to compare. The next question can be chosen as the most informative about the method or about its parameters. With chosen questions, the most probable method is the true one for 56% of simulated decision makers after 10 answers and for 80% after 25. These shares are those of the posterior computed by sequential Monte Carlo, which suggests that they are limited by the information in the answers and not by the network. The set of the most probable methods that gathers 80% of the probabi",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "title_zh": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "summary_zh": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "c7e56687eb4353a1",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Yue Zhang, Nhan Nguyen, Radhika Bhargava",
+      "original_title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "original_text": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces. However, these solutions are not deployment friendly in practical applications. The current work employs a three-staged, training-free approach that combines semantic search, cross-encoder reranker and LLM selection, all using the off-the-shelf models. The approach is validated on an internal, real-world enterprise routing dataset (1.2K+ sub-agents) curated from the production traffic at AWS Support. The results demonstrate that the three-stage approach strike balance between routing performance, latency and cost despite its simplicity, elevating the routing performance of the smaller Haiku 4.5 model to Opus 4.8 level with only 10% of the Opus model ",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "title_zh": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "summary_zh": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents i",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "7b9d2c5127e324aa",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Ankur Tomar",
+      "original_title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "original_text": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A run therefore counts as a success only if it followed the SOP. Yet judges are usually validated by how often they agree with benchmark labels, and for procedure benchmarks those labels check only the end state or the final output. In order to close this gap, in this paper we make three contributions. First, we introduce a family of SOP-grounded judges that combine the full SOP with light guidance, a domain-independent seven-rule rubric, and worked examples. Second, we build human-annotated labels for every test run of four public benchmarks, and show that the benchmark label disagrees with them on 23% of our sampled runs. Judges tuned on benchmark labels therefore look best against those labels (81%) but fall to 76% against the human-annotated labels. Third, we map which judge design works",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "title_zh": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "summary_zh": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish succe",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "85dcb6c51803d902",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Abdeljalil Zoubir, Badr Missaoui",
+      "original_title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "original_text": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic features in predicted and native ligands across four wavelet scales without introducing trainable parameters. We prove that this loss can distinguish configurations with identical coordinate and pairwise-distance reconstruction errors. For each model, we selected the checkpoint with the lowest diffusion validation loss from a single training run. The selected checkpoints differed in the number of optimiser updates. Each model generated 100 ligands per pocket for 530 matched pockets from the PDBbind v2020 refined set. Before relaxation, the mean Wasserstein-1 distance between generated and native bond-length distributions decreased from 0.155742 angstroms with DiffSBDD to 0.081435 angstroms with ScattSBDD, a reduction of 47.71% (95% paired bootstrap confidence interval 47.02-48.40%). The corresponding reduction for bond angles was 15.30% (95%",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "title_zh": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "summary_zh": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geome",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "4b69437f4be9384d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "fireflysentinel",
+      "original_title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "original_text": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 24 # Comments: 7",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "published_at": "2026-12-30T04:39:27+00:00",
+      "title_zh": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary_zh": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 24 # Comments: 7",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "acc582800f7e1d95",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "HermanMartinus",
+      "original_title": "I Can't Afford to Quit Facebook",
+      "original_text": "Article URL: https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/ Comments URL: https://news.ycombinator.com/item?id=51114340 Points: 48 # Comments: 41",
+      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "published_at": "2026-12-30T04:23:57+00:00",
+      "title_zh": "I Can't Afford to Quit Facebook",
+      "summary_zh": "Article URL: https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/ Comments URL: https://news.ycombinator.com/item?id=51114340 Points: 48 # Comments: 41",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a1bd44a26ca89f75",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "LelouBil",
+      "original_title": "France's National Assembly website defaced",
+      "original_text": "Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 33 # Comments: 7",
+      "url": "https://www.assemblee-nationale.fr/",
+      "published_at": "2026-12-30T04:01:11+00:00",
+      "title_zh": "France's National Assembly website defaced",
+      "summary_zh": "Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 33 # Comments: 7",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ff4476206bc50de6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "graylien",
+      "original_title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "original_text": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 60 # Comments: 60",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "published_at": "2026-12-30T02:47:06+00:00",
+      "title_zh": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "summary_zh": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 60 # Comments: 60",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "c990b185b83d553e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ykgoon",
+      "original_title": "ChatGPT is not your friend",
+      "original_text": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 150 # Comments: 162",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "published_at": "2026-12-30T01:09:28+00:00",
+      "title_zh": "ChatGPT is not your friend",
+      "summary_zh": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 150 # Comments: 162",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6786eb116754e9ca",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "original_text": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published_at": "2026-12-30T00:02:26+00:00",
+      "title_zh": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary_zh": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "f58461bea72bd68c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "notfried",
+      "original_title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "original_text": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 210 # Comments: 17",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "published_at": "2026-12-29T23:33:38+00:00",
+      "title_zh": "Happy 17th Birthday to Krebsonsecurity.com",
+      "summary_zh": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 210 # Comments: 17",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2db4cf3b9fa8c837",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Zack Whittaker",
+      "original_title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "original_text": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published_at": "2026-12-29T23:23:56+00:00",
+      "title_zh": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary_zh": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "59acb723d8695c5f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "chungusman",
+      "original_title": "Why is everyone making the same game?",
+      "original_text": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 426 # Comments: 290",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "published_at": "2026-12-29T22:09:08+00:00",
+      "title_zh": "Why is everyone making the same game?",
+      "summary_zh": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 426 # Comments: 290",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "7ab920b4c6830913",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "BoppreH",
+      "original_title": "String operations are evil",
+      "original_text": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 129 # Comments: 65",
+      "url": "https://boppreh.com/strings",
+      "published_at": "2026-12-29T21:29:12+00:00",
+      "title_zh": "String operations are evil",
+      "summary_zh": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 129 # Comments: 65",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5f58fa730940db2c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ex-aws-dude",
+      "original_title": "Ask HN: Best short but information dense books?",
+      "original_text": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL: https://news.ycombinator.com/item?id=51109767 Points: 428 # Comments: 325",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "published_at": "2026-12-29T20:50:58+00:00",
+      "title_zh": "Ask HN: Best short but information dense books?",
+      "summary_zh": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of vi",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "93be99a61526971a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "agusnicco",
+      "original_title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "original_text": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 198 # Comments: 32",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "published_at": "2026-12-29T20:17:47+00:00",
+      "title_zh": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "summary_zh": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 198 # Comments: 32",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "aedbdae572fdea41",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Kate Park",
+      "original_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "original_text": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "title_zh": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary_zh": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "f5c6294a910a10fd",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "marklit",
+      "original_title": "5.4M Solar Panels",
+      "original_text": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 98 # Comments: 45",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "published_at": "2026-12-29T20:13:52+00:00",
+      "title_zh": "5.4M Solar Panels",
+      "summary_zh": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 98 # Comments: 45",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "124e652b244193b5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "MrFinch",
+      "original_title": "A 26-year-old glibc bug that gives you root without a password",
+      "original_text": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 921 # Comments: 375",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "published_at": "2026-12-29T20:01:30+00:00",
+      "title_zh": "A 26-year-old glibc bug that gives you root without a password",
+      "summary_zh": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 921 # Comments: 375",
+      "category": "学术科研",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "eda3f939bf9f13e1",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "original_text": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "published_at": "2026-12-29T19:44:30+00:00",
+      "title_zh": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "summary_zh": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
     {
       "id": "65e806f1b8b8096f",
       "source_name": "Hacker News Frontpage",
@@ -25,6 +365,40 @@
       "title_zh": "SBCL 2.7.0 Released",
       "summary_zh": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 22 # Comments: 1",
       "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "64097935d1203ba4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "layer8",
+      "original_title": "We have forgotten that privacy is a means, not a goal [video]",
+      "original_text": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 183 # Comments: 97",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "published_at": "2026-12-29T19:14:09+00:00",
+      "title_zh": "We have forgotten that privacy is a means, not a goal [video]",
+      "summary_zh": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 183 # Comments: 97",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6cbcf37531844852",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "usdogu",
+      "original_title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "original_text": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 146 # Comments: 51",
+      "url": "https://pentester.ca/blog/troomi",
+      "published_at": "2026-12-29T19:11:52+00:00",
+      "title_zh": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "summary_zh": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 146 # Comments: 51",
+      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -110,6 +484,40 @@
       "title_zh": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
       "summary_zh": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 56 # Comments: 9",
       "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b93a9f38358b3470",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "behnamoh",
+      "original_title": "TexFont: A font that typesets LaTeX",
+      "original_text": "Article URL: https://theblazehen.github.io/texfont/ Comments URL: https://news.ycombinator.com/item?id=51106701 Points: 84 # Comments: 13",
+      "url": "https://theblazehen.github.io/texfont/",
+      "published_at": "2026-12-29T17:13:12+00:00",
+      "title_zh": "TexFont: A font that typesets LaTeX",
+      "summary_zh": "Article URL: https://theblazehen.github.io/texfont/ Comments URL: https://news.ycombinator.com/item?id=51106701 Points: 84 # Comments: 13",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "baca2b7d9f90a958",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "giuliomagnifico",
+      "original_title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "original_text": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 243 # Comments: 30",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "published_at": "2026-12-29T17:06:32+00:00",
+      "title_zh": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "summary_zh": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 243 # Comments: 30",
+      "category": "AI 前沿",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -283,6 +691,23 @@
       "importance": 3,
       "tags": [
         "tech_media"
+      ]
+    },
+    {
+      "id": "552c0ae5b98dca62",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "theanonymousone",
+      "original_title": "The next wave of software innovation will come from removing layers",
+      "original_text": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 183 # Comments: 92",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "published_at": "2026-12-29T15:33:56+00:00",
+      "title_zh": "The next wave of software innovation will come from removing layers",
+      "summary_zh": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 183 # Comments: 92",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
       ]
     },
     {
@@ -4686,431 +5111,6 @@
       "published_at": "2026-12-23T17:13:48+00:00",
       "title_zh": "Shellvetica",
       "summary_zh": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 286 # Comments: 56",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "97f29dd5695c59fe",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Sarah Perez",
-      "original_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "original_text": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "published_at": "2026-12-23T16:43:29+00:00",
-      "title_zh": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary_zh": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "e3e6b7a6d6598b9e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "dataking",
-      "original_title": "OSS Scanner: Early results and updates",
-      "original_text": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 33 # Comments: 17",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "published_at": "2026-12-23T16:41:44+00:00",
-      "title_zh": "OSS Scanner: Early results and updates",
-      "summary_zh": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 33 # Comments: 17",
-      "category": "学术科研",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2e16d8eb82605f61",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "solaarphunk",
-      "original_title": "Beating optimized CUDA with ordinary Rust",
-      "original_text": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 132 # Comments: 54",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "published_at": "2026-12-23T16:29:20+00:00",
-      "title_zh": "Beating optimized CUDA with ordinary Rust",
-      "summary_zh": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 132 # Comments: 54",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "4d04ef3f5fa31866",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ianmatson",
-      "original_title": "Anthropic doesn't need you forever",
-      "original_text": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking their subscription and turning to competitors in hopes of making Anthropic feel the heat. There's one important aspect of this dynamic that I think people need to understand: developers are not Anthropic's endgame. They are currently a large portion of their customer base, yes, but as Dwarkesh put it in his December essay (https://www.dwarkesh.com/p/no-internal-external-gap), \"[we] should really think of these companies as RSI companies that happen to be serving users on the way\". The potential payoff of RSI is much greater than even that of capturing the entire software developer market, and I worry that despite our best efforts, Anthropic has little economic interest to re-enable pretraining usage for its models, regardless of whether or not they lose popular favor along the way. I'm certainly not writing this to say that developers should stick with Anthropic's models, rather, I would argue the contrary. As Anthropic gets closer and closer to RSI, I suspect that ",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "published_at": "2026-12-23T16:13:27+00:00",
-      "title_zh": "Anthropic doesn't need you forever",
-      "summary_zh": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0381691fca2615c0",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "palaiologos",
-      "original_title": "Calgary Compression Challenge",
-      "original_text": "Article URL: https://mattmahoney.net/dc/calgary.html Comments URL: https://news.ycombinator.com/item?id=51023585 Points: 37 # Comments: 5",
-      "url": "https://mattmahoney.net/dc/calgary.html",
-      "published_at": "2026-12-23T14:32:22+00:00",
-      "title_zh": "Calgary Compression Challenge",
-      "summary_zh": "Article URL: https://mattmahoney.net/dc/calgary.html Comments URL: https://news.ycombinator.com/item?id=51023585 Points: 37 # Comments: 5",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "be0fc0f8f0748a0e",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Kirsten Korosec",
-      "original_title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "original_text": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "published_at": "2026-12-23T14:24:32+00:00",
-      "title_zh": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "summary_zh": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "8ce766e19637dd03",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "robotswantdata",
-      "original_title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "original_text": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 156 # Comments: 125",
-      "url": "https://yle.fi/a/74-20263893",
-      "published_at": "2026-12-23T14:00:19+00:00",
-      "title_zh": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "summary_zh": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 156 # Comments: 125",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a56637d799072153",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "erfanzar",
-      "original_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "original_text": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 234 # Comments: 58",
-      "url": "https://github.com/erfanzar/inferrex",
-      "published_at": "2026-12-23T13:43:24+00:00",
-      "title_zh": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "summary_zh": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 234 # Comments: 58",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "60f97d1c7000e731",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "protortyp_3d",
-      "original_title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
-      "original_text": "Article URL: https://sunfield.dev/alexandria Comments URL: https://news.ycombinator.com/item?id=51022771 Points: 31 # Comments: 21",
-      "url": "https://sunfield.dev/alexandria",
-      "published_at": "2026-12-23T13:25:58+00:00",
-      "title_zh": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
-      "summary_zh": "Article URL: https://sunfield.dev/alexandria Comments URL: https://news.ycombinator.com/item?id=51022771 Points: 31 # Comments: 21",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "936a0c3302b8cff6",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "cromka",
-      "original_title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "original_text": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 499 # Comments: 149",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "published_at": "2026-12-23T13:19:20+00:00",
-      "title_zh": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary_zh": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 499 #",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5c3b445c3c5f2c12",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "matheusmoreira",
-      "original_title": "Undocumented Hacker News Features",
-      "original_text": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 407 # Comments: 126",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "published_at": "2026-12-23T13:18:34+00:00",
-      "title_zh": "Undocumented Hacker News Features",
-      "summary_zh": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 407 # Comments: 126",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "8534027eddb6bcc6",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "sohkamyung",
-      "original_title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "original_text": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 82 # Comments: 47",
-      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "published_at": "2026-12-23T12:36:47+00:00",
-      "title_zh": "Companies Race to Make Their Cochlear Implants Invisible",
-      "summary_zh": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 82 # Comments: 47",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "6777daf430774ae0",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "latein",
-      "original_title": "The UK Web Archive: continuing our work behind the scenes",
-      "original_text": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 90 # Comments: 8",
-      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "published_at": "2026-12-23T12:33:51+00:00",
-      "title_zh": "The UK Web Archive: continuing our work behind the scenes",
-      "summary_zh": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 90 # Comments: 8",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "6a22612906dc1e7c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "SweetSoftPillow",
-      "original_title": "Ask HN: What is your experience with DeepSeek harness?",
-      "original_text": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: https://news.ycombinator.com/item?id=51021542 Points: 148 # Comments: 101",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "published_at": "2026-12-23T11:29:39+00:00",
-      "title_zh": "Ask HN: What is your experience with DeepSeek harness?",
-      "summary_zh": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: http",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0d031580265256b3",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "fouc",
-      "original_title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "original_text": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains! But I can also see that the good intentions of \"AI safety\" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control. Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of \"safe\" AI models get to run as the interface / OS on your devices. Now only the \"safe\" AI models are allowed to ",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "published_at": "2026-12-23T08:57:45+00:00",
-      "title_zh": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "summary_zh": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everythi",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "bf0b0fed3c4178cc",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "cik",
-      "original_title": "Tell HN: Claude Is Stopping My Everything",
-      "original_text": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release. Comments URL: https://news.ycombinator.com/item?id=51019938 Points: 1475 # Comments: 635",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "published_at": "2026-12-23T08:07:08+00:00",
-      "title_zh": "Tell HN: Claude Is Stopping My Everything",
-      "summary_zh": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a proto",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b9858b8fa3905fe7",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "marklit",
-      "original_title": "Microsoft's 1.4B Buildings",
-      "original_text": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 177 # Comments: 30",
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "published_at": "2026-12-23T07:44:01+00:00",
-      "title_zh": "Microsoft's 1.4B Buildings",
-      "summary_zh": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 177 # Comments: 30",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "214f2c906466f580",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tzury",
-      "original_title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "original_text": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/ Comments URL: https://news.ycombinator.com/item?id=51018481 Points: 3 # Comments: 1",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "published_at": "2026-12-23T04:46:16+00:00",
-      "title_zh": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "summary_zh": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/ Comments URL: https://news.ycombinator.com/item?id=51018481 Points: 3 # Comments: 1",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ec811fad36d3f739",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "BOOSTERHIDROGEN",
-      "original_title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "original_text": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 7 # Comments: 0",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "published_at": "2026-12-23T04:44:21+00:00",
-      "title_zh": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "summary_zh": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 7 # Comments: 0",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "aca39f813eea9ac6",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "unitpriceindex",
-      "original_title": "Claude's constitution – Our vision for Claude's character",
-      "original_text": "Article URL: https://www.anthropic.com/constitution Comments URL: https://news.ycombinator.com/item?id=51018462 Points: 5 # Comments: 3",
-      "url": "https://www.anthropic.com/constitution",
-      "published_at": "2026-12-23T04:42:19+00:00",
-      "title_zh": "Claude's constitution – Our vision for Claude's character",
-      "summary_zh": "Article URL: https://www.anthropic.com/constitution Comments URL: https://news.ycombinator.com/item?id=51018462 Points: 5 # Comments: 3",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "c80eb2c7fcf71314",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "pentagrama",
-      "original_title": "WLBR is born: help us fund GIMP",
-      "original_text": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/ Comments URL: https://news.ycombinator.com/item?id=51018319 Points: 9 # Comments: 0",
-      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-      "published_at": "2026-12-23T04:20:28+00:00",
-      "title_zh": "WLBR is born: help us fund GIMP",
-      "summary_zh": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/ Comments URL: https://news.ycombinator.com/item?id=51018319 Points: 9 # Comments: 0",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "4fb23a57368e0f01",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "gmays",
-      "original_title": "Can decoding dog DNA explain how genes influence personality?",
-      "original_text": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 13 # Comments: 1",
-      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-      "published_at": "2026-12-23T04:04:57+00:00",
-      "title_zh": "Can decoding dog DNA explain how genes influence personality?",
-      "summary_zh": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 13 # Comments: 1",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d416969aa89fb29e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "gmays",
-      "original_title": "The bitter lesson is still upon us",
-      "original_text": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 28 # Comments: 4",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "published_at": "2026-12-23T02:59:09+00:00",
-      "title_zh": "The bitter lesson is still upon us",
-      "summary_zh": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 28 # Comments: 4",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2ae7c46b54e4bd9f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "guybedo",
-      "original_title": "Ask HN: AI Labs, are there adults in the room?",
-      "original_text": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs. Ex: - \"Executives at OpenAI & Meta are reportedly hiring \"witches,\" astrologers, & psychics for business guidance amid the AI race.\" https://x.com/Polymarket/status/2135483129083359506 - AI Researchers and CEOs Bunker Mania https://futurism.com/future-society/anthropic-insiders-building-sprawling-bunkers https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker And then we have the METR report where we learn that Anthropic, the company marketing itself as the adults in the room, the ones and only capable of building safe AI, are basically letting 50k agents do their things on their own with almost no human supervision. Is there a world where this ends happily ? Comments URL: https://news.ycombinator.com/item?id=51017485 Points: 63 # Comments: 65",
-      "url": "https://news.ycombinator.com/item?id=51017485",
-      "published_at": "2026-12-23T02:26:06+00:00",
-      "title_zh": "Ask HN: AI Labs, are there adults in the room?",
-      "summary_zh": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a65328679000da74",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "iamronaldo",
-      "original_title": "Clint Eastwood Dead at 96",
-      "original_text": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 395 # Comments: 98",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "published_at": "2026-12-23T01:42:43+00:00",
-      "title_zh": "Clint Eastwood Dead at 96",
-      "summary_zh": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 395 # Comments: 98",
       "category": "其他",
       "importance": 3,
       "tags": [
