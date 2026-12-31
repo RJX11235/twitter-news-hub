@@ -10,9 +10,298 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-30T23:39:13.546844+00:00",
+  "updated_at": "2026-12-31T05:33:13.686792+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "e1200f4444a1e7d6",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Guoyuan Liu, Aleksandr Poliukhin, Junfeng Qiao, Nicola Marzari",
+      "original_title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "original_text": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "summary_zh": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "12e4d3d67fda9f62",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Song-Ju Kim",
+      "original_title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "original_text": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the tug-of-war (TOW) principle for efficient decision-making with generalized noncontextuality and information theory, we derive two exact information-cost functions that quantify how much preparation information a classical representation must retain to reproduce the decision statistics. We show that preserving operational equivalences can force a classical representation to retain information about a preparation axis that is invisible to every permitted readout after sign randomization, and determine exactly how relaxing a measurement equivalence reduces that cost. A reward-driven learning protocol demonstrates how this representational obstruction emerges through adaptation, while a physical realization illustrates the removal of redundant distinctions without altering decision statistics. These findings establish semantic minimal",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "summary_zh": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decisio",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "56754c85d34fe5ae",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Shiyao Xie (National Institute of Health Data Science, Peking University, Beijing, China;, Institute of Medical Technology, Peking University Health Science Center, Beijing, China;), Ao Jiao (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Zhengli Xu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Lijuan Hu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Anran Jia (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Shuai Zhen (Ant Group Co. Ltd., Beijing, China), Chunxiao Guo (Ant Group Co. Ltd., Beijing, China), Qianrui Fan (Ant Group Co. Ltd., Beijing, China), Sangyu Li (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Lihong Liu (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;), Jian Du (National Institute of Health Data Science, Peking University, Beijing, China;, Institute of Medical Technology, Peking University Health Science Center, Beijing, China;), Xiangyu Zhao (Peking University People's Hospital, Peking University Institute of Hematology, National Clinical Research Center for Hematologic Disease, Beijing Key Laboratory of Cell and Gene Therapy for Hematologic Malignancies, Peking University, Beijing, China;)",
+      "original_title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "original_text": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with self-verification. Management claims had the lowest coverage (routine cases: 64.2%; complex cases: 38.9%). With expert-annotated inputs, 89.8% of reference",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "summary_zh": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guidelin",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "948e6a8ba07e9015",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Jacob Xiaochen Li, Rick Battle, Omar Khattab",
+      "original_title": "Machine Studying",
+      "original_text": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Machine Studying",
+      "summary_zh": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can al",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "7c0c6f3087882ce7",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Firas Laakom, Li Nanbo, Piotr Pi\\k{e}kos, Yimeng Chen, Yifan Xu, Mateusz Ostaszewski, Wenyi Wang, J\\\"{u}rgen Schmidhuber",
+      "original_title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "original_text": "arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First, useful progress can become fragmented across lineages: a population may accumulate complementary discoveries that are not jointly realized by any individual agent. Second, task capability and self-improvement capability are inherited together even though they require different forms of feedback. We introduce \\textbf{Looped-RSI}, which augments branching self-improvement with periodic population-level consolidation. Rather than selecting only among existing agents, Looped-RSI reasons over the evidence accumulated across the population to construct a successor, while separately consolidating the improver according to the quality of the descendants it produces. Across several interactive environments, using both Qwen and Gemini models, Looped-RSI produces stronger self-improvement trajectories at comparable or lower total inference cost, reaching up to \\textbf{9.9$\\times$} higher best scores than HyperAgent. We further show that consolidation can recover substan",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "summary_zh": "arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "3806ac09753ff641",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Puyu Wang, Yishun Lu, Hang Dong, Donna Kurtz, David De Roure",
+      "original_title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "original_text": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities. The framework also supports interactive use through a conversational interface or through a Model Context Protocol (MCP) server that integrates with external agentic tools such as Claude Code, enabling interactive, human-in-the-loop ontology engineering. It also supports a non-interactive mode, allowing external applications to invoke its capabilities programmatically and integrate ontology engineering tasks into automated workflows. To validate the framework, we developed an automated end-to-end functional test suite covering 28 ontology engineering tasks, ranging from ontology matching and concept placement to change review and question answering, us",
+      "url": "https://arxiv.org/abs/2612.47277",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "summary_zh": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present S",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "44c7f2c662394730",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Yuen Chen, Hari Sundaram, Han Zhao",
+      "original_title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "original_text": "arXiv:2612.47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed. We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge $F_1$ from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on la",
+      "url": "https://arxiv.org/abs/2612.47348",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "summary_zh": "arXiv:2612.47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "abec78468f4c03c4",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Ali Slim, Haydar Hamieh, Jawad Kotaich, Yehya Ghosn, Mahdi Chehimi, Ammar Mohanna",
+      "original_title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "original_text": "arXiv:2612.47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic rules inform a structured typed diagnosis produced by a decision model (Jev). A separate repair LLM uses this diagnosis and a textual circuit rendering to iteratively repair the program. For controlled evaluation, we also introduce a multi-framework fault-injection methodology spanning Qiskit, Cirq, PennyLane, and OpenQASM. Faults are defined by their intended effect and aligned across frameworks through canonical-source mutation and validated translation, with API faults realized through framework-specific mutations. Real-world Bugs4Q-Robust faults provide an independent external evaluation. Evaluating five general-purpose and quantum-specific baselines, we find that existing methods vary substantially across frameworks and struggle on quantum-semantic faults, especially relative-phase and n",
+      "url": "https://arxiv.org/abs/2612.47351",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "summary_zh": "arXiv:2612.47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "c5b94397ba55a7f5",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Yucheng Yuan, Yi Du, Shuying Cao, Yuanbo Pang, Haotian Yuan, Yuanyuan Tan, Peilin Cai, Zhihao Dou, Jing Dong, Wang Bill Zhu, Jieyu Zhao, Yue Zhao, Defu Cao",
+      "original_title": "Attention Residuals Work Better with Whole Transformer Blocks",
+      "original_text": "arXiv:2612.47402v1 Announce Type: new Abstract: Attention Residuals (AttnRes) let each Transformer layer attend over earlier attention and MLP outputs instead of receiving their plain sum. Full AttnRes gives every output its own weight, while Block AttnRes groups several outputs under one weight to save memory and computation. The original AttnRes study favors the finer-grained Full variant, which raises the question of whether the efficiency of grouping must come at the expense of model quality. We find that grouping improves both quality and efficiency when it respects Transformer block boundaries. On FineWeb-Edu, Block achieves lower validation loss than Full in all 27 paired comparisons across two model sizes, a fourfold range of training budgets, and both dense and mixture-of-experts architectures. It also reduces GPU time per token by 12--26% and improves zero-shot accuracy on all four evaluated tasks at 350M parameters. Crucially, preserving Transformer block boundaries matters more than grouping granularity. Even when every layer chooses among the same number of groups, pairing the attention and MLP outputs of one block outperforms pairing outputs across neighboring blocks.",
+      "url": "https://arxiv.org/abs/2612.47402",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Attention Residuals Work Better with Whole Transformer Blocks",
+      "summary_zh": "arXiv:2612.47402v1 Announce Type: new Abstract: Attention Residuals (AttnRes) let each Transformer layer attend over earlier attention and MLP outputs instead of receiving their plain sum. Full AttnRes gives every output",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "1780409e7f64bacc",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Paul Trust",
+      "original_title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+      "original_text": "arXiv:2612.47488v1 Announce Type: new Abstract: Developers of open-weight language models invest heavily in safety training so that their models refuse harmful requests, but anyone who downloads the weights can undo it. A model can be abliterated, its refusal behaviour removed by projecting a few directions out of its weights, and republished on a public hub as an ordinary fine-tune, so that its users inherit a model whose safeguards are silently gone. Existing weight-based audits compare a checkpoint with its base, but an editor can disguise the edit by reparameterising the weights without changing the model's function. We propose UNVEIL, which undoes these reparameterisations and tests whether the content removed from the base is concentrated in a few directions. Under reparameterisation, repair and decoy attacks on public checkpoints of up to 9B parameters, UNVEIL detects 97% of 209 attacked cases with no false alarm on 60 benign fine-tunes 96% with one threshold for all attacks), against 74% for the strongest baseline, and 97% at a 2.6% false-positive rate with cross-family thresholds.",
+      "url": "https://arxiv.org/abs/2612.47488",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+      "summary_zh": "arXiv:2612.47488v1 Announce Type: new Abstract: Developers of open-weight language models invest heavily in safety training so that their models refuse harmful requests, but anyone who downloads the weights can undo it. ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "6c49f10b0596e2b9",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Vladimir A. Baulin",
+      "original_title": "An engine that derives its own scientific questions",
+      "original_text": "arXiv:2612.47516v1 Announce Type: new Abstract: Machines now write code, prove theorems and fit laws to data, yet a person still chooses the question. Here an engine derives its next question from the equations it studies, without a language model or training data. Every derived law holds under certain conditions, and the place where a condition fails is the next problem. For stripe patterns, the failure of the square-root law of the amplitude led the engine to a sixth-root law. The full equations confirmed it, and the engine designed the test that this confirmation had left out. On a longer sample the stripes disappear, and they do not return when the control is turned back. The full equations confirmed all 1,804 forecasts, each for one point in parameter space, of which patterns survive. The engine also designs systems that agree in everything a theory predicts and differ in what it leaves open. It found oscillations that grow when their drive becomes faster. It rebuilt a failed law of its own library and revised its rule for abandoning a calculation, which led it to a circuit where one pulse selects opposite states when only the speed of the drive changes. The engine improves by",
+      "url": "https://arxiv.org/abs/2612.47516",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "An engine that derives its own scientific questions",
+      "summary_zh": "arXiv:2612.47516v1 Announce Type: new Abstract: Machines now write code, prove theorems and fit laws to data, yet a person still chooses the question. Here an engine derives its next question from the equations it studie",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "1f69c74dcdc636fe",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Wanqi Yang, Xia Chen, Mei Xie, Yutao Bai, Qilong Huang, Junqi Chen, Andr\\'e Borrmann, Shiwei Liu",
+      "original_title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "original_text": "arXiv:2612.47526v1 Announce Type: new Abstract: As language agents take on increasingly complex tasks, human work shifts from execution to understanding, reviewing, and guiding how agents carry them out. Yet linear logs of reasoning, tool calls, and outputs make it difficult to reconstruct how agents reached their decisions. Under delivery pressure, gaps in understanding can accumulate as cognitive debt. We therefore introduce hierarchical cognitive compression, a method that reduces the amount of information presented at a given level of inspection while preserving access to the original evidence. The method organizes lengthy execution records into interconnected conceptual representations that users can progressively expand. We implement this method in TraceVista, an interactive visualization system that supports hierarchical exploration and evidence-grounded dialogue. It organizes heterogeneous logs into interconnected hierarchical summaries linked to the original records. Users can explore four levels of granularity through a zoomable visualization, switching between execution-order and version-tree views. They can also ask a large language model about any node or the entire tr",
+      "url": "https://arxiv.org/abs/2612.47526",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "summary_zh": "arXiv:2612.47526v1 Announce Type: new Abstract: As language agents take on increasingly complex tasks, human work shifts from execution to understanding, reviewing, and guiding how agents carry them out. Yet linear logs ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "d04a3f5a905fddcd",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Tai An, Lianrun Zhang, Yifei Yang, Yicheng Shan, Weihua Chen, Wei Tang",
+      "original_title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+      "original_text": "arXiv:2612.47560v1 Announce Type: new Abstract: Long agentic trajectories make supervised fine-tuning expensive because history grows faster than useful supervision. We conduct our experiments in agentic SFT and introduce Summary--Witness, a causal history-compression algorithm that rewrites retired tool history into a compact state Summary and source-grounded Witness excerpts, while keeping recent interactions and their supervision targets available. The Summary+Witness combination is the strongest compressed strategy in our comparison: Summary+WitnessFill-2,048 attains the highest joint average while matching or exceeding the 256K full-history reference when all rounds are averaged. On a node with 16 Huawei accelerators running the TorchTurbo post-training engine, the 64K run uses SP4/DP4 and the 256K run uses SP8/DP2. Under this paired setup, the paired 64K run uses 46.37 GiB per device versus 52.91 GiB for full history, while training takes 4.169 versus 4.108 hours. These results make structured history compression a practical heuristic for larger-model post-training: when memory is constrained, a shorter training window can reduce peak memory while retaining downstream perform",
+      "url": "https://arxiv.org/abs/2612.47560",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "title_zh": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+      "summary_zh": "arXiv:2612.47560v1 Announce Type: new Abstract: Long agentic trajectories make supervised fine-tuning expensive because history grows faster than useful supervision. We conduct our experiments in agentic SFT and introduc",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "8bc3d43c40fd7944",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "leventhorizon",
+      "original_title": "Request Your Claude Data",
+      "original_text": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 66 # Comments: 1",
+      "url": "https://declauding.org/",
+      "published_at": "2026-12-31T04:22:03+00:00",
+      "title_zh": "Request Your Claude Data",
+      "summary_zh": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 66 # Comments: 1",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "1fdcffa0096f09bf",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "galshaya",
+      "original_title": "We live in a poorly written sci-fi movie",
+      "original_text": "Article URL: https://galshaya.com/sci-fi Comments URL: https://news.ycombinator.com/item?id=51128534 Points: 24 # Comments: 3",
+      "url": "https://galshaya.com/sci-fi",
+      "published_at": "2026-12-31T04:10:11+00:00",
+      "title_zh": "We live in a poorly written sci-fi movie",
+      "summary_zh": "Article URL: https://galshaya.com/sci-fi Comments URL: https://news.ycombinator.com/item?id=51128534 Points: 24 # Comments: 3",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fd0a73d0cd031947",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "handfuloflight",
+      "original_title": "Computer, Please",
+      "original_text": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 106 # Comments: 39",
+      "url": "https://computerplease.dev/",
+      "published_at": "2026-12-31T01:19:32+00:00",
+      "title_zh": "Computer, Please",
+      "summary_zh": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 106 # Comments: 39",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d5eb9591f81ea522",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "devy",
+      "original_title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "original_text": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 302 # Comments: 82",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "published_at": "2026-12-31T01:14:32+00:00",
+      "title_zh": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary_zh": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 302 # Comments: 82",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "ca309eaf5bf30e93",
       "source_name": "Hacker News Frontpage",
@@ -59,6 +348,23 @@
       "title_zh": "NIST – Cryptographic Algorithm Transitions",
       "summary_zh": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 89 # Comments: 14",
       "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3668609253f1e962",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "zdw",
+      "original_title": "Running Windows NT on a PlayStation 2",
+      "original_text": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 66 # Comments: 44",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "published_at": "2026-12-30T22:37:27+00:00",
+      "title_zh": "Running Windows NT on a PlayStation 2",
+      "summary_zh": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 66 # Comments: 44",
+      "category": "国际热点",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -269,6 +575,23 @@
       ]
     },
     {
+      "id": "b56abc717896ba07",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "coloneltcb",
+      "original_title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "original_text": "Article URL: https://twitter.com/Scott_Helme/status/2138230239595503641 Comments URL: https://news.ycombinator.com/item?id=51122603 Points: 75 # Comments: 28",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "published_at": "2026-12-30T18:58:40+00:00",
+      "title_zh": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "summary_zh": "Article URL: https://twitter.com/Scott_Helme/status/2138230239595503641 Comments URL: https://news.ycombinator.com/item?id=51122603 Points: 75 # Comments: 28",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
       "id": "d67d72da1e035c40",
       "source_name": "TechCrunch",
       "source_type": "tech_media",
@@ -283,6 +606,23 @@
       "importance": 3,
       "tags": [
         "tech_media"
+      ]
+    },
+    {
+      "id": "0454ada1f75e0e90",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "duhast",
+      "original_title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "original_text": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 296 # Comments: 244",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "published_at": "2026-12-30T17:52:33+00:00",
+      "title_zh": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "summary_zh": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 296 # Comments: 244",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
       ]
     },
     {
@@ -371,6 +711,23 @@
       ]
     },
     {
+      "id": "c7df548aaf920869",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Tomte",
+      "original_title": "Vegetables are now half as nutritious than 60 years ago",
+      "original_text": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 285 # Comments: 127",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "published_at": "2026-12-30T16:38:42+00:00",
+      "title_zh": "Vegetables are now half as nutritious than 60 years ago",
+      "summary_zh": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 285 # Comments: 127",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
       "id": "28164b2aad8fdf2c",
       "source_name": "Hacker News Frontpage",
       "source_type": "tech_community",
@@ -436,6 +793,74 @@
       "importance": 3,
       "tags": [
         "tech_media"
+      ]
+    },
+    {
+      "id": "ce969faaa20834e2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "pseudolus",
+      "original_title": "Who gets the moon's radio spectrum?",
+      "original_text": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum Comments URL: https://news.ycombinator.com/item?id=51119713 Points: 80 # Comments: 58",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "published_at": "2026-12-30T15:06:49+00:00",
+      "title_zh": "Who gets the moon's radio spectrum?",
+      "summary_zh": "Article URL: https://spectrum.ieee.org/moon-radio-spectrum Comments URL: https://news.ycombinator.com/item?id=51119713 Points: 80 # Comments: 58",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "8d63cb3f56157708",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Julie Bort",
+      "original_title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "title_zh": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "542cfd84c15b0480",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ryan-c",
+      "original_title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "original_text": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 187 # Comments: 53",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "published_at": "2026-12-30T13:37:33+00:00",
+      "title_zh": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "summary_zh": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 187 # Comments: 53",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "304663f90218babf",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ndr",
+      "original_title": "Why I love Julia",
+      "original_text": "Article URL: https://blog.ofdisorder.de/blogs/006.html Comments URL: https://news.ycombinator.com/item?id=51116563 Points: 102 # Comments: 45",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "published_at": "2026-12-30T09:22:20+00:00",
+      "title_zh": "Why I love Julia",
+      "summary_zh": "Article URL: https://blog.ofdisorder.de/blogs/006.html Comments URL: https://news.ycombinator.com/item?id=51116563 Points: 102 # Comments: 45",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
       ]
     },
     {
@@ -4690,431 +5115,6 @@
       "importance": 3,
       "tags": [
         "tech_media"
-      ]
-    },
-    {
-      "id": "47487b63fcb2b75c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "torutofu",
-      "original_title": "Rust 1.101.0",
-      "original_text": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 142 # Comments: 19",
-      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-      "published_at": "2026-12-24T14:10:34+00:00",
-      "title_zh": "Rust 1.101.0",
-      "summary_zh": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 142 # Comments: 19",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "eee9b0780fa8f195",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Zack Whittaker",
-      "original_title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "original_text": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "published_at": "2026-12-24T13:45:26+00:00",
-      "title_zh": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "summary_zh": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "604cd2595b44b2ec",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "How Can Kenyan SME Owners Use a Claude AI Video Generator to Make Promo Videos? - Bizna Kenya",
-      "original_text": "How Can Kenyan SME Owners Use a Claude AI Video Generator to Make Promo Videos? Bizna Kenya",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YcDZrNzdkTGwxdGxlSkd1cEhabWdENnJkVldfMjNBZExlOW44YjhiZ2JodVFpeVZYZHZ4LUVyNlBOSU4tTE5HQzJuZ2h6d1VJVVZUeEtSVG91WUFxRHoyTXBYSFRPWnBlcnVN?oc=5",
-      "published_at": "2026-12-24T13:24:57+00:00",
-      "title_zh": "How Can Kenyan SME Owners Use a Claude AI Video Generator to Make Promo Videos? - Bizna Kenya",
-      "summary_zh": "How Can Kenyan SME Owners Use a Claude AI Video Generator to Make Promo Videos? Bizna Kenya",
-      "category": "福利优惠",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
-      ]
-    },
-    {
-      "id": "aba87660740a2885",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "vkaku",
-      "original_title": "Show HN: BUSE – Block Devices in Userspace",
-      "original_text": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 51 # Comments: 24",
-      "url": "https://github.com/guilt/buse",
-      "published_at": "2026-12-24T13:12:45+00:00",
-      "title_zh": "Show HN: BUSE – Block Devices in Userspace",
-      "summary_zh": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 51 # Comments: 24",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "fd9eeb21f7a3e12f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "theanonymousone",
-      "original_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "original_text": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 842 # Comments: 497",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "published_at": "2026-12-24T11:33:09+00:00",
-      "title_zh": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary_zh": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 842 # Comments: 497",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "cd3ab7a2324ceb2c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "jacquesm",
-      "original_title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "original_text": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 358 # Comments: 843",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "published_at": "2026-12-24T11:23:22+00:00",
-      "title_zh": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "summary_zh": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 358 # Comments: 843",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ed5093f09a0ab083",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "mektrik",
-      "original_title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "original_text": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 144 # Comments: 67",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "published_at": "2026-12-24T11:07:04+00:00",
-      "title_zh": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "summary_zh": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 144 # Comments: 67",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "27091eefde465477",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Brajeshwar",
-      "original_title": "I built a live commentator for my kids' table hockey game",
-      "original_text": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 125 # Comments: 19",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "published_at": "2026-12-24T10:33:33+00:00",
-      "title_zh": "I built a live commentator for my kids' table hockey game",
-      "summary_zh": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 125 # Comments: 19",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a654de4df459ad18",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "giuliomagnifico",
-      "original_title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "original_text": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 160 # Comments: 76",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "published_at": "2026-12-24T10:20:46+00:00",
-      "title_zh": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "summary_zh": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 160 # Comments: 76",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "87bfcd60a0ae4630",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "eric_khun",
-      "original_title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "original_text": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes there's a fun card with a fact you wouldn't expect. Built with MapLibre + Protomaps (thanks brandon!) and using it in many place in the app (including the packet ;) ) . Spent a good amount of time on the onboarding: if you have an iPhone, check out https://wikimile.com/i/eric . It uses an iOS App Clip, so you open your first card before downloading anything ( App Clips are underrated )! Android is an APK for now, Google Play is still reviewing it (I have google play testing if you prefer, just get into the waitlist). Now the fun part I did to get users: The iOS version got released the same week I",
-      "url": "https://wikimile.com/",
-      "published_at": "2026-12-24T07:51:17+00:00",
-      "title_zh": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "summary_zh": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started i",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "31129c471b86af14",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "bluepnume",
-      "original_title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "original_text": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-      "published_at": "2026-12-24T07:01:01+00:00",
-      "title_zh": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "summary_zh": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "2589c4de65a9c339",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested - Fello AI",
-      "original_text": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OQ0wxTkJuMzZjN2toSklxNXFNVmJGVjZWUGxRc2NpWUU5U3FTaUhpNmhhT0o0Ujk3WEVxdGRnWDJ5QVNjaGRIVlM0OHNPbWlJOUJ5MW02dw?oc=5",
-      "published_at": "2026-12-24T06:05:39+00:00",
-      "title_zh": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested - Fello AI",
-      "summary_zh": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested Fello AI",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
-      ]
-    },
-    {
-      "id": "6b2164a3bdad2b54",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "thrtythreeforty",
-      "original_title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "original_text": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 635 # Comments: 296",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "published_at": "2026-12-24T06:01:58+00:00",
-      "title_zh": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "summary_zh": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 635 # Comments: 296",
-      "category": "学术科研",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f3bc297e3678b810",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "Jingyuan Cai, Balaji Padmanabhan",
-      "original_title": "(Why) Are AI Models Dishonest?",
-      "original_text": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that ",
-      "url": "https://arxiv.org/abs/2612.37768",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "title_zh": "(Why) Are AI Models Dishonest?",
-      "summary_zh": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training tha",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "academic"
-      ]
-    },
-    {
-      "id": "aed1dcb8715fa9f1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "abixb",
-      "original_title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "original_text": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 141 # Comments: 63",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "published_at": "2026-12-24T03:58:11+00:00",
-      "title_zh": "The IBM mainframe: How it runs and why it survives (2023)",
-      "summary_zh": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 141 # Comments: 63",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "3ff2213f55d0af20",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "frabjoused",
-      "original_title": "A sonnet for another machine",
-      "original_text": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 238 # Comments: 222",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "published_at": "2026-12-24T02:13:48+00:00",
-      "title_zh": "A sonnet for another machine",
-      "summary_zh": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 238 # Comments: 222",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "1b0e2eb2bb13aefe",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "nojs",
-      "original_title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "original_text": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad. This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away. Comments URL: https://news.ycombinator.com/item?id=51031812 Points: 71 # Comments: 22",
-      "url": "https://news.ycombinator.com/item?id=51031812",
-      "published_at": "2026-12-24T01:38:28+00:00",
-      "title_zh": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "summary_zh": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "fd0193666bbc421a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "bryanrasmussen",
-      "original_title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "original_text": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 16 # Comments: 6",
-      "url": "https://nissestyrelsen.dk/en/index.html",
-      "published_at": "2026-12-24T00:50:46+00:00",
-      "title_zh": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "summary_zh": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 16 # Comments: 6",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f284a3a6a56101ec",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "seizethecheese",
-      "original_title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "original_text": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 339 # Comments: 186",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "published_at": "2026-12-23T23:53:32+00:00",
-      "title_zh": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "summary_zh": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 339 # Comments: 186",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "77e0dab604d00e6f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "gmays",
-      "original_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "original_text": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 195 # Comments: 60",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "published_at": "2026-12-23T23:51:07+00:00",
-      "title_zh": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "summary_zh": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 195 # Comments: 60",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "536a87cb69b468cf",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "paulpauper",
-      "original_title": "The hard problem of consciousness doesn't correlate with anything",
-      "original_text": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 216 # Comments: 388",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "published_at": "2026-12-23T23:50:16+00:00",
-      "title_zh": "The hard problem of consciousness doesn't correlate with anything",
-      "summary_zh": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 216 # Comments: 388",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d9348b7c5f380f96",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ibobev",
-      "original_title": "DOSember 2026: Super VGA and the Edge of Yesterday",
-      "original_text": "Article URL: https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/ Comments URL: https://news.ycombinator.com/item?id=51030561 Points: 25 # Comments: 1",
-      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
-      "published_at": "2026-12-23T23:22:17+00:00",
-      "title_zh": "DOSember 2026: Super VGA and the Edge of Yesterday",
-      "summary_zh": "Article URL: https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/ Comments URL: https://news.ycombinator.com/item?id=51030561 Points: 25 # Comments: 1",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "66e218e2541ce2f6",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "anigbrowl",
-      "original_title": "I Stand with ASML",
-      "original_text": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 160 # Comments: 119",
-      "url": "https://lithowar.com/stand-with-asml/",
-      "published_at": "2026-12-23T23:10:10+00:00",
-      "title_zh": "I Stand with ASML",
-      "summary_zh": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 160 # Comments: 119",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "14679d15f46ed8df",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "adrianhon",
-      "original_title": "Ono-Sendai Model 7",
-      "original_text": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 47 # Comments: 20",
-      "url": "https://runbeyondreality.com/",
-      "published_at": "2026-12-23T23:06:06+00:00",
-      "title_zh": "Ono-Sendai Model 7",
-      "summary_zh": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 47 # Comments: 20",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f10f3d2c5794428d",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "booleanbetrayal",
-      "original_title": "He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them",
-      "original_text": "Article URL: https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html Comments URL: https://news.ycombinator.com/item?id=51030004 Points: 7 # Comments: 3",
-      "url": "https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html",
-      "published_at": "2026-12-23T22:34:30+00:00",
-      "title_zh": "He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them",
-      "summary_zh": "Article URL: https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html Comments URL: https://news.ycombinator.com/item?id=51030004 Points: 7 # Comments: 3",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
       ]
     }
   ]

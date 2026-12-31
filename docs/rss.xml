@@ -4,7 +4,126 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Wed, 30 Dec 2026 23:39:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:33:13 +0000</lastBuildDate>
+    <item>
+      <title>[AI 前沿] Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations</title>
+      <link>https://arxiv.org/abs/2612.47202</link>
+      <guid isPermaLink="false">e1200f4444a1e7d6</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making</title>
+      <link>https://arxiv.org/abs/2612.47203</link>
+      <guid isPermaLink="false">12e4d3d67fda9f62</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decisio</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Executable guideline graphs improve large language model decision making in acute myeloid leukaemia</title>
+      <link>https://arxiv.org/abs/2612.47207</link>
+      <guid isPermaLink="false">56754c85d34fe5ae</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guidelin</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Machine Studying</title>
+      <link>https://arxiv.org/abs/2612.47254</link>
+      <guid isPermaLink="false">948e6a8ba07e9015</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can al</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts</title>
+      <link>https://arxiv.org/abs/2612.47265</link>
+      <guid isPermaLink="false">7c0c6f3087882ce7</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. </description>
+    </item>
+    <item>
+      <title>[AI 前沿] Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents</title>
+      <link>https://arxiv.org/abs/2612.47277</link>
+      <guid isPermaLink="false">3806ac09753ff641</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present S</description>
+    </item>
+    <item>
+      <title>[AI 前沿] CausalMix: Benchmarking Hybrid Causal Discovery with Language Models</title>
+      <link>https://arxiv.org/abs/2612.47348</link>
+      <guid isPermaLink="false">44c7f2c662394730</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software</title>
+      <link>https://arxiv.org/abs/2612.47351</link>
+      <guid isPermaLink="false">abec78468f4c03c4</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, </description>
+    </item>
+    <item>
+      <title>[AI 前沿] Attention Residuals Work Better with Whole Transformer Blocks</title>
+      <link>https://arxiv.org/abs/2612.47402</link>
+      <guid isPermaLink="false">c5b94397ba55a7f5</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47402v1 Announce Type: new Abstract: Attention Residuals (AttnRes) let each Transformer layer attend over earlier attention and MLP outputs instead of receiving their plain sum. Full AttnRes gives every output</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Unveil: Detecting Disguised Refusal Removal in Language Models</title>
+      <link>https://arxiv.org/abs/2612.47488</link>
+      <guid isPermaLink="false">1780409e7f64bacc</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47488v1 Announce Type: new Abstract: Developers of open-weight language models invest heavily in safety training so that their models refuse harmful requests, but anyone who downloads the weights can undo it. </description>
+    </item>
+    <item>
+      <title>[AI 前沿] An engine that derives its own scientific questions</title>
+      <link>https://arxiv.org/abs/2612.47516</link>
+      <guid isPermaLink="false">6c49f10b0596e2b9</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47516v1 Announce Type: new Abstract: Machines now write code, prove theorems and fit laws to data, yet a person still chooses the question. Here an engine derives its next question from the equations it studie</description>
+    </item>
+    <item>
+      <title>[AI 前沿] TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression</title>
+      <link>https://arxiv.org/abs/2612.47526</link>
+      <guid isPermaLink="false">1f69c74dcdc636fe</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47526v1 Announce Type: new Abstract: As language agents take on increasingly complex tasks, human work shifts from execution to understanding, reviewing, and guiding how agents carry them out. Yet linear logs </description>
+    </item>
+    <item>
+      <title>[AI 前沿] Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression</title>
+      <link>https://arxiv.org/abs/2612.47560</link>
+      <guid isPermaLink="false">d04a3f5a905fddcd</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.47560v1 Announce Type: new Abstract: Long agentic trajectories make supervised fine-tuning expensive because history grows faster than useful supervision. We conduct our experiments in agentic SFT and introduc</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Request Your Claude Data</title>
+      <link>https://declauding.org/</link>
+      <guid isPermaLink="false">8bc3d43c40fd7944</guid>
+      <pubDate>Thu, 31 Dec 2026 04:22:03 +0000</pubDate>
+      <description>Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 66 # Comments: 1</description>
+    </item>
+    <item>
+      <title>[其他] We live in a poorly written sci-fi movie</title>
+      <link>https://galshaya.com/sci-fi</link>
+      <guid isPermaLink="false">1fdcffa0096f09bf</guid>
+      <pubDate>Thu, 31 Dec 2026 04:10:11 +0000</pubDate>
+      <description>Article URL: https://galshaya.com/sci-fi Comments URL: https://news.ycombinator.com/item?id=51128534 Points: 24 # Comments: 3</description>
+    </item>
+    <item>
+      <title>[其他] Computer, Please</title>
+      <link>https://computerplease.dev/</link>
+      <guid isPermaLink="false">fd0a73d0cd031947</guid>
+      <pubDate>Thu, 31 Dec 2026 01:19:32 +0000</pubDate>
+      <description>Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 106 # Comments: 39</description>
+    </item>
+    <item>
+      <title>[国际热点] Anthropic replaced the spyware Umber Finch with another: Glistening Summit</title>
+      <link>https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</link>
+      <guid isPermaLink="false">d5eb9591f81ea522</guid>
+      <pubDate>Thu, 31 Dec 2026 01:14:32 +0000</pubDate>
+      <description>Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 302 # Comments: 82</description>
+    </item>
     <item>
       <title>[其他] How to Install Anubis on SteamOS</title>
       <link>https://xeiaso.net/blog/2026/anubis-steam-deck/</link>
@@ -25,6 +144,13 @@
       <guid isPermaLink="false">3f5565af2f0afc73</guid>
       <pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
       <description>Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 89 # Comments: 14</description>
+    </item>
+    <item>
+      <title>[国际热点] Running Windows NT on a PlayStation 2</title>
+      <link>https://rgsilva.com/blog/ps2-nt/</link>
+      <guid isPermaLink="false">3668609253f1e962</guid>
+      <pubDate>Wed, 30 Dec 2026 22:37:27 +0000</pubDate>
+      <description>Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 66 # Comments: 44</description>
     </item>
     <item>
       <title>[AI 前沿] SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%</title>
@@ -111,11 +237,25 @@
       <description>Personally, I&#x27;ve only used cachyos and linux mint, but both of them have been very useful to me. I&#x27;m planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinator.com/item?id=511226</description>
     </item>
     <item>
+      <title>[其他] Card skimmer hiding inside an icon as an invisible 1px image</title>
+      <link>https://twitter.com/Scott_Helme/status/2138230239595503641</link>
+      <guid isPermaLink="false">b56abc717896ba07</guid>
+      <pubDate>Wed, 30 Dec 2026 18:58:40 +0000</pubDate>
+      <description>Article URL: https://twitter.com/Scott_Helme/status/2138230239595503641 Comments URL: https://news.ycombinator.com/item?id=51122603 Points: 75 # Comments: 28</description>
+    </item>
+    <item>
       <title>[AI 前沿] Is Kalshi stacked against the little guy?</title>
       <link>https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/</link>
       <guid isPermaLink="false">d67d72da1e035c40</guid>
       <pubDate>Wed, 30 Dec 2026 18:49:46 +0000</pubDate>
       <description>Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.</description>
+    </item>
+    <item>
+      <title>[其他] IBM ends U.S. visa sponsorship for most positions in its consulting division</title>
+      <link>https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline</link>
+      <guid isPermaLink="false">0454ada1f75e0e90</guid>
+      <pubDate>Wed, 30 Dec 2026 17:52:33 +0000</pubDate>
+      <description>Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 296 # Comments: 244</description>
     </item>
     <item>
       <title>[国际热点] Withings&#x27; reverses banning GrapheneOS after pressure</title>
@@ -153,6 +293,13 @@
       <description>Geothermal power made big strides in the past year, setting it up for a big 2027.</description>
     </item>
     <item>
+      <title>[其他] Vegetables are now half as nutritious than 60 years ago</title>
+      <link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
+      <guid isPermaLink="false">c7df548aaf920869</guid>
+      <pubDate>Wed, 30 Dec 2026 16:38:42 +0000</pubDate>
+      <description>Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 285 # Comments: 127</description>
+    </item>
+    <item>
       <title>[AI 前沿] How LLMs work, an intuitive and visual guide</title>
       <link>https://www.jonathanlhuang.com/llms/</link>
       <guid isPermaLink="false">28164b2aad8fdf2c</guid>
@@ -181,179 +328,32 @@
       <description>Here&#x27;s what you need to do to get those pesky &quot;write with Gemini&quot; pop-ups to go away.</description>
     </item>
     <item>
-      <title>[AI 前沿] Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network</title>
-      <link>https://arxiv.org/abs/2612.45468</link>
-      <guid isPermaLink="false">0706c566f5cbd20f</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed </description>
+      <title>[其他] Who gets the moon&#x27;s radio spectrum?</title>
+      <link>https://spectrum.ieee.org/moon-radio-spectrum</link>
+      <guid isPermaLink="false">ce969faaa20834e2</guid>
+      <pubDate>Wed, 30 Dec 2026 15:06:49 +0000</pubDate>
+      <description>Article URL: https://spectrum.ieee.org/moon-radio-spectrum Comments URL: https://news.ycombinator.com/item?id=51119713 Points: 80 # Comments: 58</description>
     </item>
     <item>
-      <title>[AI 前沿] How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System</title>
-      <link>https://arxiv.org/abs/2612.45484</link>
-      <guid isPermaLink="false">c7e56687eb4353a1</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents i</description>
+      <title>[科技产品] The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield</title>
+      <link>https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/</link>
+      <guid isPermaLink="false">8d63cb3f56157708</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes</description>
     </item>
     <item>
-      <title>[AI 前沿] The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents</title>
-      <link>https://arxiv.org/abs/2612.45506</link>
-      <guid isPermaLink="false">7b9d2c5127e324aa</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish succe</description>
+      <title>[其他] Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]</title>
+      <link>https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</link>
+      <guid isPermaLink="false">542cfd84c15b0480</guid>
+      <pubDate>Wed, 30 Dec 2026 13:37:33 +0000</pubDate>
+      <description>Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 187 # Comments: 53</description>
     </item>
     <item>
-      <title>[AI 前沿] ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design</title>
-      <link>https://arxiv.org/abs/2612.45519</link>
-      <guid isPermaLink="false">85dcb6c51803d902</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description>arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geome</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
-      <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
-      <guid isPermaLink="false">4b69437f4be9384d</guid>
-      <pubDate>Wed, 30 Dec 2026 04:39:27 +0000</pubDate>
-      <description>Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 24 # Comments: 7</description>
-    </item>
-    <item>
-      <title>[其他] I Can&#x27;t Afford to Quit Facebook</title>
-      <link>https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</link>
-      <guid isPermaLink="false">acc582800f7e1d95</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:57 +0000</pubDate>
-      <description>Article URL: https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/ Comments URL: https://news.ycombinator.com/item?id=51114340 Points: 48 # Comments: 41</description>
-    </item>
-    <item>
-      <title>[其他] France&#x27;s National Assembly website defaced</title>
-      <link>https://www.assemblee-nationale.fr/</link>
-      <guid isPermaLink="false">a1bd44a26ca89f75</guid>
-      <pubDate>Wed, 30 Dec 2026 04:01:11 +0000</pubDate>
-      <description>Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 33 # Comments: 7</description>
-    </item>
-    <item>
-      <title>[AI 前沿] AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</title>
-      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-      <guid isPermaLink="false">ff4476206bc50de6</guid>
-      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
-      <description>Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 60 # Comments: 60</description>
-    </item>
-    <item>
-      <title>[AI 前沿] ChatGPT is not your friend</title>
-      <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
-      <guid isPermaLink="false">c990b185b83d553e</guid>
-      <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
-      <description>Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 150 # Comments: 162</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
-      <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
-      <guid isPermaLink="false">6786eb116754e9ca</guid>
-      <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
-      <description>If you think anything is private anymore, ask Alexandr Wang how his day is going.</description>
-    </item>
-    <item>
-      <title>[科技产品] Happy 17th Birthday to Krebsonsecurity.com</title>
-      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
-      <guid isPermaLink="false">f58461bea72bd68c</guid>
-      <pubDate>Tue, 29 Dec 2026 23:33:38 +0000</pubDate>
-      <description>Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 210 # Comments: 17</description>
-    </item>
-    <item>
-      <title>[AI 前沿] We dug, we pestered, we published: our favorite scoops of 2026</title>
-      <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
-      <guid isPermaLink="false">2db4cf3b9fa8c837</guid>
-      <pubDate>Tue, 29 Dec 2026 23:23:56 +0000</pubDate>
-      <description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</description>
-    </item>
-    <item>
-      <title>[其他] Why is everyone making the same game?</title>
-      <link>https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</link>
-      <guid isPermaLink="false">59acb723d8695c5f</guid>
-      <pubDate>Tue, 29 Dec 2026 22:09:08 +0000</pubDate>
-      <description>Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 426 # Comments: 290</description>
-    </item>
-    <item>
-      <title>[其他] String operations are evil</title>
-      <link>https://boppreh.com/strings</link>
-      <guid isPermaLink="false">7ab920b4c6830913</guid>
-      <pubDate>Tue, 29 Dec 2026 21:29:12 +0000</pubDate>
-      <description>Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 129 # Comments: 65</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Ask HN: Best short but information dense books?</title>
-      <link>https://news.ycombinator.com/item?id=51109767</link>
-      <guid isPermaLink="false">5f58fa730940db2c</guid>
-      <pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
-      <description>For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of vi</description>
-    </item>
-    <item>
-      <title>[其他] ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
-      <guid isPermaLink="false">93be99a61526971a</guid>
-      <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
-      <description>Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 198 # Comments: 32</description>
-    </item>
-    <item>
-      <title>[国际热点] XPeng CEO says humanoid robots could become more profitable than its cars</title>
-      <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
-      <guid isPermaLink="false">aedbdae572fdea41</guid>
-      <pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
-      <description>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</description>
-    </item>
-    <item>
-      <title>[其他] 5.4M Solar Panels</title>
-      <link>https://tech.marksblogg.com/american-solar-farms-v3.html</link>
-      <guid isPermaLink="false">f5c6294a910a10fd</guid>
-      <pubDate>Tue, 29 Dec 2026 20:13:52 +0000</pubDate>
-      <description>Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 98 # Comments: 45</description>
-    </item>
-    <item>
-      <title>[学术科研] A 26-year-old glibc bug that gives you root without a password</title>
-      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
-      <guid isPermaLink="false">124e652b244193b5</guid>
-      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
-      <description>Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 921 # Comments: 375</description>
-    </item>
-    <item>
-      <title>[科技产品] SpaceX made Future Ventures’ investors a lot of money. Now they want more.</title>
-      <link>https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/</link>
-      <guid isPermaLink="false">eda3f939bf9f13e1</guid>
-      <pubDate>Tue, 29 Dec 2026 19:44:30 +0000</pubDate>
-      <description>Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it</description>
-    </item>
-    <item>
-      <title>[科技产品] SBCL 2.7.0 Released</title>
-      <link>https://sbcl.org/news.html#2.7.0</link>
-      <guid isPermaLink="false">65e806f1b8b8096f</guid>
-      <pubDate>Tue, 29 Dec 2026 19:14:39 +0000</pubDate>
-      <description>Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 22 # Comments: 1</description>
-    </item>
-    <item>
-      <title>[其他] We have forgotten that privacy is a means, not a goal [video]</title>
-      <link>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</link>
-      <guid isPermaLink="false">64097935d1203ba4</guid>
-      <pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
-      <description>Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 183 # Comments: 97</description>
-    </item>
-    <item>
-      <title>[其他] Troomi: “Military-grade security” for kids, zero-grade security in practice</title>
-      <link>https://pentester.ca/blog/troomi</link>
-      <guid isPermaLink="false">6cbcf37531844852</guid>
-      <pubDate>Tue, 29 Dec 2026 19:11:52 +0000</pubDate>
-      <description>Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 146 # Comments: 51</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Ask HN: What is the end game of AI?</title>
-      <link>https://news.ycombinator.com/item?id=51108165</link>
-      <guid isPermaLink="false">cd3407422f2cfcd4</guid>
-      <pubDate>Tue, 29 Dec 2026 18:59:30 +0000</pubDate>
-      <description>It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they d</description>
-    </item>
-    <item>
-      <title>[学术科研] Discovery of radio emission from the exoplanet β Pictoris b</title>
-      <link>https://arxiv.org/abs/2609.16720</link>
-      <guid isPermaLink="false">4783c1ecd888375c</guid>
-      <pubDate>Tue, 29 Dec 2026 18:48:53 +0000</pubDate>
-      <description>Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 12 # Comments: 1</description>
+      <title>[其他] Why I love Julia</title>
+      <link>https://blog.ofdisorder.de/blogs/006.html</link>
+      <guid isPermaLink="false">304663f90218babf</guid>
+      <pubDate>Wed, 30 Dec 2026 09:22:20 +0000</pubDate>
+      <description>Article URL: https://blog.ofdisorder.de/blogs/006.html Comments URL: https://news.ycombinator.com/item?id=51116563 Points: 102 # Comments: 45</description>
     </item>
   </channel>
 </rss>
