@@ -10,9 +10,434 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-31T05:33:13.686792+00:00",
+  "updated_at": "2026-12-31T19:38:40.768589+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "3e567ddae446f2b8",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "AI is coming up with math that even experts find strange",
+      "original_text": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "title_zh": "AI is coming up with math that even experts find strange",
+      "summary_zh": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "f7c4c819bb9b836c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "miohtama",
+      "original_title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "original_text": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 163 # Comments: 63",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "published_at": "2026-12-31T19:00:34+00:00",
+      "title_zh": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "summary_zh": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 163 # Comments",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "37ed4be5160f9311",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jasondavies",
+      "original_title": "River-1-Base (2.66T-parameter open-weight model)",
+      "original_text": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 3 # Comments: 1",
+      "url": "https://river.ai/river-1-base",
+      "published_at": "2026-12-31T18:35:42+00:00",
+      "title_zh": "River-1-Base (2.66T-parameter open-weight model)",
+      "summary_zh": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 3 # Comments: 1",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6d27551caca93306",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "TechCrunch Staff",
+      "original_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "original_text": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "title_zh": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary_zh": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "ca50944221eb5571",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "original_text": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "published_at": "2026-12-31T18:13:23+00:00",
+      "title_zh": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "summary_zh": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "3a135858030a8e06",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "crtasm",
+      "original_title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "original_text": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 57 # Comments: 21",
+      "url": "https://packages.ubuntu.com/",
+      "published_at": "2026-12-31T18:04:40+00:00",
+      "title_zh": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "summary_zh": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 57 # Comments: 21",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "cf51ae6c2b086244",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ajbt200128",
+      "original_title": "Most frontier labs are tracking you, and you cannot stop them",
+      "original_text": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 314 # Comments: 135",
+      "url": "https://awfulaitools.com/blog",
+      "published_at": "2026-12-31T17:22:05+00:00",
+      "title_zh": "Most frontier labs are tracking you, and you cannot stop them",
+      "summary_zh": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 314 # Comments: 135",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "72710705ecad55af",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "SJMG",
+      "original_title": "Nimony 6.0.0 – The final evolution of Nim",
+      "original_text": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 86 # Comments: 20",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "published_at": "2026-12-31T16:39:45+00:00",
+      "title_zh": "Nimony 6.0.0 – The final evolution of Nim",
+      "summary_zh": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 86 # Comments: 20",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "63f092ec6cdcd981",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "saaaaaam",
+      "original_title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "original_text": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 137 # Comments: 16",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "published_at": "2026-12-31T16:22:24+00:00",
+      "title_zh": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "summary_zh": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "789ba53d43d9107d",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Tim De Chant",
+      "original_title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "original_text": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "published_at": "2026-12-31T16:10:00+00:00",
+      "title_zh": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "summary_zh": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "0574c65b252db219",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Jagmeet Singh",
+      "original_title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "original_text": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "title_zh": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "summary_zh": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "ee6c3cb13cdbab53",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "saltysalt",
+      "original_title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "original_text": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 196 # Comments: 193",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "published_at": "2026-12-31T15:09:24+00:00",
+      "title_zh": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "summary_zh": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=5113",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d59d8da9730c0806",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ff00rr",
+      "original_title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "original_text": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 995 # Comments: 361",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "published_at": "2026-12-31T15:01:25+00:00",
+      "title_zh": "ChatGPT Desktop uploads local code with training and analytics off",
+      "summary_zh": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 995 # Comments: 361",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "d90c3182d194a815",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ndr",
+      "original_title": "Niri 26.12 Released",
+      "original_text": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 124 # Comments: 66",
+      "url": "https://lwn.net/Articles/1117144/",
+      "published_at": "2026-12-31T14:58:42+00:00",
+      "title_zh": "Niri 26.12 Released",
+      "summary_zh": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 124 # Comments: 66",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "bdaf61b066033ab0",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "knz42",
+      "original_title": "Home Assistant, beyond the light switch",
+      "original_text": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 98 # Comments: 54",
+      "url": "https://dr-knz.net/ha/",
+      "published_at": "2026-12-31T14:51:14+00:00",
+      "title_zh": "Home Assistant, beyond the light switch",
+      "summary_zh": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 98 # Comments: 54",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0d589935afcafc6d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "cainxinth",
+      "original_title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "original_text": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 259 # Comments: 184",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "published_at": "2026-12-31T14:48:13+00:00",
+      "title_zh": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "summary_zh": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "527fc1b089728360",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "nwcs",
+      "original_title": "\"Good Enough\" Local Inference on Mac",
+      "original_text": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 177 # Comments: 107",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "published_at": "2026-12-31T14:04:36+00:00",
+      "title_zh": "\"Good Enough\" Local Inference on Mac",
+      "summary_zh": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 177 # Comments: 107",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "b6e0c183e584e818",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ghuntley",
+      "original_title": "9,502 programming languages in one self-reproducing loop",
+      "original_text": "Article URL: https://ghuntley.com/quine/ Comments URL: https://news.ycombinator.com/item?id=51132740 Points: 126 # Comments: 89",
+      "url": "https://ghuntley.com/quine/",
+      "published_at": "2026-12-31T13:55:13+00:00",
+      "title_zh": "9,502 programming languages in one self-reproducing loop",
+      "summary_zh": "Article URL: https://ghuntley.com/quine/ Comments URL: https://news.ycombinator.com/item?id=51132740 Points: 126 # Comments: 89",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4a7f0ab83f84d1ea",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Alifatisk",
+      "original_title": "Unrequested \"safety\" changes by Claude",
+      "original_text": "Article URL: https://claude-safety-audit.hambonethewise.workers.dev Comments URL: https://news.ycombinator.com/item?id=51132673 Points: 99 # Comments: 26",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "published_at": "2026-12-31T13:49:01+00:00",
+      "title_zh": "Unrequested \"safety\" changes by Claude",
+      "summary_zh": "Article URL: https://claude-safety-audit.hambonethewise.workers.dev Comments URL: https://news.ycombinator.com/item?id=51132673 Points: 99 # Comments: 26",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "08818c508a99bff2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "leejo",
+      "original_title": "Maybe We're All a Bit Liable?",
+      "original_text": "Article URL: https://leejo.github.io/2026/12/31/liability/ Comments URL: https://news.ycombinator.com/item?id=51132243 Points: 98 # Comments: 57",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "published_at": "2026-12-31T13:07:42+00:00",
+      "title_zh": "Maybe We're All a Bit Liable?",
+      "summary_zh": "Article URL: https://leejo.github.io/2026/12/31/liability/ Comments URL: https://news.ycombinator.com/item?id=51132243 Points: 98 # Comments: 57",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "280058e77338996d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "speckx",
+      "original_title": "Goodbye EC-256",
+      "original_text": "Article URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256 Comments URL: https://news.ycombinator.com/item?id=51132170 Points: 74 # Comments: 45",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "published_at": "2026-12-31T12:59:39+00:00",
+      "title_zh": "Goodbye EC-256",
+      "summary_zh": "Article URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256 Comments URL: https://news.ycombinator.com/item?id=51132170 Points: 74 # Comments: 45",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a338f630c8daea14",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "mfrw",
+      "original_title": "Performance Prompts",
+      "original_text": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 217 # Comments: 36",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "published_at": "2026-12-31T12:15:39+00:00",
+      "title_zh": "Performance Prompts",
+      "summary_zh": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 217 # Comments: 36",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a7c2b48e80ac757d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "pranshuchittora",
+      "original_title": "Tell HN: Happy New Year",
+      "original_text": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 552 # Comments: 208",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "published_at": "2026-12-31T10:11:24+00:00",
+      "title_zh": "Tell HN: Happy New Year",
+      "summary_zh": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 552 # Comments: 208",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ba394071d5db7f27",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "charlieekelly",
+      "original_title": "ARTEX attacks and how to stop them",
+      "original_text": "Article URL: https://stopartex.com/ttps Comments URL: https://news.ycombinator.com/item?id=51130541 Points: 151 # Comments: 81",
+      "url": "https://stopartex.com/ttps",
+      "published_at": "2026-12-31T09:42:04+00:00",
+      "title_zh": "ARTEX attacks and how to stop them",
+      "summary_zh": "Article URL: https://stopartex.com/ttps Comments URL: https://news.ycombinator.com/item?id=51130541 Points: 151 # Comments: 81",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "39e782c13b95e5c2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jacquesm",
+      "original_title": "Claude Sift Beacon Evidence",
+      "original_text": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 1285 # Comments: 425",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "published_at": "2026-12-31T08:50:46+00:00",
+      "title_zh": "Claude Sift Beacon Evidence",
+      "summary_zh": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 1285 # Comments: 425",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "e1200f4444a1e7d6",
       "source_name": "arXiv cs.AI",
@@ -4690,431 +5115,6 @@
       "importance": 3,
       "tags": [
         "academic"
-      ]
-    },
-    {
-      "id": "0058352346aaa50a",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "Yen-Che Hsiao, Abhishek Dutta",
-      "original_title": "Design and Analysis of Nano Medical Foundation Models",
-      "original_text": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the propose",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "title_zh": "Design and Analysis of Nano Medical Foundation Models",
-      "summary_zh": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answe",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "academic"
-      ]
-    },
-    {
-      "id": "e84b1996c004d896",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "He Wang, Yeye Liu, Jingbo Huang, Lining Liu, Junyu Wu, Yanjie Song, Xinwei Wang",
-      "original_title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "original_text": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation, sampling, and refinement, DAIM produces the same opportunities as full recomputation within the discrete geometric model. Experiments using AIS-based orbital replay show that the batch observation-opportunity generator (DAIM-G) reduces runtime by 86.03\\%--97.78\\% relative to two adapted interpolation methods. With matched preprocessing, the complete DAIM pipeline reduces update runtime by 4.07\\% while maintaining identical candidate opportunities.",
-      "url": "https://arxiv.org/abs/2612.39826",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "title_zh": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "summary_zh": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging reques",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "academic"
-      ]
-    },
-    {
-      "id": "e54dbea89503ff76",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "Heiko Hamann",
-      "original_title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "original_text": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional forms give near-best fits on all curves across ten fields. Yet no form is preferred on most curves. Before the observed optimum, selected fits often remain increasing beyond the fitting window. Letting their recommended sizes extend farther can increase performance loss. On this corpus, a close fit alone does not reliably predict the optimum. We release the corpus, function library, and pipeline as a reproducible foundation for mechanism-based universality classes that explain when, why, and how systems scale.",
-      "url": "https://arxiv.org/abs/2612.39836",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "title_zh": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "summary_zh": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "academic"
-      ]
-    },
-    {
-      "id": "c3c57ae4630cfffc",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "Google Antigravity Gemini quota reset: weekly timing - NeoTeo",
-      "original_text": "Google Antigravity Gemini quota reset: weekly timing NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmg0WlplSEZfd3ZaUmo3SXdOdnN2VmVWU2NiaXpVWkRwQWY4bG9SRHFFSDdWTkJkUG51cEtEMnhfSkE0UkQzR1R4SmpuWGZvT2JTamk0aGtRMm5ta0NkeG0xa1lJakxyQ3N0UG5GLXZ5OVZGYUR2RWlvUXUzbnVYNk9uNVhqaU1uQUQ5Z3ZWOV94dEdFcFhyVzl6ajZnS2Frc3l3SlI4emg?oc=5",
-      "published_at": "2026-12-25T04:21:35+00:00",
-      "title_zh": "Google Antigravity Gemini quota reset: weekly timing - NeoTeo",
-      "summary_zh": "Google Antigravity Gemini quota reset: weekly timing NeoTeo",
-      "category": "福利优惠",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
-      ]
-    },
-    {
-      "id": "62a9cedd73518628",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "Google Antigravity resets Gemini quotas for Christmas while keeping the regular weekly refresh schedule unchanged - KarloBag.eu",
-      "original_text": "Google Antigravity resets Gemini quotas for Christmas while keeping the regular weekly refresh schedule unchanged KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmNGUnNLUG5pQ0N5NDlOSzZnT0sxbkNhblhuTUlHQUh5UVRJc3ozbW40N0hJMG8zbTZqbUhSR0EyQW5QZlBEbThEOHRVaWtvVDRUQmh1ZURMNVY2NFNLRjFqTWRJV21jRzJCM2pnSmd4LWhyY0YtblpFNjBYc3loZXZBT3BJS1BBbWd0Ym1MN3h0LVdnR2Z2endQYXY1Y3Z1TF9vaWVxX2FNT1ZDR0ZjVkJodFU4aXZ6WExaSg?oc=5",
-      "published_at": "2026-12-25T03:23:15+00:00",
-      "title_zh": "Google Antigravity resets Gemini quotas for Christmas while keeping the regular weekly refresh schedule unchanged - KarloBag.eu",
-      "summary_zh": "Google Antigravity resets Gemini quotas for Christmas while keeping the regular weekly refresh schedule unchanged KarloBag.eu",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
-      ]
-    },
-    {
-      "id": "c6ce3d5b87104ca1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "nithinbekal",
-      "original_title": "What's New in Ruby 4.1",
-      "original_text": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 57 # Comments: 7",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "published_at": "2026-12-25T02:58:54+00:00",
-      "title_zh": "What's New in Ruby 4.1",
-      "summary_zh": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 57 # Comments: 7",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e584ad2ee7ce3e8b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "deepspace",
-      "original_title": "Zerotier Data Security Incident",
-      "original_text": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 40 # Comments: 25",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "published_at": "2026-12-25T02:49:27+00:00",
-      "title_zh": "Zerotier Data Security Incident",
-      "summary_zh": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 40 # Comments: 25",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "dd317bc52fcfdc43",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "Santa brings Antigravity a Gemini quota reset, _mohansolo says - Digg",
-      "original_text": "Santa brings Antigravity a Gemini quota reset, _mohansolo says Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9jN2FIS253N240dmg0RXlYOVdGNFBxU2thaGs0X0lJNzhBZDgwWWpyNmdIS3Q2V180SVNQMUJUbXhMUQ?oc=5",
-      "published_at": "2026-12-25T02:28:02+00:00",
-      "title_zh": "Santa brings Antigravity a Gemini quota reset, _mohansolo says - Digg",
-      "summary_zh": "Santa brings Antigravity a Gemini quota reset, _mohansolo says Digg",
-      "category": "福利优惠",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
-      ]
-    },
-    {
-      "id": "93c3140a5116ef4f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "hn_acker",
-      "original_title": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "original_text": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 34 # Comments: 4",
-      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-      "published_at": "2026-12-25T01:04:56+00:00",
-      "title_zh": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "summary_zh": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 34 # Comments: 4",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7e12c791861cb19e",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Amanda Silberling",
-      "original_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "original_text": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "published_at": "2026-12-24T22:32:42+00:00",
-      "title_zh": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary_zh": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "e77571a7e610f099",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "DeepLogin",
-      "original_title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "original_text": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 226 # Comments: 68",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "published_at": "2026-12-24T21:58:46+00:00",
-      "title_zh": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "summary_zh": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 226 # Comments: 68",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "525c6cccb8035dcb",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tech234a",
-      "original_title": "A full 0-click AirDrop chain from a TLS bug",
-      "original_text": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 208 # Comments: 67",
-      "url": "https://calif.io/research/airdrop",
-      "published_at": "2026-12-24T21:42:31+00:00",
-      "title_zh": "A full 0-click AirDrop chain from a TLS bug",
-      "summary_zh": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 208 # Comments: 67",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "bf43f2664d53af20",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "arjunbajaj",
-      "original_title": "Roc is sans-io",
-      "original_text": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 113 # Comments: 15",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "published_at": "2026-12-24T20:40:16+00:00",
-      "title_zh": "Roc is sans-io",
-      "summary_zh": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 113 # Comments: 15",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "468c19da3bdd36ae",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them - Fello AI",
-      "original_text": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
-      "published_at": "2026-12-24T20:15:56+00:00",
-      "title_zh": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them - Fello AI",
-      "summary_zh": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them Fello AI",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
-      ]
-    },
-    {
-      "id": "ba7dd503c22ae71f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "amlweems",
-      "original_title": "Backdoor in upstream anacron since Dec 2025",
-      "original_text": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 415 # Comments: 112",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "published_at": "2026-12-24T19:48:05+00:00",
-      "title_zh": "Backdoor in upstream anacron since Dec 2025",
-      "summary_zh": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 415 # Comments: 112",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "dc51b86607f6389c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "faresahmed",
-      "original_title": "An Ode to Header Files (2025)",
-      "original_text": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 116 # Comments: 89",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "published_at": "2026-12-24T18:33:57+00:00",
-      "title_zh": "An Ode to Header Files (2025)",
-      "summary_zh": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 116 # Comments: 89",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a8c731c29d5e9e83",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ingve",
-      "original_title": "The App Store and the end of software scarcity",
-      "original_text": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 100 # Comments: 94",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "published_at": "2026-12-24T17:56:56+00:00",
-      "title_zh": "The App Store and the end of software scarcity",
-      "summary_zh": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 100 # Comments: 94",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "0f97c82eb28f1a51",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free - Fello AI",
-      "original_text": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc1VVdDdvczk1c3FiYllxSzlzbzgtOUU2RmVjNWZJczRuSU9mbEt1TlY3bnZERF9PTHBoaWpwNDZyeUdKVmtpbnYwcFNBZw?oc=5",
-      "published_at": "2026-12-24T17:48:11+00:00",
-      "title_zh": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free - Fello AI",
-      "summary_zh": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free Fello AI",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
-      ]
-    },
-    {
-      "id": "8aa6203422530566",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Jimmc414",
-      "original_title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "original_text": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 37 # Comments: 1",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "published_at": "2026-12-24T17:05:01+00:00",
-      "title_zh": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "summary_zh": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 37 # Comments: 1",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "da9a4b7a530897f2",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Ram Iyer",
-      "original_title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "original_text": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "published_at": "2026-12-24T16:38:02+00:00",
-      "title_zh": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "summary_zh": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "7d4a715e87ef99d0",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Amanda Silberling",
-      "original_title": "Why tech made us feel insane this year",
-      "original_text": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "published_at": "2026-12-24T16:01:28+00:00",
-      "title_zh": "Why tech made us feel insane this year",
-      "summary_zh": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "a38c0f5271e59745",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Bluestein",
-      "original_title": "Tell HN: Merry Christmas",
-      "original_text": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wi",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "published_at": "2026-12-24T15:58:26+00:00",
-      "title_zh": "Tell HN: Merry Christmas",
-      "summary_zh": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w0",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "073f56fa4b20f446",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "trollied",
-      "original_title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "original_text": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 224 # Comments: 98",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "published_at": "2026-12-24T15:42:51+00:00",
-      "title_zh": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "summary_zh": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 224 # Comments: 98",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "6e74df99a0d51459",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Aisha Malik",
-      "original_title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "original_text": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "published_at": "2026-12-24T15:40:17+00:00",
-      "title_zh": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "summary_zh": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "ffc4db7543a2a952",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Sarah Perez",
-      "original_title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "original_text": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "title_zh": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary_zh": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
       ]
     }
   ]
