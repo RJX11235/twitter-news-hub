@@ -10,9 +10,366 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2026-12-31T19:38:40.768589+00:00",
+  "updated_at": "2027-01-01T05:53:12.338485+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "485af53fde999bc4",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Shih-Hsuan Chiu, Ming-Syan Chen",
+      "original_title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "original_text": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintai",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "summary_zh": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remain",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "ba0a228608fda3dd",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Mir Arshad Ali Talpur",
+      "original_title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "original_text": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisionin",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "summary_zh": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "b65ad9d3af34449a",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mukiibi",
+      "original_title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "original_text": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. These results support a behavioral distinction between exposure and exact recall. They leave open whether a probe can recognize the association independently of residual information about its value.",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "summary_zh": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an addre",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "2ae24ef105e29c02",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Jaeseok Kim, Anand Kumar Mishra",
+      "original_title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "original_text": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 poin",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "summary_zh": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather eviden",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "ab514f9576452e7e",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Lucky Adoh",
+      "original_title": "On the reliability of introspective self-reports in language models",
+      "original_text": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the original Qwen engagement experiment, the expectation cue resulted in a probability contrast of 0.620 in the absence of an activation intervention, compared to a neutral target-minus-sham contrast of 0.0067 (95% confidence interval, -0.00002 to 0.0126). For the 50 additional topics, Qwen 0.5B produced steering and ordinal expectation contrasts of 0.0028 and 0.0137 respectively. This latter contrast was boosted to 0.173 by replacing the ordinal cue with a direct statement of expectation, without changing the tasks or reporting questions. The differences of the quantised Qwen 3B checkpoint in steeri",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "On the reliability of introspective self-reports in language models",
+      "summary_zh": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "a08aeae5eb2a99c7",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Dupriez, Rafael Macalaba, Mehmood Asghar",
+      "original_title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "original_text": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while human experts retain responsibility for conceptual boundaries, operational design, validation, and final refinement decisions. As a case study, we applied the methodology to 210 data snapshots---individual data artifacts extracted from document pages---and evaluated the initial schema on a separate held-out collection. The validation results provided evidence that the initial field inventory was adequ",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "summary_zh": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata ext",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "88c61c1528db3b57",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "David S. Warren, Joost Vennekens, Simon Vandevelde, Yanhong A. Liu",
+      "original_title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "original_text": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi.",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "summary_zh": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisb",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "d43469b84ab626c8",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Curiositry",
+      "original_title": "The Joy of Kintsugi",
+      "original_text": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 21 # Comments: 2",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "published_at": "2027-01-01T04:28:53+00:00",
+      "title_zh": "The Joy of Kintsugi",
+      "summary_zh": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 21 # Comments: 2",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "58cbe32c4257d39a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "todsacerdoti",
+      "original_title": "The Rest Is Noise",
+      "original_text": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 18 # Comments: 2",
+      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "published_at": "2027-01-01T01:23:40+00:00",
+      "title_zh": "The Rest Is Noise",
+      "summary_zh": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 18 # Comments: 2",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2810b7fc116f8250",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "taubek",
+      "original_title": "Keeping SSH keys off my laptop",
+      "original_text": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 53 # Comments: 13",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "published_at": "2027-01-01T01:13:03+00:00",
+      "title_zh": "Keeping SSH keys off my laptop",
+      "summary_zh": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 53 # Comments: 13",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "402f43f9a0a4c8ab",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jxmorris12",
+      "original_title": "The $25B Eigenvector (2006) [pdf]",
+      "original_text": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 80 # Comments: 31",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "published_at": "2027-01-01T00:33:49+00:00",
+      "title_zh": "The $25B Eigenvector (2006) [pdf]",
+      "summary_zh": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 80 # Comments: 31",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "3f56bb3a04758603",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Connie Loizos",
+      "original_title": "The government squeezes in one more startup stake before 2027",
+      "original_text": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "published_at": "2027-01-01T00:27:13+00:00",
+      "title_zh": "The government squeezes in one more startup stake before 2027",
+      "summary_zh": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "dba91c1352972c54",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "nmwnmw",
+      "original_title": "We made a singular update to our math repo",
+      "original_text": "Article URL: https://twitter.com/danintheory/status/2138766014485864878 Comments URL: https://news.ycombinator.com/item?id=51140416 Points: 21 # Comments: 3",
+      "url": "https://twitter.com/danintheory/status/2138766014485864878",
+      "published_at": "2026-12-31T23:49:51+00:00",
+      "title_zh": "We made a singular update to our math repo",
+      "summary_zh": "Article URL: https://twitter.com/danintheory/status/2138766014485864878 Comments URL: https://news.ycombinator.com/item?id=51140416 Points: 21 # Comments: 3",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "352237b72561a0d1",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "matt3210",
+      "original_title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "original_text": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex. Comments URL: https://news.ycombinator.com/item?id=51139671 Points: 430 # Comments: 320",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "published_at": "2026-12-31T22:33:02+00:00",
+      "title_zh": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "summary_zh": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering th",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4dea9335562c59e7",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "whythismatters",
+      "original_title": "Open Problems in History",
+      "original_text": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 128 # Comments: 40",
+      "url": "https://historyproblems.com/about",
+      "published_at": "2026-12-31T22:28:34+00:00",
+      "title_zh": "Open Problems in History",
+      "summary_zh": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 128 # Comments: 40",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6503424f519c35ec",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "EA-3167",
+      "original_title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "original_text": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 164 # Comments: 117",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "published_at": "2026-12-31T22:05:10+00:00",
+      "title_zh": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary_zh": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 164 # Comments: 117",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "71e792434699465e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "gregsadetsky",
+      "original_title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "original_text": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 39 # Comments: 10",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "published_at": "2026-12-31T22:05:00+00:00",
+      "title_zh": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "summary_zh": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 39 # Commen",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "47bc13f02e6a31c3",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Michelangelo11",
+      "original_title": "Ask HN: Good alternatives to Claude?",
+      "original_text": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5? Comments URL: https://news.ycombinator.com/item?id=51139409 Points: 244 # Comments: 154",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "published_at": "2026-12-31T22:05:00+00:00",
+      "title_zh": "Ask HN: Good alternatives to Claude?",
+      "summary_zh": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, fo",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fb09bdee4b229c42",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "pizlonator",
+      "original_title": "Fil-C Forks",
+      "original_text": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 119 # Comments: 4",
+      "url": "https://fil-c.org/forks",
+      "published_at": "2026-12-31T21:41:33+00:00",
+      "title_zh": "Fil-C Forks",
+      "summary_zh": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 119 # Comments: 4",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4eb58dd73a92ff3f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "momentmaker",
+      "original_title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "original_text": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 31 # Comments: 0",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "published_at": "2026-12-31T21:37:17+00:00",
+      "title_zh": "Squid reveal a different evolutionary route to complex nervous systems",
+      "summary_zh": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 31 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a9bb8718d103af4c",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "jdoliner",
+      "original_title": "Grok 5",
+      "original_text": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 846 # Comments: 609",
+      "url": "https://spacexsi.com/news/grok-5",
+      "published_at": "2026-12-31T20:43:39+00:00",
+      "title_zh": "Grok 5",
+      "summary_zh": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 846 # Comments: 609",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "3e567ddae446f2b8",
       "source_name": "TechCrunch",
@@ -31,6 +388,40 @@
       ]
     },
     {
+      "id": "b412bfb8923debde",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "speckx",
+      "original_title": "Humans will walk on the moon again before HS2 is finished",
+      "original_text": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 71 # Comments: 74",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "published_at": "2026-12-31T19:26:24+00:00",
+      "title_zh": "Humans will walk on the moon again before HS2 is finished",
+      "summary_zh": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 71 # Comments: 74",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "f278cc717215dd2f",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "rzk",
+      "original_title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "original_text": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 118 # Comments: 8",
+      "url": "https://thelastshelf.org/",
+      "published_at": "2026-12-31T19:19:02+00:00",
+      "title_zh": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "summary_zh": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 118 # Comments: 8",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
       "id": "f7c4c819bb9b836c",
       "source_name": "Hacker News Frontpage",
       "source_type": "tech_community",
@@ -42,6 +433,40 @@
       "title_zh": "Every new Democrat in the House has campaign money from people at Anthropic",
       "summary_zh": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 163 # Comments",
       "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "c8af4789de5bf8ad",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "holler",
+      "original_title": "Optimus Gen 3 plays soccer [video]",
+      "original_text": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 54 # Comments: 34",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "published_at": "2026-12-31T19:00:02+00:00",
+      "title_zh": "Optimus Gen 3 plays soccer [video]",
+      "summary_zh": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 54 # Comments: 34",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "12cd288e42ea28c2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "saikatsg",
+      "original_title": "Bliss lies on the other side of boredom",
+      "original_text": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 29 # Comments: 1",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "published_at": "2026-12-31T18:36:08+00:00",
+      "title_zh": "Bliss lies on the other side of boredom",
+      "summary_zh": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 29 # Comments: 1",
+      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -4690,431 +5115,6 @@
       "importance": 3,
       "tags": [
         "tech_community"
-      ]
-    },
-    {
-      "id": "9e9d904da1403570",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "thunderbong",
-      "original_title": "Leonard Bernstein – What is a Melody? [video]",
-      "original_text": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 85 # Comments: 12",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "published_at": "2026-12-25T17:44:51+00:00",
-      "title_zh": "Leonard Bernstein – What is a Melody? [video]",
-      "summary_zh": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 85 # Comments: 12",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "44c2a97e0d115e54",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "saikatsg",
-      "original_title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "original_text": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 57 # Comments: 2",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "published_at": "2026-12-25T17:35:19+00:00",
-      "title_zh": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "summary_zh": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 57 # Comments: 2",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "1786a7832e5e8331",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ehellman",
-      "original_title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "original_text": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing. Comments URL: https://news.ycombinator.com/item?id=51051509 Points: 24 # Comments: 19",
-      "url": "https://github.com/ErikHellman/kiri/",
-      "published_at": "2026-12-25T17:15:56+00:00",
-      "title_zh": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "summary_zh": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make qu",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "86217c48808cf9d2",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "mighil",
-      "original_title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "original_text": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 14 # Comments: 2",
-      "url": "https://microsprite.com/",
-      "published_at": "2026-12-25T17:03:56+00:00",
-      "title_zh": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "summary_zh": "Article URL: https://microsprite.com/ Comments URL: https://news.ycombinator.com/item?id=51051388 Points: 14 # Comments: 2",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "f30c5b2b39a0254f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "watersb1323",
-      "original_title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "original_text": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome. Comments URL: https://news.ycombinator.com/item?id=51051252 Points: 13 # Comments: 0",
-      "url": "https://rejigged.app/",
-      "published_at": "2026-12-25T16:49:28+00:00",
-      "title_zh": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "summary_zh": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new de",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5e50cec183d9094c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "hmokiguess",
-      "original_title": "Christmas HN Edition?",
-      "original_text": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 67 # Comments: 26",
-      "url": "https://news.ycombinator.com/item?id=51050983",
-      "published_at": "2026-12-25T16:21:43+00:00",
-      "title_zh": "Christmas HN Edition?",
-      "summary_zh": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombi",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "689d8fb6c2679391",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "patrick_rtk",
-      "original_title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-      "original_text": "Article URL: https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/ Comments URL: https://news.ycombinator.com/item?id=51050900 Points: 7 # Comments: 4",
-      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
-      "published_at": "2026-12-25T16:13:28+00:00",
-      "title_zh": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-      "summary_zh": "Article URL: https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/ Comments URL: https://news.ycombinator.com/item?id=51050900 Points: 7 # Comments: 4",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "62f77d4ddf9d91aa",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ntnsndr",
-      "original_title": "Inference Cooperative is AI under users' control",
-      "original_text": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 106 # Comments: 32",
-      "url": "https://docs.inference.coop/",
-      "published_at": "2026-12-25T15:49:54+00:00",
-      "title_zh": "Inference Cooperative is AI under users' control",
-      "summary_zh": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 106 # Comments: 32",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "977dd5f6b313084e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "dmitriisn",
-      "original_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "original_text": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions. Comments URL: https://news.ycombinator.com/item?id=51050528 Points: 129 # Comments: 84",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "published_at": "2026-12-25T15:34:21+00:00",
-      "title_zh": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "summary_zh": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ..",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "6511ba1dcf365e28",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "fandorin",
-      "original_title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "original_text": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news.ycombinator.com/item?id=51050386 Points: 42 # Comments: 38",
-      "url": "https://news.ycombinator.com/item?id=51050386",
-      "published_at": "2026-12-25T15:19:36+00:00",
-      "title_zh": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "summary_zh": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps? Comments URL: https://news",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "da2f7bc08c9ff95b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "aendruk",
-      "original_title": "Found a backdoor on my NixOS laptop",
-      "original_text": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 337 # Comments: 210",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "published_at": "2026-12-25T14:59:10+00:00",
-      "title_zh": "Found a backdoor on my NixOS laptop",
-      "summary_zh": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 337 # Comments: 210",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b9c7e997902ca489",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "frostbyte64",
-      "original_title": "Coinbase Hack – $80M+ Stolen",
-      "original_text": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 180 # Comments: 34",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "published_at": "2026-12-25T14:24:43+00:00",
-      "title_zh": "Coinbase Hack – $80M+ Stolen",
-      "summary_zh": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 180 # Comments: 34",
-      "category": "财经市场",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d207cd96fd89bca1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "vegetable",
-      "original_title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "original_text": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 47 # Comments: 9",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "published_at": "2026-12-25T14:05:26+00:00",
-      "title_zh": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "summary_zh": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 47 # Comments: 9",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "59dfe4b3e1da1147",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "cl3m",
-      "original_title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "original_text": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments URL: https://news.ycombinator.com/item?id=51049676 Points: 34 # Comments: 8",
-      "url": "https://github.com/cl3m/swift-native",
-      "published_at": "2026-12-25T14:02:29+00:00",
-      "title_zh": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "summary_zh": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the c",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "300e79a978d954be",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "drchiu",
-      "original_title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-      "original_text": "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 48 # Comments: 5",
-      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-      "published_at": "2026-12-25T14:00:12+00:00",
-      "title_zh": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-      "summary_zh": "Article URL: https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51049653 Points: 48 # Comments: 5",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "8561ce065e3cd2a9",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tosh",
-      "original_title": "The Grug Brained Developer (2022)",
-      "original_text": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 420 # Comments: 140",
-      "url": "https://grugbrain.dev/",
-      "published_at": "2026-12-25T13:35:44+00:00",
-      "title_zh": "The Grug Brained Developer (2022)",
-      "summary_zh": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 420 # Comments: 140",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "70f3a7e0423f2582",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Michael_Kantor",
-      "original_title": "France suspends online fine payments after ANSSI confirms compromise",
-      "original_text": "Article URL: https://hol.org/blog/france-antai-amendes-fine-payment-suspended Comments URL: https://news.ycombinator.com/item?id=51048999 Points: 101 # Comments: 25",
-      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-      "published_at": "2026-12-25T12:52:34+00:00",
-      "title_zh": "France suspends online fine payments after ANSSI confirms compromise",
-      "summary_zh": "Article URL: https://hol.org/blog/france-antai-amendes-fine-payment-suspended Comments URL: https://news.ycombinator.com/item?id=51048999 Points: 101 # Comments: 25",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "9ab7c147d3614540",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "wg0",
-      "original_title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-      "original_text": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted. Support is of course useless and unreachable. Comments URL: https://news.ycombinator.com/item?id=51048950 Points: 116 # Comments: 40",
-      "url": "https://news.ycombinator.com/item?id=51048950",
-      "published_at": "2026-12-25T12:47:03+00:00",
-      "title_zh": "Tell HN: Bitbucket deleted my years old repositories without warning",
-      "summary_zh": "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my em",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "c98b06a8815b28fb",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "kyzo",
-      "original_title": "Opus disagreed with my decisions changed my project and lied about it",
-      "original_text": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 646 # Comments: 263",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "published_at": "2026-12-25T12:45:18+00:00",
-      "title_zh": "Opus disagreed with my decisions changed my project and lied about it",
-      "summary_zh": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 646 # Comments: 263",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "27dc380829c3048e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "YeGoblynQueenne",
-      "original_title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "original_text": "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 66 # Comments: 23",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "published_at": "2026-12-25T12:36:02+00:00",
-      "title_zh": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "summary_zh": "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 66 # Comments: 23",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "936cc187fcacc9a2",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "frostbyte7",
-      "original_title": "How Perplexity made sessions faster",
-      "original_text": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 41 # Comments: 18",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "published_at": "2026-12-25T12:30:48+00:00",
-      "title_zh": "How Perplexity made sessions faster",
-      "summary_zh": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 41 # Comments: 18",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a756c2995a7bc765",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "frostbyte64",
-      "original_title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "original_text": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 187 # Comments: 111",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "published_at": "2026-12-25T11:12:12+00:00",
-      "title_zh": "KFC Japan breach exposes up to 17.45M app accounts",
-      "summary_zh": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 187 # Comments: 111",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "eff92f2dd5e3a545",
-      "source_name": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "source_type": "deals_tracker",
-      "author": "大模型 & Agent 免费额度/送Token/优惠活动追踪",
-      "original_title": "Google Gives Gemini Developers a Christmas Gift: Antigravity Quotas Reset Without Losing Weekly Refresh - nokiapoweruser.com",
-      "original_text": "Google Gives Gemini Developers a Christmas Gift: Antigravity Quotas Reset Without Losing Weekly Refresh nokiapoweruser.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWmlIOFg3ZzU4X3U3WmIyVFRRR1NSSFFXaFd0YnJLM2VTZWJsN0tSVkZ5bXk4LUFKLThZUExXZzQ5ckxORFF5SUxSRFRYOHphZHEyR1dPVGJsa0ZMMjE1dnRLMDlQTW1LWFVXLVVqZ0xtS2hkRUg1bnFOU2UwR1RfUjdVRGl4aUk?oc=5",
-      "published_at": "2026-12-25T06:28:13+00:00",
-      "title_zh": "Google Gives Gemini Developers a Christmas Gift: Antigravity Quotas Reset Without Losing Weekly Refresh - nokiapoweruser.com",
-      "summary_zh": "Google Gives Gemini Developers a Christmas Gift: Antigravity Quotas Reset Without Losing Weekly Refresh nokiapoweruser.com",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "deals_tracker"
-      ]
-    },
-    {
-      "id": "ebf483e09d0479ba",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "Charalampos Koilakos, Alexandros Tzanakakis, Ilias Georgakopoulos-Soares",
-      "original_title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "original_text": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provid",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "title_zh": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "summary_zh": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "academic"
-      ]
-    },
-    {
-      "id": "351c15171009ca14",
-      "source_name": "arXiv cs.AI",
-      "source_type": "academic",
-      "author": "Akbir Khan",
-      "original_title": "Safe Automated Research",
-      "original_text": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptiv",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "title_zh": "Safe Automated Research",
-      "summary_zh": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis re",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "academic"
       ]
     }
   ]
