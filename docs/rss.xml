@@ -4,7 +4,182 @@
     <title>我的全网新闻情报站</title>
     <link>https://RJX11235.github.io/twitter-news-hub</link>
     <description>自动聚合全平台与推特热点 · Antigravity / AI 智能翻译与分类 · 一键整理公众号素材</description>
-    <lastBuildDate>Fri, 01 Jan 2027 05:53:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:35:13 +0000</lastBuildDate>
+    <item>
+      <title>[AI 前沿] Travis CI shutting down by July 2027</title>
+      <link>https://news.ycombinator.com/item?id=51150413</link>
+      <guid isPermaLink="false">a96bccb46a8cb911</guid>
+      <pubDate>Fri, 01 Jan 2027 18:48:35 +0000</pubDate>
+      <description>I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our d</description>
+    </item>
+    <item>
+      <title>[其他] OoOpsie: A new project from Matt Godbolt</title>
+      <link>https://ooopsie.dev/#program=sum-array</link>
+      <guid isPermaLink="false">286b3980b8e20513</guid>
+      <pubDate>Fri, 01 Jan 2027 18:32:25 +0000</pubDate>
+      <description>Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 83 # Comments: 7</description>
+    </item>
+    <item>
+      <title>[其他] Ask HN: Print Magazines Worth Supporting?</title>
+      <link>https://news.ycombinator.com/item?id=51149801</link>
+      <guid isPermaLink="false">939f64a2f011d909</guid>
+      <pubDate>Fri, 01 Jan 2027 18:06:48 +0000</pubDate>
+      <description>In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all</description>
+    </item>
+    <item>
+      <title>[AI 前沿] How to regain control of your feed if you’re sticking with social media</title>
+      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+      <guid isPermaLink="false">e6b9c48d9144cf04</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+      <description>Quitting social media is easier said than done. But, if you&#x27;re tired of your feeds and aren&#x27;t ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.</description>
+    </item>
+    <item>
+      <title>[其他] SpaceX takes ownership of all inputs to Grok</title>
+      <link>https://twitter.com/Senerman/status/2138786177440219534</link>
+      <guid isPermaLink="false">6f8db158409702df</guid>
+      <pubDate>Fri, 01 Jan 2027 17:37:41 +0000</pubDate>
+      <description>Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 66 # Comments: 16</description>
+    </item>
+    <item>
+      <title>[科技产品] TRELLIS.3</title>
+      <link>https://microsoft.github.io/TRELLIS.3/</link>
+      <guid isPermaLink="false">183beb5cb4860e36</guid>
+      <pubDate>Fri, 01 Jan 2027 17:06:58 +0000</pubDate>
+      <description>Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 262 # Comments: 96</description>
+    </item>
+    <item>
+      <title>[AI 前沿] A list of disposable email domains</title>
+      <link>https://github.com/disposable-email-domains/disposable-email-domains</link>
+      <guid isPermaLink="false">34c8ad7d0b2581c1</guid>
+      <pubDate>Fri, 01 Jan 2027 17:06:39 +0000</pubDate>
+      <description>Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 37 # Comments: 22</description>
+    </item>
+    <item>
+      <title>[国际热点] Statular (YC S23) Is Hiring a Founding Legal Engineer</title>
+      <link>https://www.workatastartup.com/jobs/130666</link>
+      <guid isPermaLink="false">f00ba20a2ef7f216</guid>
+      <pubDate>Fri, 01 Jan 2027 17:00:54 +0000</pubDate>
+      <description>Article URL: https://www.workatastartup.com/jobs/130666 Comments URL: https://news.ycombinator.com/item?id=51148842 Points: 0 # Comments: 0</description>
+    </item>
+    <item>
+      <title>[财经市场] SPACs are back, and robot makers are lining up to use them</title>
+      <link>https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/</link>
+      <guid isPermaLink="false">a9f1d83cf9360d79</guid>
+      <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
+      <description>Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Show HN: mi1gba – run Monkey Island 1 on a gba</title>
+      <link>https://github.com/iamjackg/mi1gba</link>
+      <guid isPermaLink="false">af687730c6b450d4</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:17 +0000</pubDate>
+      <description>As I wrote in the README, I want to be extremely upfront that this project was written entirely by Claude. With Anthropic&#x27;s 2x token limits, I decided to have some fun and give in to full vibe coding. This is a SCUMM int</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Newer Claude seems more willing to implement user tracking</title>
+      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+      <guid isPermaLink="false">a6704ef8098f61b6</guid>
+      <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
+      <description>Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 122 # Comments: 33</description>
+    </item>
+    <item>
+      <title>[国际热点] Chongqing on Cyberpunk 35mm</title>
+      <link>https://shellzine.net/chongqing-on-cyberpunk-35mm/</link>
+      <guid isPermaLink="false">e12e668664ec8a69</guid>
+      <pubDate>Fri, 01 Jan 2027 16:32:13 +0000</pubDate>
+      <description>Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 116 # Comments: 20</description>
+    </item>
+    <item>
+      <title>[科技产品] Functor, Applicative, Monad</title>
+      <link>https://vitez.me/functor-applicative-monad</link>
+      <guid isPermaLink="false">fb00ddea233d2ec6</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:09 +0000</pubDate>
+      <description>Article URL: https://vitez.me/functor-applicative-monad Comments URL: https://news.ycombinator.com/item?id=51148099 Points: 69 # Comments: 36</description>
+    </item>
+    <item>
+      <title>[其他] Alternative Firmware for Oasis Mini Sand Tables</title>
+      <link>https://thrl.ing/</link>
+      <guid isPermaLink="false">4a6e74aaa1f588aa</guid>
+      <pubDate>Fri, 01 Jan 2027 15:43:45 +0000</pubDate>
+      <description>Article URL: https://thrl.ing/ Comments URL: https://news.ycombinator.com/item?id=51147927 Points: 24 # Comments: 2</description>
+    </item>
+    <item>
+      <title>[其他] What if the bottleneck is software demand, not supply?</title>
+      <link>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</link>
+      <guid isPermaLink="false">526f43594b8435b9</guid>
+      <pubDate>Fri, 01 Jan 2027 15:43:02 +0000</pubDate>
+      <description>Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 192 # Comments: 215</description>
+    </item>
+    <item>
+      <title>[其他] Italian Radio 1983: A Technical Discussion</title>
+      <link>https://nihilarity.com/reconstructing-rock-time/</link>
+      <guid isPermaLink="false">894a2cb32b506b6d</guid>
+      <pubDate>Fri, 01 Jan 2027 15:42:15 +0000</pubDate>
+      <description>Article URL: https://nihilarity.com/reconstructing-rock-time/ Comments URL: https://news.ycombinator.com/item?id=51147904 Points: 4 # Comments: 0</description>
+    </item>
+    <item>
+      <title>[AI 前沿] DINO.mp4: A tiny vision model compiled to H.264</title>
+      <link>https://github.com/dimentary/dino-mp4</link>
+      <guid isPermaLink="false">de5eaf2d5ad880fe</guid>
+      <pubDate>Fri, 01 Jan 2027 15:29:57 +0000</pubDate>
+      <description>Article URL: https://github.com/dimentary/dino-mp4 Comments URL: https://news.ycombinator.com/item?id=51147777 Points: 58 # Comments: 4</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Public Domain Day 2027 in Literature</title>
+      <link>https://standardebooks.org/blog/public-domain-day-2027</link>
+      <guid isPermaLink="false">5b127232d9d9f501</guid>
+      <pubDate>Fri, 01 Jan 2027 15:09:29 +0000</pubDate>
+      <description>Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 119 # Comments: 25</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Silicon Valley&#x27;s obsession with AI looks a lot like religion (2024)</title>
+      <link>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</link>
+      <guid isPermaLink="false">718b10187c81967e</guid>
+      <pubDate>Fri, 01 Jan 2027 15:04:49 +0000</pubDate>
+      <description>Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 352 # Comments: 290</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Ask HN: What career will you switch to when AI replaces developers?</title>
+      <link>https://news.ycombinator.com/item?id=51146328</link>
+      <guid isPermaLink="false">6eb3248358fcd894</guid>
+      <pubDate>Fri, 01 Jan 2027 13:04:49 +0000</pubDate>
+      <description>Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 153 # Comments: 336</description>
+    </item>
+    <item>
+      <title>[AI 前沿] localhost has automatic subdomains</title>
+      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</link>
+      <guid isPermaLink="false">228c3fd03993758a</guid>
+      <pubDate>Fri, 01 Jan 2027 12:46:10 +0000</pubDate>
+      <description>Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 667 # Comments: 145</description>
+    </item>
+    <item>
+      <title>[科技产品] How not to release historic source code (2024)</title>
+      <link>https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</link>
+      <guid isPermaLink="false">2736e4b1813edf60</guid>
+      <pubDate>Fri, 01 Jan 2027 12:23:28 +0000</pubDate>
+      <description>Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 102 # Comments: 21</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices</title>
+      <link>https://arxiv.org/abs/2612.49335</link>
+      <guid isPermaLink="false">6570ac13f8cb9941</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses a</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss</title>
+      <link>https://arxiv.org/abs/2612.49351</link>
+      <guid isPermaLink="false">3fbc07bc4488a835</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of</description>
+    </item>
+    <item>
+      <title>[AI 前沿] Discovering Covert Group-Conditional Behavior in LLMs</title>
+      <link>https://arxiv.org/abs/2612.49353</link>
+      <guid isPermaLink="false">1b151a1f460f4ab6</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <description>arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly tre</description>
+    </item>
     <item>
       <title>[AI 前沿] SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference</title>
       <link>https://arxiv.org/abs/2612.49216</link>
@@ -179,181 +354,6 @@
       <guid isPermaLink="false">f7c4c819bb9b836c</guid>
       <pubDate>Thu, 31 Dec 2026 19:00:34 +0000</pubDate>
       <description>Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 163 # Comments</description>
-    </item>
-    <item>
-      <title>[其他] Optimus Gen 3 plays soccer [video]</title>
-      <link>https://www.youtube.com/watch?v=QdqXwaX1sqg</link>
-      <guid isPermaLink="false">c8af4789de5bf8ad</guid>
-      <pubDate>Thu, 31 Dec 2026 19:00:02 +0000</pubDate>
-      <description>https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 54 # Comments: 34</description>
-    </item>
-    <item>
-      <title>[其他] Bliss lies on the other side of boredom</title>
-      <link>https://www.henrikkarlsson.xyz/p/boredom</link>
-      <guid isPermaLink="false">12cd288e42ea28c2</guid>
-      <pubDate>Thu, 31 Dec 2026 18:36:08 +0000</pubDate>
-      <description>Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 29 # Comments: 1</description>
-    </item>
-    <item>
-      <title>[AI 前沿] River-1-Base (2.66T-parameter open-weight model)</title>
-      <link>https://river.ai/river-1-base</link>
-      <guid isPermaLink="false">37ed4be5160f9311</guid>
-      <pubDate>Thu, 31 Dec 2026 18:35:42 +0000</pubDate>
-      <description>Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 3 # Comments: 1</description>
-    </item>
-    <item>
-      <title>[AI 前沿] The AI graveyard: a running list of projects and startups that didn’t make it</title>
-      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
-      <guid isPermaLink="false">6d27551caca93306</guid>
-      <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
-      <description>From Apple&#x27;s repeatedly delayed Siri AI to OpenAI&#x27;s messy &quot;super app&quot; launch, here&#x27;s a look at the AI projects that shut down or missed expectations.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Elizabeth Holmes heads into 2027 still fighting her conviction</title>
-      <link>https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/</link>
-      <guid isPermaLink="false">ca50944221eb5571</guid>
-      <pubDate>Thu, 31 Dec 2026 18:13:23 +0000</pubDate>
-      <description>Elizabeth Holmes wants a do-over, but she&#x27;ll have to wait until the new year to find out if she gets one.</description>
-    </item>
-    <item>
-      <title>[国际热点] Packages.ubuntu.com certificate expired on 12/30/2026</title>
-      <link>https://packages.ubuntu.com/</link>
-      <guid isPermaLink="false">3a135858030a8e06</guid>
-      <pubDate>Thu, 31 Dec 2026 18:04:40 +0000</pubDate>
-      <description>Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 57 # Comments: 21</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Most frontier labs are tracking you, and you cannot stop them</title>
-      <link>https://awfulaitools.com/blog</link>
-      <guid isPermaLink="false">cf51ae6c2b086244</guid>
-      <pubDate>Thu, 31 Dec 2026 17:22:05 +0000</pubDate>
-      <description>Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 314 # Comments: 135</description>
-    </item>
-    <item>
-      <title>[其他] Nimony 6.0.0 – The final evolution of Nim</title>
-      <link>https://nimony.org/version_6_0_0.html</link>
-      <guid isPermaLink="false">72710705ecad55af</guid>
-      <pubDate>Thu, 31 Dec 2026 16:39:45 +0000</pubDate>
-      <description>Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 86 # Comments: 20</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title>
-      <link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
-      <guid isPermaLink="false">63f092ec6cdcd981</guid>
-      <pubDate>Thu, 31 Dec 2026 16:22:24 +0000</pubDate>
-      <description>Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-</description>
-    </item>
-    <item>
-      <title>[AI 前沿] The next wave of fusion power startups promise to do it cheaper and faster</title>
-      <link>https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/</link>
-      <guid isPermaLink="false">789ba53d43d9107d</guid>
-      <pubDate>Thu, 31 Dec 2026 16:10:00 +0000</pubDate>
-      <description>AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Nearly 190 new unicorns were minted in 2026 — here they are</title>
-      <link>https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/</link>
-      <guid isPermaLink="false">0574c65b252db219</guid>
-      <pubDate>Thu, 31 Dec 2026 16:00:00 +0000</pubDate>
-      <description>In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here&#x27;s the full list of startups that were minted as unicorns this year.</description>
-    </item>
-    <item>
-      <title>[AI 前沿] OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</title>
-      <link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/</link>
-      <guid isPermaLink="false">ee6c3cb13cdbab53</guid>
-      <pubDate>Thu, 31 Dec 2026 15:09:24 +0000</pubDate>
-      <description>Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=5113</description>
-    </item>
-    <item>
-      <title>[AI 前沿] ChatGPT Desktop uploads local code with training and analytics off</title>
-      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
-      <guid isPermaLink="false">d59d8da9730c0806</guid>
-      <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
-      <description>https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 995 # Comments: 361</description>
-    </item>
-    <item>
-      <title>[科技产品] Niri 26.12 Released</title>
-      <link>https://lwn.net/Articles/1117144/</link>
-      <guid isPermaLink="false">d90c3182d194a815</guid>
-      <pubDate>Thu, 31 Dec 2026 14:58:42 +0000</pubDate>
-      <description>Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 124 # Comments: 66</description>
-    </item>
-    <item>
-      <title>[其他] Home Assistant, beyond the light switch</title>
-      <link>https://dr-knz.net/ha/</link>
-      <guid isPermaLink="false">bdaf61b066033ab0</guid>
-      <pubDate>Thu, 31 Dec 2026 14:51:14 +0000</pubDate>
-      <description>Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 98 # Comments: 54</description>
-    </item>
-    <item>
-      <title>[财经市场] US enacts first law banning prediction market contracts tied to war, terrorism</title>
-      <link>https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</link>
-      <guid isPermaLink="false">0d589935afcafc6d</guid>
-      <pubDate>Thu, 31 Dec 2026 14:48:13 +0000</pubDate>
-      <description>Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133</description>
-    </item>
-    <item>
-      <title>[其他] &quot;Good Enough&quot; Local Inference on Mac</title>
-      <link>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</link>
-      <guid isPermaLink="false">527fc1b089728360</guid>
-      <pubDate>Thu, 31 Dec 2026 14:04:36 +0000</pubDate>
-      <description>Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 177 # Comments: 107</description>
-    </item>
-    <item>
-      <title>[国际热点] 9,502 programming languages in one self-reproducing loop</title>
-      <link>https://ghuntley.com/quine/</link>
-      <guid isPermaLink="false">b6e0c183e584e818</guid>
-      <pubDate>Thu, 31 Dec 2026 13:55:13 +0000</pubDate>
-      <description>Article URL: https://ghuntley.com/quine/ Comments URL: https://news.ycombinator.com/item?id=51132740 Points: 126 # Comments: 89</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Unrequested &quot;safety&quot; changes by Claude</title>
-      <link>https://claude-safety-audit.hambonethewise.workers.dev</link>
-      <guid isPermaLink="false">4a7f0ab83f84d1ea</guid>
-      <pubDate>Thu, 31 Dec 2026 13:49:01 +0000</pubDate>
-      <description>Article URL: https://claude-safety-audit.hambonethewise.workers.dev Comments URL: https://news.ycombinator.com/item?id=51132673 Points: 99 # Comments: 26</description>
-    </item>
-    <item>
-      <title>[科技产品] Maybe We&#x27;re All a Bit Liable?</title>
-      <link>https://leejo.github.io/2026/12/31/liability/</link>
-      <guid isPermaLink="false">08818c508a99bff2</guid>
-      <pubDate>Thu, 31 Dec 2026 13:07:42 +0000</pubDate>
-      <description>Article URL: https://leejo.github.io/2026/12/31/liability/ Comments URL: https://news.ycombinator.com/item?id=51132243 Points: 98 # Comments: 57</description>
-    </item>
-    <item>
-      <title>[其他] Goodbye EC-256</title>
-      <link>https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</link>
-      <guid isPermaLink="false">280058e77338996d</guid>
-      <pubDate>Thu, 31 Dec 2026 12:59:39 +0000</pubDate>
-      <description>Article URL: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256 Comments URL: https://news.ycombinator.com/item?id=51132170 Points: 74 # Comments: 45</description>
-    </item>
-    <item>
-      <title>[其他] Performance Prompts</title>
-      <link>https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
-      <guid isPermaLink="false">a338f630c8daea14</guid>
-      <pubDate>Thu, 31 Dec 2026 12:15:39 +0000</pubDate>
-      <description>Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 217 # Comments: 36</description>
-    </item>
-    <item>
-      <title>[科技产品] Tell HN: Happy New Year</title>
-      <link>https://news.ycombinator.com/item?id=51130763</link>
-      <guid isPermaLink="false">a7c2b48e80ac757d</guid>
-      <pubDate>Thu, 31 Dec 2026 10:11:24 +0000</pubDate>
-      <description>from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 552 # Comments: 208</description>
-    </item>
-    <item>
-      <title>[其他] ARTEX attacks and how to stop them</title>
-      <link>https://stopartex.com/ttps</link>
-      <guid isPermaLink="false">ba394071d5db7f27</guid>
-      <pubDate>Thu, 31 Dec 2026 09:42:04 +0000</pubDate>
-      <description>Article URL: https://stopartex.com/ttps Comments URL: https://news.ycombinator.com/item?id=51130541 Points: 151 # Comments: 81</description>
-    </item>
-    <item>
-      <title>[AI 前沿] Claude Sift Beacon Evidence</title>
-      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
-      <guid isPermaLink="false">39e782c13b95e5c2</guid>
-      <pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
-      <description>Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 1285 # Comments: 425</description>
     </item>
   </channel>
 </rss>

@@ -10,9 +10,434 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2027-01-01T05:53:12.338485+00:00",
+  "updated_at": "2027-01-01T19:35:13.253967+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "a96bccb46a8cb911",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "smsm42",
+      "original_title": "Travis CI shutting down by July 2027",
+      "original_text": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then. Comments URL: https://news.ycombinator.com/item?id=51150413 Points: 55 # Comments: 10",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "published_at": "2027-01-01T18:48:35+00:00",
+      "title_zh": "Travis CI shutting down by July 2027",
+      "summary_zh": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our d",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "286b3980b8e20513",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "gidellav",
+      "original_title": "OoOpsie: A new project from Matt Godbolt",
+      "original_text": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 83 # Comments: 7",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "published_at": "2027-01-01T18:32:25+00:00",
+      "title_zh": "OoOpsie: A new project from Matt Godbolt",
+      "summary_zh": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 83 # Comments: 7",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "939f64a2f011d909",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "hentrep",
+      "original_title": "Ask HN: Print Magazines Worth Supporting?",
+      "original_text": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 Points: 10 # Comments: 24",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "published_at": "2027-01-01T18:06:48+00:00",
+      "title_zh": "Ask HN: Print Magazines Worth Supporting?",
+      "summary_zh": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e6b9c48d9144cf04",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Aisha Malik",
+      "original_title": "How to regain control of your feed if you’re sticking with social media",
+      "original_text": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "title_zh": "How to regain control of your feed if you’re sticking with social media",
+      "summary_zh": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "6f8db158409702df",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "xqcgrek2",
+      "original_title": "SpaceX takes ownership of all inputs to Grok",
+      "original_text": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 66 # Comments: 16",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "published_at": "2027-01-01T17:37:41+00:00",
+      "title_zh": "SpaceX takes ownership of all inputs to Grok",
+      "summary_zh": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 66 # Comments: 16",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "183beb5cb4860e36",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "lasajar",
+      "original_title": "TRELLIS.3",
+      "original_text": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 262 # Comments: 96",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "published_at": "2027-01-01T17:06:58+00:00",
+      "title_zh": "TRELLIS.3",
+      "summary_zh": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 262 # Comments: 96",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "34c8ad7d0b2581c1",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "alimoezzi",
+      "original_title": "A list of disposable email domains",
+      "original_text": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 37 # Comments: 22",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "published_at": "2027-01-01T17:06:39+00:00",
+      "title_zh": "A list of disposable email domains",
+      "summary_zh": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 37 # Comments: 22",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "f00ba20a2ef7f216",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "brianjkim21",
+      "original_title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "original_text": "Article URL: https://www.workatastartup.com/jobs/130666 Comments URL: https://news.ycombinator.com/item?id=51148842 Points: 0 # Comments: 0",
+      "url": "https://www.workatastartup.com/jobs/130666",
+      "published_at": "2027-01-01T17:00:54+00:00",
+      "title_zh": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "summary_zh": "Article URL: https://www.workatastartup.com/jobs/130666 Comments URL: https://news.ycombinator.com/item?id=51148842 Points: 0 # Comments: 0",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a9f1d83cf9360d79",
+      "source_name": "TechCrunch",
+      "source_type": "tech_media",
+      "author": "Kirsten Korosec",
+      "original_title": "SPACs are back, and robot makers are lining up to use them",
+      "original_text": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "title_zh": "SPACs are back, and robot makers are lining up to use them",
+      "summary_zh": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_media"
+      ]
+    },
+    {
+      "id": "af687730c6b450d4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "iamjackg",
+      "original_title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
+      "original_text": "As I wrote in the README, I want to be extremely upfront that this project was written entirely by Claude. With Anthropic's 2x token limits, I decided to have some fun and give in to full vibe coding. This is a SCUMM interpreter built specifically to run The Secret of Monkey Island on the Game Boy Advance. The game is fully playable from start to end on real hardware. It was an interesting (and somewhat harrowing) experience to build this over the last couple of days. It went from a random morning prompt to complete very quickly. It supports full voice acting, MIDI or recorded music, English/Italian text, and the hint system from the Special Edition. Claude and I worked on revamping the UX/UI to work on a GBA, so the cross cursor is gone and you instead control Guybrush directly with the D-Pad. The repo contains a script to generate the ROM from different combinations of original game files you might own. In case anybody is interested in a timeline/history of how this came to be, I asked Claude to keep a diary [0] of everything we did, tracking what ideas were mine and what it came up with on its own. This was all done with Opus 5.6. 0: https://blog.jackgaino.com/monkey-island-gba-",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "published_at": "2027-01-01T16:56:17+00:00",
+      "title_zh": "Show HN: mi1gba – run Monkey Island 1 on a gba",
+      "summary_zh": "As I wrote in the README, I want to be extremely upfront that this project was written entirely by Claude. With Anthropic's 2x token limits, I decided to have some fun and give in to full vibe coding. This is a SCUMM int",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a6704ef8098f61b6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ModelForge",
+      "original_title": "Newer Claude seems more willing to implement user tracking",
+      "original_text": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 122 # Comments: 33",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "published_at": "2027-01-01T16:38:30+00:00",
+      "title_zh": "Newer Claude seems more willing to implement user tracking",
+      "summary_zh": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 122 # Comments: 33",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "e12e668664ec8a69",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "zdw",
+      "original_title": "Chongqing on Cyberpunk 35mm",
+      "original_text": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 116 # Comments: 20",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "published_at": "2027-01-01T16:32:13+00:00",
+      "title_zh": "Chongqing on Cyberpunk 35mm",
+      "summary_zh": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 116 # Comments: 20",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "fb00ddea233d2ec6",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "todsacerdoti",
+      "original_title": "Functor, Applicative, Monad",
+      "original_text": "Article URL: https://vitez.me/functor-applicative-monad Comments URL: https://news.ycombinator.com/item?id=51148099 Points: 69 # Comments: 36",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "published_at": "2027-01-01T16:00:09+00:00",
+      "title_zh": "Functor, Applicative, Monad",
+      "summary_zh": "Article URL: https://vitez.me/functor-applicative-monad Comments URL: https://news.ycombinator.com/item?id=51148099 Points: 69 # Comments: 36",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "4a6e74aaa1f588aa",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "igneo676",
+      "original_title": "Alternative Firmware for Oasis Mini Sand Tables",
+      "original_text": "Article URL: https://thrl.ing/ Comments URL: https://news.ycombinator.com/item?id=51147927 Points: 24 # Comments: 2",
+      "url": "https://thrl.ing/",
+      "published_at": "2027-01-01T15:43:45+00:00",
+      "title_zh": "Alternative Firmware for Oasis Mini Sand Tables",
+      "summary_zh": "Article URL: https://thrl.ing/ Comments URL: https://news.ycombinator.com/item?id=51147927 Points: 24 # Comments: 2",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "526f43594b8435b9",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "lokicik",
+      "original_title": "What if the bottleneck is software demand, not supply?",
+      "original_text": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 192 # Comments: 215",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "published_at": "2027-01-01T15:43:02+00:00",
+      "title_zh": "What if the bottleneck is software demand, not supply?",
+      "summary_zh": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 192 # Comments: 215",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "894a2cb32b506b6d",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "nihilarity",
+      "original_title": "Italian Radio 1983: A Technical Discussion",
+      "original_text": "Article URL: https://nihilarity.com/reconstructing-rock-time/ Comments URL: https://news.ycombinator.com/item?id=51147904 Points: 4 # Comments: 0",
+      "url": "https://nihilarity.com/reconstructing-rock-time/",
+      "published_at": "2027-01-01T15:42:15+00:00",
+      "title_zh": "Italian Radio 1983: A Technical Discussion",
+      "summary_zh": "Article URL: https://nihilarity.com/reconstructing-rock-time/ Comments URL: https://news.ycombinator.com/item?id=51147904 Points: 4 # Comments: 0",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "de5eaf2d5ad880fe",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "reqo",
+      "original_title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "original_text": "Article URL: https://github.com/dimentary/dino-mp4 Comments URL: https://news.ycombinator.com/item?id=51147777 Points: 58 # Comments: 4",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "published_at": "2027-01-01T15:29:57+00:00",
+      "title_zh": "DINO.mp4: A tiny vision model compiled to H.264",
+      "summary_zh": "Article URL: https://github.com/dimentary/dino-mp4 Comments URL: https://news.ycombinator.com/item?id=51147777 Points: 58 # Comments: 4",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "5b127232d9d9f501",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "contact9879",
+      "original_title": "Public Domain Day 2027 in Literature",
+      "original_text": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 119 # Comments: 25",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "published_at": "2027-01-01T15:09:29+00:00",
+      "title_zh": "Public Domain Day 2027 in Literature",
+      "summary_zh": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 119 # Comments: 25",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "718b10187c81967e",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "kordlessagain",
+      "original_title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "original_text": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 352 # Comments: 290",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "published_at": "2027-01-01T15:04:49+00:00",
+      "title_zh": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary_zh": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 352 # Comments: 290",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6eb3248358fcd894",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "DGAP",
+      "original_title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "original_text": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 153 # Comments: 336",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "published_at": "2027-01-01T13:04:49+00:00",
+      "title_zh": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary_zh": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 153 # Comments: 336",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "228c3fd03993758a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "michalc",
+      "original_title": "localhost has automatic subdomains",
+      "original_text": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 667 # Comments: 145",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "published_at": "2027-01-01T12:46:10+00:00",
+      "title_zh": "localhost has automatic subdomains",
+      "summary_zh": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 667 # Comments: 145",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "2736e4b1813edf60",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "michalpleban",
+      "original_title": "How not to release historic source code (2024)",
+      "original_text": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 102 # Comments: 21",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "published_at": "2027-01-01T12:23:28+00:00",
+      "title_zh": "How not to release historic source code (2024)",
+      "summary_zh": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 102 # Comments: 21",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "6570ac13f8cb9941",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Agastya Seth, Yash Tomar, Sehej Jain",
+      "original_title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "original_text": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "summary_zh": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses a",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "3fbc07bc4488a835",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Caio Theodoro, Jo\\~ao Vitor Basso Sberse, Matheus Theodoro",
+      "original_title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "original_text": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33 environments with 54 planted defects it lowers expected loss from 474.0 for flagging everything to 57.0 (saving 417.0), but 25 of those environments are ours, and on the 8 third-party ones the saving is 76.0 (95% CI -4 to 121). In a registered held-out pilot on 87 inspect_evals tasks the battery made no finding and caught none of 40 labelled defects. A narrower rebuild check outside the battery, registered the same way on 234 tasks, caught 29 labelled tasks with 2 false alarms but did not beat flagging every task (saving 59.0, CI -66 to 167). Against 62 $\\tau^2$-bench defects an independent team fixed, recall is 0.339 (p=0.486 against random flagging at the same rate). Restating these results post hoc, we note that a binary auditor beats both constant polici",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "summary_zh": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "1b151a1f460f4ab6",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Ian Rios-Sialer, Eli Wang, Adegoke Olubusi",
+      "original_title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "original_text": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specifi",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "title_zh": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "summary_zh": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly tre",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
     {
       "id": "485af53fde999bc4",
       "source_name": "arXiv cs.AI",
@@ -4687,431 +5112,6 @@
       "title_zh": "Glibc cbrt is not monotonic",
       "summary_zh": "Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 62 # Comments: 18",
       "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "83e34cfa249d2c6d",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "namjh",
-      "original_title": "Moonotype: A font that runs Lua",
-      "original_text": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 94 # Comments: 17",
-      "url": "https://moonotype.jross.dev/",
-      "published_at": "2026-12-26T08:22:22+00:00",
-      "title_zh": "Moonotype: A font that runs Lua",
-      "summary_zh": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 94 # Comments: 17",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "66eb8a957501e37f",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "doodlesdev",
-      "original_title": "Happy Eyeballs v3 in Firefox",
-      "original_text": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 144 # Comments: 85",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "published_at": "2026-12-26T06:49:32+00:00",
-      "title_zh": "Happy Eyeballs v3 in Firefox",
-      "summary_zh": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 144 # Comments: 85",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "794f4ee0a2f5a8f2",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "resarytrew",
-      "original_title": "Bookworm is a 3D PDF reader",
-      "original_text": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 76 # Comments: 24",
-      "url": "https://github.com/resarytrew/bookworm",
-      "published_at": "2026-12-26T06:32:15+00:00",
-      "title_zh": "Bookworm is a 3D PDF reader",
-      "summary_zh": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 76 # Comments: 24",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7921737e25ee16be",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "geox",
-      "original_title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "original_text": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 198 # Comments: 50",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "published_at": "2026-12-26T06:07:48+00:00",
-      "title_zh": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "summary_zh": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 198 # Comments: 50",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "4154073004058e1c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "bjhess",
-      "original_title": "Ten years of indie hacking, killed by AI",
-      "original_text": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 5 # Comments: 0",
-      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
-      "published_at": "2026-12-26T04:40:48+00:00",
-      "title_zh": "Ten years of indie hacking, killed by AI",
-      "summary_zh": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 5 # Comments: 0",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e6f0f1adf8efd3c7",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "thelastgallon",
-      "original_title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "original_text": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 13 # Comments: 0",
-      "url": "https://mindstalk.net/vinge/vinge-sing.html",
-      "published_at": "2026-12-26T02:23:44+00:00",
-      "title_zh": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "summary_zh": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 13 # Comments: 0",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "92dea106c2c88469",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "drozd",
-      "original_title": "In-browser STM32 bare metal Arduino-like IDE",
-      "original_text": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 21 # Comments: 1",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "published_at": "2026-12-26T01:53:14+00:00",
-      "title_zh": "In-browser STM32 bare metal Arduino-like IDE",
-      "summary_zh": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 21 # Comments: 1",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7958a00f0c77dfec",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "rbanffy",
-      "original_title": "Thin NbP wires outperform copper in computer chips",
-      "original_text": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 31 # Comments: 24",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "published_at": "2026-12-26T00:39:14+00:00",
-      "title_zh": "Thin NbP wires outperform copper in computer chips",
-      "summary_zh": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 31 # Comments: 24",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ca8b52c3c6a808b6",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "exploraz",
-      "original_title": "Dolphin Progress Release 2612",
-      "original_text": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 86 # Comments: 16",
-      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "published_at": "2026-12-26T00:37:41+00:00",
-      "title_zh": "Dolphin Progress Release 2612",
-      "summary_zh": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 86 # Comments: 16",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "770d7f9cca48f893",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "geox",
-      "original_title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "original_text": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 279 # Comments: 68",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "published_at": "2026-12-26T00:31:37+00:00",
-      "title_zh": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "summary_zh": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 279 # Comments: 68",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b525f0f8cc38feb0",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "gmays",
-      "original_title": "Hardening Neural Networks for Space",
-      "original_text": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 27 # Comments: 2",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "published_at": "2026-12-26T00:19:57+00:00",
-      "title_zh": "Hardening Neural Networks for Space",
-      "summary_zh": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 27 # Comments: 2",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "64893b38136b1b11",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Anna Heim",
-      "original_title": "A look back at the European unicorns of 2026",
-      "original_text": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "published_at": "2026-12-25T23:45:00+00:00",
-      "title_zh": "A look back at the European unicorns of 2026",
-      "summary_zh": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "fb66b7d2b18afd17",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Rebecca Bellan",
-      "original_title": "2026 was the year AI pace-quitting became a thing",
-      "original_text": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published_at": "2026-12-25T23:25:29+00:00",
-      "title_zh": "2026 was the year AI pace-quitting became a thing",
-      "summary_zh": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "9c1b7bab5c5a46ac",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "crab2",
-      "original_title": "Evil Attractor States in LLMs",
-      "original_text": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 143 # Comments: 93",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "published_at": "2026-12-25T23:17:07+00:00",
-      "title_zh": "Evil Attractor States in LLMs",
-      "summary_zh": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 143 # Comments: 93",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e3376dc5835b46ac",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "sohkamyung",
-      "original_title": "150 Years of the Telephone",
-      "original_text": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 73 # Comments: 22",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "published_at": "2026-12-25T22:34:07+00:00",
-      "title_zh": "150 Years of the Telephone",
-      "summary_zh": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 73 # Comments: 22",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "30c9e9989bca1a5d",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "aiNohY6g",
-      "original_title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "original_text": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 144 # Comments: 75",
-      "url": "https://github.com/daedlock/hyperbox",
-      "published_at": "2026-12-25T20:26:59+00:00",
-      "title_zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "summary_zh": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 144 # Comments: 75",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e6a8a0b4e6ef860a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "azhenley",
-      "original_title": "I Built a Ruby Compiler",
-      "original_text": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 120 # Comments: 72",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "published_at": "2026-12-25T20:05:39+00:00",
-      "title_zh": "I Built a Ruby Compiler",
-      "summary_zh": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 120 # Comments: 72",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "1259f653ad5863e4",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "enraged_camel",
-      "original_title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "original_text": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 274 # Comments: 158",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "published_at": "2026-12-25T19:58:31+00:00",
-      "title_zh": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "summary_zh": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 274 # Comments: 158",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d71b1494e47c5cb5",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "floweronthehill",
-      "original_title": "Ask HN: What fiction books have you been reading in 2026?",
-      "original_text": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories. I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me. The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would. Comments URL: https://news.ycombinator.com/item?id=51053147 Points: 261 # Comments: 458",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "published_at": "2026-12-25T19:53:20+00:00",
-      "title_zh": "Ask HN: What fiction books have you been reading in 2026?",
-      "summary_zh": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, s",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b3d00100f29fc726",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tosh",
-      "original_title": "Hy4.1 Flash",
-      "original_text": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 134 # Comments: 39",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "published_at": "2026-12-25T19:50:33+00:00",
-      "title_zh": "Hy4.1 Flash",
-      "summary_zh": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 134 # Comments: 39",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "1dc9561e31705e0b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tosh",
-      "original_title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "original_text": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 148 # Comments: 14",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "published_at": "2026-12-25T18:32:19+00:00",
-      "title_zh": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "summary_zh": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 148 # Comments: 14",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "c84cd62b2429dd7b",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "azhenley",
-      "original_title": "Challenging projects every programmer should try (2019)",
-      "original_text": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 154 # Comments: 80",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "published_at": "2026-12-25T18:26:27+00:00",
-      "title_zh": "Challenging projects every programmer should try (2019)",
-      "summary_zh": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 154 # Comments: 80",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "1f702447bc5ab4c1",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "theanonymousone",
-      "original_title": "Freenet 1.0",
-      "original_text": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 867 # Comments: 290",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "published_at": "2026-12-25T18:01:56+00:00",
-      "title_zh": "Freenet 1.0",
-      "summary_zh": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 867 # Comments: 290",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "7a57b88e52bc068a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Tomte",
-      "original_title": "World's largest telescope dome perform its first half-turn",
-      "original_text": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 102 # Comments: 38",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "published_at": "2026-12-25T17:57:49+00:00",
-      "title_zh": "World's largest telescope dome perform its first half-turn",
-      "summary_zh": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 102 # Comments: 38",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "cb652fa7356336f9",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "johnnysilicio",
-      "original_title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "original_text": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 76 # Comments: 10",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "published_at": "2026-12-25T17:48:18+00:00",
-      "title_zh": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "summary_zh": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 76 # Comments: 10",
-      "category": "AI 前沿",
       "importance": 3,
       "tags": [
         "tech_community"
