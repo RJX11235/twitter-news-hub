@@ -10,9 +10,400 @@
     "学术科研",
     "其他"
   ],
-  "updated_at": "2027-01-01T19:35:13.253967+00:00",
+  "updated_at": "2027-01-02T05:21:43.882340+00:00",
   "total_items": 300,
   "items": [
+    {
+      "id": "c4dd9981815b9f25",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Agnik Saha, Valerie L. Shalin, Lane Peterson Fronczek, Yaman Kumar Singla, Esra Akbas, Ugur Kursuncu",
+      "original_title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "original_text": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs). Using marketing as a testbed, AlignKG combines ontology-guided extraction, relation canonicalization, entity alignment, knowledge graph completion, and importance-weighted expert validation. Expert assessment of the evaluated ontology hierarchy yields 94.7% correctness. Ontology-guided filtering improves triple precision by 4.0-6.8 percentage points across three baselines, while AlignKG achieves 63.7% precision, outperforming the strongest ontology-filtered baseline by 3.9 percentage points. In bidirectional cross-source correspondence recovery, DistMult achieves Hits@10 of 57.2% and 48.9% for practice-to-theory and theory-to-practice retrieval, respectively, on the validation split. Expert assessment of scholarly and practitioner triples reveals discrepancies between automated and human judgments, highlighting the importance of domain-spec",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "summary_zh": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We intr",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "642dcca8fe4e70e0",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Shichang Wang, Yesenia Ruiz, Moayed Daneshyari",
+      "original_title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "original_text": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our reproduction confirms their finding: a 20-step diffusion policy reaches 98.7 percent of targets with a human-like speed profile, while a mean squared error (MSE) policy produces movements that are too straight and too short, which a learned detector identifies almost perfectly. The diffusion cursor does jitter, though it reverses direction about five times more often than people. We test three remedies: a clean-action-clipped sampler that removes a degenerate first reverse step, action chunking (predict 8 moves, execute 4), and a parameter that controls the noise re-injected at each reverse step. Lowering the noise removes the jitter but makes movements too straight and too slow, and a learned human-vs-AI detector spots them more easily, a concrete case of Goodhart's law. Chunking lowers detectability on average at every noise level, and in every seed at low noise. Our fina",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "summary_zh": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "7de25cbf94bf3e5e",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Jiaheng Lu, Xian Wang, Chuyue Wang, Shrishti Roy, Colin Zhao, Sidharth Sankhe, Xuting Liu, Spyros Pavlatos, Linh Phan, Vincent Liu",
+      "original_title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "original_text": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. This exposes fundamental flaws not just in the models themselves, but in current agent architectures and prompting strategies. To address these deficiencies, we introduce FullStackArena, a novel browser-use benchmark that challenges web agents with complex, full-stack environments. FullStackArena encompasses six diverse, fully operational websites spanning online bidding, stock trading, ride-hailing, maps, social media, and video. While emulating the dynamic impact of time-sensitive events, the benchmark remains entirely self-hosted, deterministic, and reproducible. Across all 781 tasks, the four baseline models pass only 16-18% of attempts on average across our evaluation settings.",
+      "url": "https://arxiv.org/abs/2612.49404",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "summary_zh": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors dr",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "a2edbf0bc9669fa9",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Phuc Truong Loc Nguyen, Truong Thanh Hung Nguyen, Nguyen Truong Toan To, Hung Cao",
+      "original_title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "original_text": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible. We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns authority by finding hidden faults. The framework assesses six aspects of trust (data, model, explanation, operation, oversight, and agent conduct) with explicit engineering knowledge, and no aspect can compensate for another. It separates four roles: a program measures, an agent searches, a second agent objects, and an engineer decides. Detection probabilities with lower confidence limits determine where agents may conclude alone and what risk remains after a report without findings. In a controlled experiment with simulated endorsement, four LLMs audited 32 constructed cases from a milling line and a power grid with 72 hidden faults, and two others played engineers. With knowledge covering 54 of these faults, the framework significantly raised",
+      "url": "https://arxiv.org/abs/2612.49412",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "summary_zh": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "dcb68cecef223fad",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Yihong Zhou, Dylan Cope, Hongtai Zeng, Abhishek Dasgupta, James Briant, Jakob Foerster, Thomas Morstyn",
+      "original_title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "original_text": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at the million device scale. We present SAGEflex, an accelerator-agnostic platform built on open-source JAX with four key features. 1) Its extendable structure spans sites, distribution and transmission networks. 2) Jointly compiling simulation and learning increases GPU throughput by up to 14.2x. With 3,000 agents, SAGEflex achieves 626.3-818.9x the throughput of EPyMARL with 100 persistent CPU workers. 3) On one workstation GPU, sparse AC power flow is 116x faster than Numba-accelerated pandapower on a 70,000-bus transmission network and 142x faster than OpenDSS on an 853,503-node distribution n",
+      "url": "https://arxiv.org/abs/2612.49421",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "summary_zh": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate t",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "fd7f5c48fdb72ebe",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Giuliano Lorenzoni, Paulo Alencar, Donald Cowan",
+      "original_title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+      "original_text": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (DI), Structured Reasoning (SR), and Chain-of-Thought (CoT) under in-sample and out-of-sample evaluation. The strategies exhibit distinct observed structu",
+      "url": "https://arxiv.org/abs/2612.49431",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+      "summary_zh": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompt",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "0c7651882c9784e2",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Sixue Xing, Haoyu He, Haibo Tong, Yipin Guo, Ching-Hao Chiu, Kerui Wu, Qi R. Wang, Yiyu Shi",
+      "original_title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "original_text": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from be",
+      "url": "https://arxiv.org/abs/2612.49496",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "summary_zh": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "6af97a42d80e8e93",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Suhaas Garre, Sushant Mehta, Edwin Chen",
+      "original_title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "original_text": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt passes only if it meets at least 95% of the criteria. Across 36 model configurations, the top-scoring one, GPT 6.3 Astra, passes 40.7% of its attempts and the median passes 5.3%. Ten of the tasks have no recorded pass. On the two tasks that we release in full, the leading models usually notice what is wrong with the data, but some use it anyway. The other 39 are held out to protect the leaderboard from contamination.",
+      "url": "https://arxiv.org/abs/2612.49532",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "summary_zh": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task p",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "cb55578b3f177917",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Kezhuo Yang, Xiaobing Ma, Guangyou Wang, Junqi Yang",
+      "original_title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "original_text": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct the forecast, with adaptive per-head scales and sparse protection for outliers. On 320 held-out requests with Qwen3.5-2B, ReCast-3 uses 40% less recurrent storage than a two-axis four-bit quantizer (1.50 vs. 2.50 MiB) and lowers mean total variation by 29.6%. It keeps measured next-token accuracy within 0.12 percentage points of the baseline and improves agreement with the original model's top token by 1.02 points. For large checkpoint pools, ReCast-KV further reduces mean total variation by replaying a longer history inferred from attention keys and values. In a capacity-constrained scoring queue at 2.5 GiB, ReCast-3 increases throughput by 5.4% and reduces p95 latency from 388 to 362 ms.",
+      "url": "https://arxiv.org/abs/2612.49620",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "summary_zh": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs ",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "03b4f51c8bf224c8",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Hyunwoong Bae, Jihwan Kwak, Taesup Moon",
+      "original_title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "original_text": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downs",
+      "url": "https://arxiv.org/abs/2612.49633",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "summary_zh": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and caus",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "f9db4218db28a7b2",
+      "source_name": "arXiv cs.AI",
+      "source_type": "academic",
+      "author": "Kobe Knowles, Michael Witbrock, Gillian Dobbie",
+      "original_title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+      "original_text": "arXiv:2612.49639v1 Announce Type: new Abstract: An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the System--Specification Alignment Problem (SSAP) as a constructive design problem: given an intended competence and the conditions under which it must hold, design and iteratively revise the entire system---from environment and learning procedure to assessment---so that it forms agents with that competence and provides evidence warranting claims about what they acquired. Three requirements govern that evidence: Form reports what formation produces across independent runs, Assess tests each interpretation of a measurement against rival explanations, and Warrant limits each claim to what those interpretations support. Because the system is built in rounds, one principle governs redesign: evidence that informs a design choice becomes part of formation, so the claim that follows is tested on new evidence. We work one example, exact integer arithmetic, which agents learn by imitating a teacher in a two-dimensional workspace that they see through a limited field of view. Agents trai",
+      "url": "https://arxiv.org/abs/2612.49639",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "title_zh": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+      "summary_zh": "arXiv:2612.49639v1 Announce Type: new Abstract: An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the System--S",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "75388976bbbeec06",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "Jimmc414",
+      "original_title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "original_text": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 3 # Comments: 0",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "published_at": "2027-01-02T04:43:15+00:00",
+      "title_zh": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "summary_zh": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 3 # Comments: 0",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "a0cac5094c3a1fa2",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "virgilvox",
+      "original_title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "original_text": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 15 # Comments: 3",
+      "url": "https://ghost.hack.build",
+      "published_at": "2027-01-02T04:13:42+00:00",
+      "title_zh": "StarCraft Ghost Full Game Restored (Mostly)",
+      "summary_zh": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 15 # Comments: 3",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "933b2206923fe266",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "loganfrederick",
+      "original_title": "Stewart Brand has died",
+      "original_text": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 219 # Comments: 35",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "published_at": "2027-01-02T02:42:33+00:00",
+      "title_zh": "Stewart Brand has died",
+      "summary_zh": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 219 # Comments: 35",
+      "category": "科技产品",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "ad467101d668c931",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "p-s-v",
+      "original_title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "original_text": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 183 # Comments: 95",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "published_at": "2027-01-02T01:59:26+00:00",
+      "title_zh": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "summary_zh": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 183 # Comments: 95",
+      "category": "财经市场",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "bab9bdb2974b74e4",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "simonw",
+      "original_title": "2026 in LLMs: The year of tools in a loop",
+      "original_text": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 120 # Comments: 50",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published_at": "2027-01-02T01:14:47+00:00",
+      "title_zh": "2026 in LLMs: The year of tools in a loop",
+      "summary_zh": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 120 # Comments: 50",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "cb70d6df69e56540",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "lousando",
+      "original_title": "OpenAudible has been discontinued",
+      "original_text": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 58 # Comments: 29",
+      "url": "https://openaudible.org/",
+      "published_at": "2027-01-02T00:52:42+00:00",
+      "title_zh": "OpenAudible has been discontinued",
+      "summary_zh": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 58 # Comments: 29",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "29e78be5269610a0",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "fredric-cover",
+      "original_title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "original_text": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 51 # Comments: 25",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "published_at": "2027-01-01T23:40:58+00:00",
+      "title_zh": "Outperforming Rust's HashMap with 300 Lines of C",
+      "summary_zh": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 51 # Comments: 25",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0db0a9359ef4831b",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "bcaulfield",
+      "original_title": "Is there anything left in the dream of cold fusion?",
+      "original_text": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 81 # Comments: 130",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "published_at": "2027-01-01T22:25:11+00:00",
+      "title_zh": "Is there anything left in the dream of cold fusion?",
+      "summary_zh": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 81 # Comments: 130",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "08f345a407b62e45",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "bananaboy",
+      "original_title": "Weirdstuff Warehouse Reopens",
+      "original_text": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 64 # Comments: 21",
+      "url": "https://weirdstuff.com/",
+      "published_at": "2027-01-01T22:17:40+00:00",
+      "title_zh": "Weirdstuff Warehouse Reopens",
+      "summary_zh": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 64 # Comments: 21",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "591bfd620038d08a",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "oabudayyeh",
+      "original_title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "original_text": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
+      "url": "https://www.heliosinc.ai/engineer",
+      "published_at": "2027-01-01T21:00:50+00:00",
+      "title_zh": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "summary_zh": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "0869366599d4b2be",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "freelaptops",
+      "original_title": "Detecting speech without AI in just 18 KiB of C",
+      "original_text": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 181 # Comments: 31",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "published_at": "2027-01-01T20:54:03+00:00",
+      "title_zh": "Detecting speech without AI in just 18 KiB of C",
+      "summary_zh": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 181 # Comments: 31",
+      "category": "AI 前沿",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "aaa7647d93b37620",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "ChrisArchitect",
+      "original_title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "original_text": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 190 # Comments: 62",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "published_at": "2027-01-01T20:14:16+00:00",
+      "title_zh": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "summary_zh": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 190 # Comments: 62",
+      "category": "其他",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
     {
       "id": "a96bccb46a8cb911",
       "source_name": "Hacker News Frontpage",
@@ -167,6 +558,23 @@
       ]
     },
     {
+      "id": "488cddd9abb42cd5",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "titusblair",
+      "original_title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "original_text": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace Comments URL: https://news.ycombinator.com/item?id=51148809 Points: 72 # Comments: 7",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "published_at": "2027-01-01T16:58:18+00:00",
+      "title_zh": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "summary_zh": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace Comments URL: https://news.ycombinator.com/item?id=51148809 Points: 72 # Comments: 7",
+      "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
       "id": "af687730c6b450d4",
       "source_name": "Hacker News Frontpage",
       "source_type": "tech_community",
@@ -212,6 +620,23 @@
       "title_zh": "Chongqing on Cyberpunk 35mm",
       "summary_zh": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 116 # Comments: 20",
       "category": "国际热点",
+      "importance": 3,
+      "tags": [
+        "tech_community"
+      ]
+    },
+    {
+      "id": "41a7fbe7abd95b57",
+      "source_name": "Hacker News Frontpage",
+      "source_type": "tech_community",
+      "author": "edward",
+      "original_title": "6K Monitors",
+      "original_text": "Article URL: https://etbe.coker.com.au/2027/01/01/6k-monitors/ Comments URL: https://news.ycombinator.com/item?id=51148415 Points: 80 # Comments: 115",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "published_at": "2027-01-01T16:26:24+00:00",
+      "title_zh": "6K Monitors",
+      "summary_zh": "Article URL: https://etbe.coker.com.au/2027/01/01/6k-monitors/ Comments URL: https://news.ycombinator.com/item?id=51148415 Points: 80 # Comments: 115",
+      "category": "其他",
       "importance": 3,
       "tags": [
         "tech_community"
@@ -4690,431 +5115,6 @@
       "importance": 3,
       "tags": [
         "tech_media"
-      ]
-    },
-    {
-      "id": "3f483554b01dc027",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "acossta",
-      "original_title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "original_text": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 164 # Comments: 76",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "published_at": "2026-12-26T17:35:31+00:00",
-      "title_zh": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary_zh": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 164 # Comments: 76",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "12a134bb469333db",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "msephton",
-      "original_title": "Neural nets, fluids and splats on a 1988 console [video]",
-      "original_text": "Article URL: https://twitter.com/gandamu_ml/status/2136341459129565560 Comments URL: https://news.ycombinator.com/item?id=51063422 Points: 20 # Comments: 3",
-      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-      "published_at": "2026-12-26T16:54:35+00:00",
-      "title_zh": "Neural nets, fluids and splats on a 1988 console [video]",
-      "summary_zh": "Article URL: https://twitter.com/gandamu_ml/status/2136341459129565560 Comments URL: https://news.ycombinator.com/item?id=51063422 Points: 20 # Comments: 3",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "004ddbda82224e93",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "pacarvalho",
-      "original_title": "Ask HN: What is with the whole stop reading code posts?",
-      "original_text": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me? 2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built by understanding the nuances and details of the decisions that culminate into the system. Said nuances, are thoroughly expressed in the code and often skimmed over in documentation. 3 - I enjoy the wo",
-      "url": "https://news.ycombinator.com/item?id=51063238",
-      "published_at": "2026-12-26T16:42:17+00:00",
-      "title_zh": "Ask HN: What is with the whole stop reading code posts?",
-      "summary_zh": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The ",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "45cdc552181d9f31",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ksec",
-      "original_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "original_text": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 133 # Comments: 52",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "published_at": "2026-12-26T16:19:19+00:00",
-      "title_zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary_zh": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 133 # Comments: 52",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "d2bb3670ed936016",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "dwm",
-      "original_title": "Global Blackboard service outage due to security incident",
-      "original_text": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 31 # Comments: 6",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "published_at": "2026-12-26T16:09:16+00:00",
-      "title_zh": "Global Blackboard service outage due to security incident",
-      "summary_zh": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 31 # Comments: 6",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "bfcd2d7d8ac60037",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "todsacerdoti",
-      "original_title": "How BART Works",
-      "original_text": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 26 # Comments: 16",
-      "url": "https://gaissmai.github.io/bart/",
-      "published_at": "2026-12-26T16:00:24+00:00",
-      "title_zh": "How BART Works",
-      "summary_zh": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 26 # Comments: 16",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5ba86e302597d28f",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Julie Bort",
-      "original_title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "published_at": "2026-12-26T16:00:00+00:00",
-      "title_zh": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "2ef44a5f5e859345",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Betelbuddy",
-      "original_title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "original_text": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 186 # Comments: 55",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "published_at": "2026-12-26T15:33:02+00:00",
-      "title_zh": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "summary_zh": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 186 # Comments: 55",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "40037b89e1eddda8",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Bluestein",
-      "original_title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "original_text": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 120 # Comments: 83",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "published_at": "2026-12-26T15:29:30+00:00",
-      "title_zh": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "summary_zh": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 120 # Comments: 83",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "665b56285c189c49",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "_tk_",
-      "original_title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "original_text": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 173 # Comments: 78",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "published_at": "2026-12-26T15:20:23+00:00",
-      "title_zh": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "summary_zh": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 173 # Comments: 78",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "e81b43a442df600c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "thelamer",
-      "original_title": "Everyone is building something and no one is using anything",
-      "original_text": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side. Comments URL: https://news.ycombinator.com/item?id=51061881 Points: 330 # Comments: 249",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "published_at": "2026-12-26T15:10:46+00:00",
-      "title_zh": "Everyone is building something and no one is using anything",
-      "summary_zh": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "c03fc58929f7997f",
-      "source_name": "TechCrunch",
-      "source_type": "tech_media",
-      "author": "Julie Bort",
-      "original_title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "original_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "published_at": "2026-12-26T15:00:00+00:00",
-      "title_zh": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "summary_zh": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_media"
-      ]
-    },
-    {
-      "id": "abf7fd7c871abb0c",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "JohnHammersley",
-      "original_title": "The bitter lesson of biology: Compute doesn’t always win",
-      "original_text": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 320 # Comments: 346",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "published_at": "2026-12-26T14:51:39+00:00",
-      "title_zh": "The bitter lesson of biology: Compute doesn’t always win",
-      "summary_zh": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 320 # Comments: 346",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "b0f0e181bb7a71e8",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "jequals5",
-      "original_title": "We are investigating a security incident affecting the Gem platform",
-      "original_text": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 59 # Comments: 39",
-      "url": "https://status.gem.com",
-      "published_at": "2026-12-26T14:28:07+00:00",
-      "title_zh": "We are investigating a security incident affecting the Gem platform",
-      "summary_zh": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 59 # Comments: 39",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "c1a1f3c3ce79d2ff",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Brajeshwar",
-      "original_title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "original_text": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives Comments URL: https://news.ycombinator.com/item?id=51061295 Points: 90 # Comments: 38",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "published_at": "2026-12-26T14:19:02+00:00",
-      "title_zh": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "summary_zh": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-fla",
-      "category": "科技产品",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "a384addd3a4b8be5",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "Obi-",
-      "original_title": "Show HN: Last Page",
-      "original_text": "a stickman game set inside a school notebook Comments URL: https://news.ycombinator.com/item?id=51061284 Points: 11 # Comments: 5",
-      "url": "https://last-page-game.vercel.app",
-      "published_at": "2026-12-26T14:18:15+00:00",
-      "title_zh": "Show HN: Last Page",
-      "summary_zh": "a stickman game set inside a school notebook Comments URL: https://news.ycombinator.com/item?id=51061284 Points: 11 # Comments: 5",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "c3f8e54ccf8db4f4",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ilumanty",
-      "original_title": "Ask HN: Why are phone networks not compromised yet?",
-      "original_text": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 83 # Comments: 84",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "published_at": "2026-12-26T14:04:54+00:00",
-      "title_zh": "Ask HN: Why are phone networks not compromised yet?",
-      "summary_zh": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https:/",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "5cbbb58745fb0d6a",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "hdjY28",
-      "original_title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-      "original_text": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 72 # Comments: 47",
-      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-      "published_at": "2026-12-26T13:43:39+00:00",
-      "title_zh": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-      "summary_zh": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 72 # Comments: 47",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "699c3c38bef265ad",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "kunnbb",
-      "original_title": "Simpler, Faster, Alternative to Nix",
-      "original_text": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 197 # Comments: 102",
-      "url": "https://namios.dev/#",
-      "published_at": "2026-12-26T13:08:10+00:00",
-      "title_zh": "Simpler, Faster, Alternative to Nix",
-      "summary_zh": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 197 # Comments: 102",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "eb85694106df4873",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "paulnpace",
-      "original_title": "Lost our home in Georgia to eminent domain for a data center",
-      "original_text": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 256 # Comments: 248",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-      "published_at": "2026-12-26T13:05:59+00:00",
-      "title_zh": "Lost our home in Georgia to eminent domain for a data center",
-      "summary_zh": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 256 # Comments: 248",
-      "category": "AI 前沿",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "da7d7f7bd0645ea9",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "classified",
-      "original_title": "A Year of GrapheneOS",
-      "original_text": "Article URL: https://mossward.li/articles/a-year-of-grapheneos/ Comments URL: https://news.ycombinator.com/item?id=51060211 Points: 70 # Comments: 35",
-      "url": "https://mossward.li/articles/a-year-of-grapheneos/",
-      "published_at": "2026-12-26T12:09:13+00:00",
-      "title_zh": "A Year of GrapheneOS",
-      "summary_zh": "Article URL: https://mossward.li/articles/a-year-of-grapheneos/ Comments URL: https://news.ycombinator.com/item?id=51060211 Points: 70 # Comments: 35",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "fc364985d621feec",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "ukd1",
-      "original_title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "original_text": "Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0",
-      "url": "https://9mothers.com/careers",
-      "published_at": "2026-12-26T12:00:09+00:00",
-      "title_zh": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "summary_zh": "Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "9f720383a54a8f73",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "cisc",
-      "original_title": "London's facial recognition cameras blur the lines between security and privacy",
-      "original_text": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 152 # Comments: 166",
-      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-      "published_at": "2026-12-26T11:10:31+00:00",
-      "title_zh": "London's facial recognition cameras blur the lines between security and privacy",
-      "summary_zh": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 152 # Comments: 166",
-      "category": "国际热点",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "16cbdda7290f4f22",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "tuct",
-      "original_title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "original_text": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 177 # Comments: 50",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "published_at": "2026-12-26T10:26:18+00:00",
-      "title_zh": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "summary_zh": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 177 # Comments: 50",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
-      ]
-    },
-    {
-      "id": "ae3def9b42823b8e",
-      "source_name": "Hacker News Frontpage",
-      "source_type": "tech_community",
-      "author": "dankamongmen",
-      "original_title": "Glibc cbrt is not monotonic",
-      "original_text": "Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 62 # Comments: 18",
-      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-      "published_at": "2026-12-26T08:55:13+00:00",
-      "title_zh": "Glibc cbrt is not monotonic",
-      "summary_zh": "Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 62 # Comments: 18",
-      "category": "其他",
-      "importance": 3,
-      "tags": [
-        "tech_community"
       ]
     }
   ]
